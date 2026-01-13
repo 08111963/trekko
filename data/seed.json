@@ -24,7 +24,8 @@
           "09:00"
         ],
         "notes": "Road is seasonal; ask locally in Babin Do or book a shared 4x4."
-      }
+      },
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Lukomir_village.jpg"
     },
     {
       "id": "gem_102",
@@ -50,7 +51,8 @@
           "11:00"
         ],
         "notes": "Best reached by shared 4x4 in summer; bring layers (it gets cold)."
-      }
+      },
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Prokosko_Lake_2013.jpg"
     },
     {
       "id": "gem_103",
@@ -78,7 +80,8 @@
           "15:30"
         ],
         "notes": "Take a marshrutka toward Orhei, then local taxi to Butuceni/Trebujeni."
-      }
+      },
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Orheiul_Vechi_-_panoramio.jpg"
     },
     {
       "id": "gem_104",
@@ -104,7 +107,8 @@
           "12:00"
         ],
         "notes": "Bus to Rezina, then taxi to Țipova. Wear grippy shoes."
-      }
+      },
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Tipova_Monastery.jpg"
     },
     {
       "id": "gem_105",
@@ -132,7 +136,8 @@
           "16:00"
         ],
         "notes": "Ask at Peja bus station for Rugova/Kuqishtë minibuses."
-      }
+      },
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Rugova_Gorge.jpg"
     },
     {
       "id": "gem_106",
@@ -159,7 +164,8 @@
           "15:30"
         ],
         "notes": "Bus toward Malisheva, then short taxi or walk to the park entrance."
-      }
+      },
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Mirusha_waterfalls.jpg"
     },
     {
       "id": "gem_107",
@@ -186,7 +192,8 @@
           "16:00"
         ],
         "notes": "Shared taxis leave when full; ask around the main square."
-      }
+      },
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Benja_Thermal_Baths.jpg"
     },
     {
       "id": "gem_108",
@@ -212,7 +219,8 @@
           "10:00"
         ],
         "notes": "Minibuses are irregular. For rafting, go with a licensed local operator."
-      }
+      },
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Osum_Canyon_Albania.jpg"
     },
     {
       "id": "gem_109",
@@ -238,7 +246,8 @@
           "07:00"
         ],
         "notes": "Classic route: Shkodër → Koman ferry → Fierza → Valbona. Book in season."
-      }
+      },
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Valbona_Valley.jpg"
     },
     {
       "id": "gem_110",
@@ -264,7 +273,8 @@
           "13:30"
         ],
         "notes": "Base in Plav or Gusinje; trailheads often need short taxi rides."
-      }
+      },
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Prokletije_Mountains.jpg"
     },
     {
       "id": "gem_111",
@@ -291,7 +301,8 @@
           "16:00"
         ],
         "notes": "Buses run daily from Skopje; walkable once you arrive."
-      }
+      },
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Kratovo_town_North_Macedonia.jpg"
     },
     {
       "id": "gem_112",
@@ -316,7 +327,8 @@
           "Anytime"
         ],
         "notes": "Public transport is sparse; taxi or rental works best."
-      }
+      },
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Kokino_observatory.jpg"
     },
     {
       "id": "gem_113",
@@ -342,7 +354,8 @@
           "12:00"
         ],
         "notes": "Most visitors go by car; buses get you close, taxis finish the job."
-      }
+      },
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Uvac_meanders.jpg"
     },
     {
       "id": "gem_114",
@@ -368,7 +381,8 @@
           "11:30"
         ],
         "notes": "From Kuršumlija, taxis or local rides to the site entrance."
-      }
+      },
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Djavolja_varos_Serbia.jpg"
     },
     {
       "id": "gem_115",
@@ -394,7 +408,8 @@
           "13:00"
         ],
         "notes": "Buses go to Smolyan area; last stretch often by taxi."
-      }
+      },
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Trigrad_Gorge_Bulgaria.jpg"
     },
     {
       "id": "gem_116",
@@ -419,7 +434,8 @@
           "Anytime"
         ],
         "notes": "No reliable public transport; best with shared ride."
-      }
+      },
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Belintash_sanctuary.jpg"
     },
     {
       "id": "gem_117",
@@ -445,7 +461,8 @@
           "14:00"
         ],
         "notes": "Regional buses run, but check times (they’re not frequent)."
-      }
+      },
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Rimetea_village_Romania.jpg"
     },
     {
       "id": "gem_118",
@@ -470,7 +487,8 @@
           "07:30"
         ],
         "notes": "Apuseni public transport is limited; plan last-mile taxi."
-      }
+      },
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Scarisoara_Ice_Cave.jpg"
     },
     {
       "id": "gem_asia_001",
@@ -724,7 +742,8 @@
           "07:00"
         ],
         "notes": "Schedules can change. Confirm the day before."
-      }
+      },
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Atauro_Island_Timor_Leste.jpg"
     },
     {
       "id": "gem_asia_011",
@@ -847,7 +866,8 @@
         "costLocal": "taxi-brousse 2000–5000 XOF",
         "departures": [],
         "notes": "Best with a local fixer/guide."
-      }
+      },
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Koutammakou_Togo.jpg"
     },
     {
       "id": "gem_afr_004",
@@ -870,7 +890,8 @@
         "costLocal": "moto-taxi 2000–4000 XOF",
         "departures": [],
         "notes": "Start early for cooler temps."
-      }
+      },
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Mount_Agou_Togo.jpg"
     },
     {
       "id": "gem_afr_005",
@@ -893,7 +914,8 @@
         "costLocal": "taxi 20–40k UGX",
         "departures": [],
         "notes": "Use local boats for lesser-known islands."
-      }
+      },
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Lake_Bunyonyi_Uganda.jpg"
     },
     {
       "id": "gem_afr_006",
@@ -916,7 +938,8 @@
         "costLocal": "shared taxi 10–20k UGX",
         "departures": [],
         "notes": "Don’t do only the main waterfall."
-      }
+      },
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Sipi_Falls_Uganda.jpg"
     },
     {
       "id": "gem_afr_007",
