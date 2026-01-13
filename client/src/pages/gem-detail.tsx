@@ -104,7 +104,7 @@ export default function GemDetail() {
   }
 
   const baseImageUrl = getImageForGem(gem);
-  const imageUrl = `${baseImageUrl}?v=4`;
+  const imageUrl = `${baseImageUrl}?v=5`;
 
   return (
     <div className="min-h-screen bg-background">
