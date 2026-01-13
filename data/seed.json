@@ -24,7 +24,8 @@
           "09:00"
         ],
         "notes": "Road is seasonal; ask locally in Babin Do or book a shared 4x4."
-      }
+      },
+      "image": "/gem_images/lukomir_village_bosn_84e3583b.jpg"
     },
     {
       "id": "gem_102",
@@ -50,7 +51,8 @@
           "11:00"
         ],
         "notes": "Best reached by shared 4x4 in summer; bring layers (it gets cold)."
-      }
+      },
+      "image": "/gem_images/prokosko_lake_bosnia_d7006971.jpg"
     },
     {
       "id": "gem_103",
@@ -78,7 +80,8 @@
           "15:30"
         ],
         "notes": "Take a marshrutka toward Orhei, then local taxi to Butuceni/Trebujeni."
-      }
+      },
+      "image": "/gem_images/orheiul_vechi_moldov_caf9ece3.jpg"
     },
     {
       "id": "gem_104",
@@ -104,7 +107,8 @@
           "12:00"
         ],
         "notes": "Bus to Rezina, then taxi to Țipova. Wear grippy shoes."
-      }
+      },
+      "image": "/gem_images/tipova_cave_monaster_ce159c11.jpg"
     },
     {
       "id": "gem_105",
@@ -132,7 +136,8 @@
           "16:00"
         ],
         "notes": "Ask at Peja bus station for Rugova/Kuqishtë minibuses."
-      }
+      },
+      "image": "/gem_images/rugova_canyon_kosovo_3954d430.jpg"
     },
     {
       "id": "gem_106",
@@ -159,7 +164,8 @@
           "15:30"
         ],
         "notes": "Bus toward Malisheva, then short taxi or walk to the park entrance."
-      }
+      },
+      "image": "/gem_images/mirusha_waterfalls_k_9fd9ac0f.jpg"
     },
     {
       "id": "gem_107",
@@ -186,7 +192,8 @@
           "16:00"
         ],
         "notes": "Shared taxis leave when full; ask around the main square."
-      }
+      },
+      "image": "/gem_images/benje_thermal_baths__c451ba31.jpg"
     },
     {
       "id": "gem_108",
@@ -212,7 +219,8 @@
           "10:00"
         ],
         "notes": "Minibuses are irregular. For rafting, go with a licensed local operator."
-      }
+      },
+      "image": "/gem_images/osum_canyon_albania__eb02107f.jpg"
     },
     {
       "id": "gem_109",
@@ -238,7 +246,8 @@
           "07:00"
         ],
         "notes": "Classic route: Shkodër → Koman ferry → Fierza → Valbona. Book in season."
-      }
+      },
+      "image": "/gem_images/valbona_valley_alban_9333c1c5.jpg"
     },
     {
       "id": "gem_110",
@@ -264,7 +273,8 @@
           "13:30"
         ],
         "notes": "Base in Plav or Gusinje; trailheads often need short taxi rides."
-      }
+      },
+      "image": "/gem_images/prokletije_mountains_a327c4ce.jpg"
     },
     {
       "id": "gem_111",
@@ -291,7 +301,8 @@
           "16:00"
         ],
         "notes": "Buses run daily from Skopje; walkable once you arrive."
-      }
+      },
+      "image": "/gem_images/kratovo_north_macedo_b33e007d.jpg"
     },
     {
       "id": "gem_112",
@@ -316,7 +327,8 @@
           "Anytime"
         ],
         "notes": "Public transport is sparse; taxi or rental works best."
-      }
+      },
+      "image": "/gem_images/kokino_megalithic_ob_e805cb92.jpg"
     },
     {
       "id": "gem_113",
@@ -342,7 +354,8 @@
           "12:00"
         ],
         "notes": "Most visitors go by car; buses get you close, taxis finish the job."
-      }
+      },
+      "image": "/gem_images/uvac_meanders_serbia_0dd2f819.jpg"
     },
     {
       "id": "gem_114",
@@ -368,7 +381,8 @@
           "11:30"
         ],
         "notes": "From Kuršumlija, taxis or local rides to the site entrance."
-      }
+      },
+      "image": "/gem_images/devils_town_serbia_e_ad2793dc.jpg"
     },
     {
       "id": "gem_115",
@@ -394,7 +408,8 @@
           "13:00"
         ],
         "notes": "Buses go to Smolyan area; last stretch often by taxi."
-      }
+      },
+      "image": "/gem_images/trigrad_gorge_bulgar_29ce0c7e.jpg"
     },
     {
       "id": "gem_116",
@@ -419,7 +434,8 @@
           "Anytime"
         ],
         "notes": "No reliable public transport; best with shared ride."
-      }
+      },
+      "image": "/gem_images/belintash_bulgaria_r_f6783b47.jpg"
     },
     {
       "id": "gem_117",
@@ -445,7 +461,8 @@
           "14:00"
         ],
         "notes": "Regional buses run, but check times (they’re not frequent)."
-      }
+      },
+      "image": "/gem_images/rimetea_romania_whit_b72c9a8c.jpg"
     },
     {
       "id": "gem_118",
@@ -470,7 +487,8 @@
           "07:30"
         ],
         "notes": "Apuseni public transport is limited; plan last-mile taxi."
-      }
+      },
+      "image": "/gem_images/scarisoara_ice_cave__cbaaa458.jpg"
     },
     {
       "id": "gem_asia_001",
@@ -496,7 +514,8 @@
           "13:00"
         ],
         "notes": "Ask for 'Song-Kul' at the bazaar/terminal."
-      }
+      },
+      "image": "/gem_images/song_kul_lake_kyrgyz_6e5e5a3f.jpg"
     },
     {
       "id": "gem_asia_002",
@@ -521,7 +540,8 @@
           "frequent"
         ],
         "notes": "Departures are frequent from the bazaar."
-      }
+      },
+      "image": "/gem_images/arslanbob_kyrgyzstan_1f1bc0c1.jpg"
     },
     {
       "id": "gem_asia_003",
@@ -544,7 +564,8 @@
         "costLocal": "shared jeep 200–400 TJS",
         "departures": [],
         "notes": "Permits/checkpoints can apply. Ask locally first."
-      }
+      },
+      "image": "/gem_images/wakhan_valley_tajiki_57e29f56.jpg"
     },
     {
       "id": "gem_asia_004",
@@ -567,7 +588,8 @@
         "costLocal": "shared jeep 150–300 TJS",
         "departures": [],
         "notes": "Bring cash + layers. Nights are cold even in summer."
-      }
+      },
+      "image": "/gem_images/karakul_lake_tajikis_da437742.jpg"
     },
     {
       "id": "gem_asia_005",
@@ -592,7 +614,8 @@
           "morning"
         ],
         "notes": "Local guide recommended if solo."
-      }
+      },
+      "image": "/gem_images/fann_mountains_tajik_358374e0.jpg"
     },
     {
       "id": "gem_asia_006",
@@ -618,7 +641,8 @@
           "12:00"
         ],
         "notes": "Arrive early for seats."
-      }
+      },
+      "image": "/gem_images/nong_khiaw_laos_rive_dd5cf9b6.jpg"
     },
     {
       "id": "gem_asia_007",
@@ -644,7 +668,8 @@
           "13:00"
         ],
         "notes": "Ask for 'Tad Lo' at the south terminal."
-      }
+      },
+      "image": "/gem_images/tad_lo_waterfall_lao_d42825fa.jpg"
     },
     {
       "id": "gem_asia_008",
@@ -667,7 +692,8 @@
         "costLocal": "CNG/auto 800–1500 BDT",
         "departures": [],
         "notes": "Agree price with the boatman before boarding."
-      }
+      },
+      "image": "/gem_images/ratargul_swamp_fores_af703776.jpg"
     },
     {
       "id": "gem_asia_009",
@@ -690,7 +716,8 @@
         "costLocal": "jeep 1500–3000 BDT",
         "departures": [],
         "notes": "Permits can be required depending on route/area."
-      }
+      },
+      "image": "/gem_images/boga_lake_bangladesh_a2cdf072.jpg"
     },
     {
       "id": "gem_asia_010",
@@ -715,7 +742,8 @@
           "07:00"
         ],
         "notes": "Schedules can change. Confirm the day before."
-      }
+      },
+      "image": "/gem_images/atauro_island_timor__75641798.jpg"
     },
     {
       "id": "gem_asia_011",
@@ -738,7 +766,8 @@
         "costLocal": "motorbike 50–120k IDR",
         "departures": [],
         "notes": "Best with scooter/driver; roads can be rough."
-      }
+      },
+      "image": "/gem_images/lapopu_waterfall_sum_0847f0e2.jpg"
     },
     {
       "id": "gem_asia_012",
@@ -763,7 +792,8 @@
           "morning"
         ],
         "notes": "Arunachal requires an Inner Line Permit (ILP)."
-      }
+      },
+      "image": "/gem_images/ziro_valley_india_ap_c5111328.jpg"
     },
     {
       "id": "gem_afr_001",
