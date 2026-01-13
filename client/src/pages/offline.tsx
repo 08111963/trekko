@@ -36,6 +36,7 @@ export default function Offline() {
     
     try {
       const response = await fetch(`/api/region_pack?region=${encodeURIComponent(regionName)}&langs=en,it,es`);
+      if (!response.ok) throw new Error(`HTTP ${response.status}`);
       const pack: RegionPack = await response.json();
       
       const blob = new Blob([JSON.stringify(pack, null, 2)], { type: "application/json" });

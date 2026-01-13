@@ -56,8 +56,8 @@ export default function Discover() {
         gem.country.toLowerCase().includes(search.toLowerCase()) ||
         gem.description?.toLowerCase().includes(search.toLowerCase());
       
-      const matchesRegion = !selectedRegion || gem.region === selectedRegion;
-      const matchesType = !selectedType || gem.type === selectedType;
+      const matchesRegion = !selectedRegion || selectedRegion === "all" || gem.region === selectedRegion;
+      const matchesType = !selectedType || selectedType === "all" || gem.type === selectedType;
       const matchesScore = gem.hiddenScore >= hiddenScoreRange[0] && 
         gem.hiddenScore <= hiddenScoreRange[1];
 
@@ -65,7 +65,7 @@ export default function Discover() {
     });
   }, [gems, search, selectedRegion, selectedType, hiddenScoreRange]);
 
-  const hasActiveFilters = selectedRegion || selectedType || hiddenScoreRange[0] > 1 || hiddenScoreRange[1] < 5;
+  const hasActiveFilters = (selectedRegion && selectedRegion !== "all") || (selectedType && selectedType !== "all") || hiddenScoreRange[0] > 1 || hiddenScoreRange[1] < 5;
 
   const clearFilters = () => {
     setSearch("");
