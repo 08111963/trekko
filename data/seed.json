@@ -1,0 +1,247 @@
+{
+  "gems": [
+    {
+      "id": "gem_001",
+      "name": "Cala Goloritzé",
+      "country": "Italy",
+      "region": "Sardinia",
+      "type": "Beach",
+      "lat": 40.1089,
+      "lng": 9.6661,
+      "hiddenScore": 4,
+      "visitorsYear": 15000,
+      "bestSeason": "May-September",
+      "difficulty": "Moderate",
+      "budget": "Low",
+      "accessibility": "Hiking required",
+      "contributor": "Marco",
+      "description": "A pristine beach accessible only by boat or a challenging 2-hour hike through the Supramonte mountains. Crystal-clear turquoise waters and a dramatic limestone arch.",
+      "transport": {
+        "from": "Baunei",
+        "costLocal": "Free (hiking) or €20 boat",
+        "departures": ["08:00", "10:00", "14:00"],
+        "notes": "Bring water and good hiking shoes"
+      }
+    },
+    {
+      "id": "gem_002",
+      "name": "Plitvice Lakes",
+      "country": "Croatia",
+      "region": "Lika-Senj",
+      "type": "Nature",
+      "lat": 44.8654,
+      "lng": 15.5820,
+      "hiddenScore": 2,
+      "visitorsYear": 1500000,
+      "bestSeason": "April-October",
+      "difficulty": "Easy",
+      "budget": "Medium",
+      "accessibility": "Wheelchair accessible paths",
+      "contributor": "Ana",
+      "description": "Cascading lakes connected by waterfalls, with wooden walkways winding through ancient forests. A UNESCO World Heritage site with 16 crystalline lakes.",
+      "transport": {
+        "from": "Zagreb",
+        "costLocal": "€15 bus",
+        "departures": ["07:00", "09:00", "11:00"],
+        "notes": "Book entrance tickets in advance during summer"
+      }
+    },
+    {
+      "id": "gem_003",
+      "name": "Meteora Monasteries",
+      "country": "Greece",
+      "region": "Thessaly",
+      "type": "Cultural",
+      "lat": 39.7217,
+      "lng": 21.6306,
+      "hiddenScore": 3,
+      "visitorsYear": 700000,
+      "bestSeason": "March-May, September-November",
+      "difficulty": "Moderate",
+      "budget": "Low",
+      "accessibility": "Stairs required",
+      "contributor": "Nikos",
+      "description": "Ancient monasteries perched atop towering sandstone pillars. Six active monasteries remain from the original 24, offering breathtaking views and spiritual tranquility.",
+      "transport": {
+        "from": "Kalambaka",
+        "costLocal": "€2 local bus",
+        "departures": ["09:00", "12:00", "15:00"],
+        "notes": "Dress modestly for monastery visits"
+      }
+    },
+    {
+      "id": "gem_004",
+      "name": "Trolltunga",
+      "country": "Norway",
+      "region": "Vestland",
+      "type": "Nature",
+      "lat": 60.1240,
+      "lng": 6.7400,
+      "hiddenScore": 3,
+      "visitorsYear": 100000,
+      "bestSeason": "June-September",
+      "difficulty": "Challenging",
+      "budget": "Medium",
+      "accessibility": "Expert hikers only",
+      "contributor": "Erik",
+      "description": "A dramatic rock formation jutting horizontally out of a mountain, 700 meters above Lake Ringedalsvatnet. A 27km round-trip hike rewards with the most iconic view in Norway.",
+      "transport": {
+        "from": "Odda",
+        "costLocal": "€10 shuttle",
+        "departures": ["06:00", "07:00", "08:00"],
+        "notes": "Start early, bring layers and plenty of food"
+      }
+    },
+    {
+      "id": "gem_005",
+      "name": "Sintra Palace Gardens",
+      "country": "Portugal",
+      "region": "Lisbon",
+      "type": "Cultural",
+      "lat": 38.7876,
+      "lng": -9.3906,
+      "hiddenScore": 2,
+      "visitorsYear": 2500000,
+      "bestSeason": "Year-round",
+      "difficulty": "Easy",
+      "budget": "Medium",
+      "accessibility": "Partially accessible",
+      "contributor": "Sofia",
+      "description": "A fairytale landscape of colorful palaces, mystical gardens, and ancient Moorish castle ruins. The Pena Palace with its vibrant colors is the crown jewel of Portuguese Romanticism.",
+      "transport": {
+        "from": "Lisbon Rossio",
+        "costLocal": "€4.50 train",
+        "departures": ["Every 30 min"],
+        "notes": "Visit early morning to avoid crowds"
+      }
+    },
+    {
+      "id": "gem_006",
+      "name": "Faroe Islands Múlafossur",
+      "country": "Denmark",
+      "region": "Faroe Islands",
+      "type": "Nature",
+      "lat": 62.1139,
+      "lng": -7.3761,
+      "hiddenScore": 5,
+      "visitorsYear": 8000,
+      "bestSeason": "May-August",
+      "difficulty": "Easy",
+      "budget": "High",
+      "accessibility": "Short walk from road",
+      "contributor": "Magnus",
+      "description": "A stunning waterfall that plunges directly into the Atlantic Ocean from clifftops, with the tiny village of Gásadalur below. One of the most photographed spots in the Faroes.",
+      "transport": {
+        "from": "Vágar Airport",
+        "costLocal": "€15 car rental/day",
+        "departures": ["Self-drive recommended"],
+        "notes": "Weather changes rapidly, bring waterproof gear"
+      }
+    }
+  ],
+  "quests": [
+    {
+      "id": "quest_001",
+      "title": "Seeking hiking partners for Trolltunga",
+      "country": "Norway",
+      "region": "Vestland",
+      "date": "2026-07-15",
+      "budgetPerPerson": 150,
+      "interests": ["Hiking", "Photography", "Nature"],
+      "languages": ["English", "Norwegian"],
+      "locationName": "Odda",
+      "lat": 60.0694,
+      "lng": 6.5492,
+      "createdBy": "AdventureSeeker",
+      "createdAt": "2026-01-10T10:30:00Z"
+    },
+    {
+      "id": "quest_002",
+      "title": "Mediterranean beach hopping group",
+      "country": "Italy",
+      "region": "Sardinia",
+      "date": "2026-08-01",
+      "budgetPerPerson": 80,
+      "interests": ["Beach", "Swimming", "Relaxation"],
+      "languages": ["English", "Italian", "Spanish"],
+      "locationName": "Cala Goloritzé",
+      "lat": 40.1089,
+      "lng": 9.6661,
+      "createdBy": "BeachLover",
+      "createdAt": "2026-01-08T14:00:00Z"
+    }
+  ],
+  "messages": [
+    {
+      "id": "msg_001",
+      "questId": "quest_001",
+      "sender": "MountainExplorer",
+      "text": "I'm interested! I've done this hike before and can help guide.",
+      "createdAt": "2026-01-10T12:00:00Z"
+    },
+    {
+      "id": "msg_002",
+      "questId": "quest_001",
+      "sender": "AdventureSeeker",
+      "text": "That's perfect! What's the best time to start?",
+      "createdAt": "2026-01-10T12:30:00Z"
+    }
+  ],
+  "photos": [],
+  "rates": {
+    "base": "EUR",
+    "updatedAt": "2026-01-13T00:00:00Z",
+    "map": {
+      "EUR": 1,
+      "USD": 1.08,
+      "GBP": 0.86,
+      "NOK": 11.45,
+      "DKK": 7.46,
+      "HRK": 7.53
+    }
+  },
+  "emergency": {
+    "Italy": {
+      "police": "112",
+      "medical": "118",
+      "fire": "115",
+      "embassy": "+39 06 4674 2389",
+      "notes": "EU emergency number 112 works everywhere"
+    },
+    "Croatia": {
+      "police": "192",
+      "medical": "194",
+      "fire": "193",
+      "embassy": "+385 1 661 2200",
+      "notes": "112 is the universal EU emergency number"
+    },
+    "Greece": {
+      "police": "100",
+      "medical": "166",
+      "fire": "199",
+      "embassy": "+30 210 721 2951",
+      "notes": "Tourist police available at 171"
+    },
+    "Norway": {
+      "police": "112",
+      "medical": "113",
+      "fire": "110",
+      "embassy": "+47 22 44 85 50",
+      "notes": "Mountain rescue: 02222"
+    },
+    "Portugal": {
+      "police": "112",
+      "medical": "112",
+      "fire": "112",
+      "embassy": "+351 21 727 3300",
+      "notes": "All emergencies use 112"
+    },
+    "Denmark": {
+      "police": "112",
+      "medical": "112",
+      "fire": "112",
+      "embassy": "+45 33 41 71 00",
+      "notes": "Faroe Islands: same numbers apply"
+    }
+  }
+}

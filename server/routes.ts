@@ -1,16 +1,223 @@
 import type { Express } from "express";
 import { createServer, type Server } from "http";
 import { storage } from "./storage";
+import { insertGemSchema, insertQuestSchema, insertMessageSchema } from "@shared/schema";
+import { z } from "zod";
+import fs from "fs";
+import path from "path";
 
 export async function registerRoutes(
   httpServer: Server,
   app: Express
 ): Promise<Server> {
-  // put application routes here
-  // prefix all routes with /api
+  
+  // ===== REGIONS =====
+  app.get("/api/regions", async (req, res) => {
+    try {
+      const regions = await storage.getRegions();
+      res.json(regions);
+    } catch (error) {
+      res.status(500).json({ error: "Failed to fetch regions" });
+    }
+  });
 
-  // use storage to perform CRUD operations on the storage interface
-  // e.g. storage.insertUser(user) or storage.getUserByUsername(username)
+  // ===== GEMS =====
+  app.get("/api/gems", async (req, res) => {
+    try {
+      const { region, country, type, minHidden, maxHidden } = req.query;
+      let gems = await storage.getGems();
+
+      if (region && typeof region === "string") {
+        gems = gems.filter(g => g.region === region);
+      }
+      if (country && typeof country === "string") {
+        gems = gems.filter(g => g.country === country);
+      }
+      if (type && typeof type === "string") {
+        gems = gems.filter(g => g.type === type);
+      }
+      
+      const minH = minHidden ? Number(minHidden) : null;
+      const maxH = maxHidden ? Number(maxHidden) : null;
+      if (minH != null) gems = gems.filter(g => g.hiddenScore >= minH);
+      if (maxH != null) gems = gems.filter(g => g.hiddenScore <= maxH);
+
+      res.json(gems);
+    } catch (error) {
+      res.status(500).json({ error: "Failed to fetch gems" });
+    }
+  });
+
+  app.post("/api/gems", async (req, res) => {
+    try {
+      const result = insertGemSchema.safeParse(req.body);
+      if (!result.success) {
+        return res.status(400).json({ error: "Invalid gem data", details: result.error.flatten() });
+      }
+      
+      const gem = await storage.createGem(result.data);
+      res.json(gem);
+    } catch (error) {
+      res.status(500).json({ error: "Failed to create gem" });
+    }
+  });
+
+  app.get("/api/gems/:id/photos", async (req, res) => {
+    try {
+      const photos = await storage.getPhotosByGemId(req.params.id);
+      res.json(photos);
+    } catch (error) {
+      res.status(500).json({ error: "Failed to fetch photos" });
+    }
+  });
+
+  // ===== QUESTS =====
+  app.get("/api/quests", async (req, res) => {
+    try {
+      const { region, country } = req.query;
+      let quests = await storage.getQuests();
+
+      if (region && typeof region === "string") {
+        quests = quests.filter(q => q.region === region);
+      }
+      if (country && typeof country === "string") {
+        quests = quests.filter(q => q.country === country);
+      }
+
+      res.json(quests);
+    } catch (error) {
+      res.status(500).json({ error: "Failed to fetch quests" });
+    }
+  });
+
+  app.post("/api/quests", async (req, res) => {
+    try {
+      const result = insertQuestSchema.safeParse(req.body);
+      if (!result.success) {
+        return res.status(400).json({ error: "Invalid quest data", details: result.error.flatten() });
+      }
+
+      const quest = await storage.createQuest(result.data);
+      res.json(quest);
+    } catch (error) {
+      res.status(500).json({ error: "Failed to create quest" });
+    }
+  });
+
+  app.get("/api/quests/:id/messages", async (req, res) => {
+    try {
+      const messages = await storage.getMessagesByQuestId(req.params.id);
+      res.json(messages);
+    } catch (error) {
+      res.status(500).json({ error: "Failed to fetch messages" });
+    }
+  });
+
+  app.post("/api/quests/:id/messages", async (req, res) => {
+    try {
+      const questId = req.params.id;
+      const quest = await storage.getQuestById(questId);
+      if (!quest) {
+        return res.status(404).json({ error: "Quest not found" });
+      }
+
+      const result = insertMessageSchema.safeParse({ ...req.body, questId });
+      if (!result.success) {
+        return res.status(400).json({ error: "Invalid message data", details: result.error.flatten() });
+      }
+
+      const message = await storage.createMessage(result.data);
+      res.json(message);
+    } catch (error) {
+      res.status(500).json({ error: "Failed to create message" });
+    }
+  });
+
+  // ===== OFFLINE PACKS =====
+  app.get("/api/region_pack", async (req, res) => {
+    try {
+      const { region, langs = "it,en,es" } = req.query;
+      if (!region || typeof region !== "string") {
+        return res.status(400).json({ error: "Missing region" });
+      }
+
+      const gems = await storage.getGemsByRegion(region);
+      const countries = [...new Set(gems.map(g => g.country))];
+      const emergency: Record<string, any> = {};
+      
+      for (const c of countries) {
+        emergency[c] = await storage.getEmergencyByCountry(c);
+      }
+
+      // Load phrases
+      let phrases: Record<string, any[]> = {};
+      try {
+        const phrasesPath = path.join(process.cwd(), "data", "phrases.json");
+        if (fs.existsSync(phrasesPath)) {
+          const allPhrases = JSON.parse(fs.readFileSync(phrasesPath, "utf-8"));
+          const langList = String(langs).split(",").map(s => s.trim()).filter(Boolean);
+          phrases = Object.fromEntries(langList.map(l => [l, allPhrases[l] || []]));
+        }
+      } catch (e) {
+        console.error("Failed to load phrases:", e);
+      }
+
+      const rates = await storage.getRates();
+
+      const pack = {
+        version: 1,
+        region,
+        generatedAt: new Date().toISOString(),
+        gems,
+        emergency,
+        phrases,
+        rates
+      };
+
+      res.json(pack);
+    } catch (error) {
+      res.status(500).json({ error: "Failed to generate region pack" });
+    }
+  });
+
+  // ===== RATES =====
+  app.get("/api/rates", async (req, res) => {
+    try {
+      const rates = await storage.getRates();
+      res.json(rates);
+    } catch (error) {
+      res.status(500).json({ error: "Failed to fetch rates" });
+    }
+  });
+
+  app.post("/api/rates", async (req, res) => {
+    try {
+      const { base, map } = req.body;
+      if (!base || !map || typeof map !== "object") {
+        return res.status(400).json({ error: "Expected { base, map }" });
+      }
+      
+      const rates = await storage.updateRates({ base, map, updatedAt: null });
+      res.json(rates);
+    } catch (error) {
+      res.status(500).json({ error: "Failed to update rates" });
+    }
+  });
+
+  // ===== EMERGENCY =====
+  app.get("/api/emergency", async (req, res) => {
+    try {
+      const { country } = req.query;
+      if (!country || typeof country !== "string") {
+        const emergency = await storage.getEmergency();
+        return res.json(emergency);
+      }
+      const contact = await storage.getEmergencyByCountry(country);
+      res.json(contact);
+    } catch (error) {
+      res.status(500).json({ error: "Failed to fetch emergency contacts" });
+    }
+  });
 
   return httpServer;
 }

@@ -1,0 +1,74 @@
+{
+  "it": [
+    { "phrase": "Buongiorno", "translation": "Good morning", "category": "greeting" },
+    { "phrase": "Grazie", "translation": "Thank you", "category": "courtesy" },
+    { "phrase": "Per favore", "translation": "Please", "category": "courtesy" },
+    { "phrase": "Scusi", "translation": "Excuse me", "category": "courtesy" },
+    { "phrase": "Dov'è...?", "translation": "Where is...?", "category": "directions" },
+    { "phrase": "Quanto costa?", "translation": "How much does it cost?", "category": "shopping" },
+    { "phrase": "Posso avere il conto?", "translation": "Can I have the bill?", "category": "restaurant" },
+    { "phrase": "Aiuto!", "translation": "Help!", "category": "emergency" },
+    { "phrase": "Ho bisogno di un medico", "translation": "I need a doctor", "category": "emergency" },
+    { "phrase": "Non parlo italiano", "translation": "I don't speak Italian", "category": "communication" }
+  ],
+  "en": [
+    { "phrase": "Hello", "translation": "Hello", "category": "greeting" },
+    { "phrase": "Thank you", "translation": "Thank you", "category": "courtesy" },
+    { "phrase": "Please", "translation": "Please", "category": "courtesy" },
+    { "phrase": "Excuse me", "translation": "Excuse me", "category": "courtesy" },
+    { "phrase": "Where is...?", "translation": "Where is...?", "category": "directions" },
+    { "phrase": "How much?", "translation": "How much?", "category": "shopping" },
+    { "phrase": "Check, please", "translation": "Check, please", "category": "restaurant" },
+    { "phrase": "Help!", "translation": "Help!", "category": "emergency" },
+    { "phrase": "I need a doctor", "translation": "I need a doctor", "category": "emergency" },
+    { "phrase": "Do you speak English?", "translation": "Do you speak English?", "category": "communication" }
+  ],
+  "es": [
+    { "phrase": "Buenos días", "translation": "Good morning", "category": "greeting" },
+    { "phrase": "Gracias", "translation": "Thank you", "category": "courtesy" },
+    { "phrase": "Por favor", "translation": "Please", "category": "courtesy" },
+    { "phrase": "Disculpe", "translation": "Excuse me", "category": "courtesy" },
+    { "phrase": "¿Dónde está...?", "translation": "Where is...?", "category": "directions" },
+    { "phrase": "¿Cuánto cuesta?", "translation": "How much does it cost?", "category": "shopping" },
+    { "phrase": "La cuenta, por favor", "translation": "The bill, please", "category": "restaurant" },
+    { "phrase": "¡Socorro!", "translation": "Help!", "category": "emergency" },
+    { "phrase": "Necesito un médico", "translation": "I need a doctor", "category": "emergency" },
+    { "phrase": "No hablo español", "translation": "I don't speak Spanish", "category": "communication" }
+  ],
+  "no": [
+    { "phrase": "God morgen", "translation": "Good morning", "category": "greeting" },
+    { "phrase": "Takk", "translation": "Thank you", "category": "courtesy" },
+    { "phrase": "Vær så snill", "translation": "Please", "category": "courtesy" },
+    { "phrase": "Unnskyld", "translation": "Excuse me", "category": "courtesy" },
+    { "phrase": "Hvor er...?", "translation": "Where is...?", "category": "directions" },
+    { "phrase": "Hvor mye koster det?", "translation": "How much does it cost?", "category": "shopping" },
+    { "phrase": "Regningen, takk", "translation": "The bill, please", "category": "restaurant" },
+    { "phrase": "Hjelp!", "translation": "Help!", "category": "emergency" },
+    { "phrase": "Jeg trenger en lege", "translation": "I need a doctor", "category": "emergency" },
+    { "phrase": "Snakker du engelsk?", "translation": "Do you speak English?", "category": "communication" }
+  ],
+  "el": [
+    { "phrase": "Καλημέρα", "translation": "Good morning", "category": "greeting" },
+    { "phrase": "Ευχαριστώ", "translation": "Thank you", "category": "courtesy" },
+    { "phrase": "Παρακαλώ", "translation": "Please", "category": "courtesy" },
+    { "phrase": "Συγγνώμη", "translation": "Excuse me", "category": "courtesy" },
+    { "phrase": "Πού είναι...;", "translation": "Where is...?", "category": "directions" },
+    { "phrase": "Πόσο κοστίζει;", "translation": "How much does it cost?", "category": "shopping" },
+    { "phrase": "Τον λογαριασμό, παρακαλώ", "translation": "The bill, please", "category": "restaurant" },
+    { "phrase": "Βοήθεια!", "translation": "Help!", "category": "emergency" },
+    { "phrase": "Χρειάζομαι γιατρό", "translation": "I need a doctor", "category": "emergency" },
+    { "phrase": "Μιλάτε αγγλικά;", "translation": "Do you speak English?", "category": "communication" }
+  ],
+  "pt": [
+    { "phrase": "Bom dia", "translation": "Good morning", "category": "greeting" },
+    { "phrase": "Obrigado/a", "translation": "Thank you", "category": "courtesy" },
+    { "phrase": "Por favor", "translation": "Please", "category": "courtesy" },
+    { "phrase": "Com licença", "translation": "Excuse me", "category": "courtesy" },
+    { "phrase": "Onde fica...?", "translation": "Where is...?", "category": "directions" },
+    { "phrase": "Quanto custa?", "translation": "How much does it cost?", "category": "shopping" },
+    { "phrase": "A conta, por favor", "translation": "The bill, please", "category": "restaurant" },
+    { "phrase": "Socorro!", "translation": "Help!", "category": "emergency" },
+    { "phrase": "Preciso de um médico", "translation": "I need a doctor", "category": "emergency" },
+    { "phrase": "Fala inglês?", "translation": "Do you speak English?", "category": "communication" }
+  ]
+}
