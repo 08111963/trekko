@@ -25,7 +25,7 @@
         ],
         "notes": "Road is seasonal; ask locally in Babin Do or book a shared 4x4."
       },
-      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Lukomir_village.jpg"
+      "image": "/gem_images/gem_101.jpg"
     },
     {
       "id": "gem_102",
@@ -52,7 +52,7 @@
         ],
         "notes": "Best reached by shared 4x4 in summer; bring layers (it gets cold)."
       },
-      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Prokosko_Lake_2013.jpg"
+      "image": "/gem_images/gem_102.jpg"
     },
     {
       "id": "gem_103",
@@ -81,7 +81,7 @@
         ],
         "notes": "Take a marshrutka toward Orhei, then local taxi to Butuceni/Trebujeni."
       },
-      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Orheiul_Vechi_-_panoramio.jpg"
+      "image": "/gem_images/gem_103.jpg"
     },
     {
       "id": "gem_104",
@@ -108,7 +108,7 @@
         ],
         "notes": "Bus to Rezina, then taxi to Țipova. Wear grippy shoes."
       },
-      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Tipova_Monastery.jpg"
+      "image": "/gem_images/gem_104.jpg"
     },
     {
       "id": "gem_105",
@@ -137,7 +137,7 @@
         ],
         "notes": "Ask at Peja bus station for Rugova/Kuqishtë minibuses."
       },
-      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Rugova_Gorge.jpg"
+      "image": "/gem_images/gem_105.jpg"
     },
     {
       "id": "gem_106",
@@ -165,7 +165,7 @@
         ],
         "notes": "Bus toward Malisheva, then short taxi or walk to the park entrance."
       },
-      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Mirusha_waterfalls.jpg"
+      "image": "/gem_images/gem_106.jpg"
     },
     {
       "id": "gem_107",
@@ -193,7 +193,7 @@
         ],
         "notes": "Shared taxis leave when full; ask around the main square."
       },
-      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Benja_Thermal_Baths.jpg"
+      "image": "/gem_images/gem_107.jpg"
     },
     {
       "id": "gem_108",
@@ -220,7 +220,7 @@
         ],
         "notes": "Minibuses are irregular. For rafting, go with a licensed local operator."
       },
-      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Osum_Canyon_Albania.jpg"
+      "image": "/gem_images/gem_108.jpg"
     },
     {
       "id": "gem_109",
@@ -247,7 +247,7 @@
         ],
         "notes": "Classic route: Shkodër → Koman ferry → Fierza → Valbona. Book in season."
       },
-      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Valbona_Valley.jpg"
+      "image": "/gem_images/gem_109.jpg"
     },
     {
       "id": "gem_110",
@@ -274,7 +274,7 @@
         ],
         "notes": "Base in Plav or Gusinje; trailheads often need short taxi rides."
       },
-      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Prokletije_Mountains.jpg"
+      "image": "/gem_images/gem_110.jpg"
     },
     {
       "id": "gem_111",
@@ -302,7 +302,7 @@
         ],
         "notes": "Buses run daily from Skopje; walkable once you arrive."
       },
-      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Kratovo_town_North_Macedonia.jpg"
+      "image": "/gem_images/gem_111.jpg"
     },
     {
       "id": "gem_112",
@@ -328,7 +328,7 @@
         ],
         "notes": "Public transport is sparse; taxi or rental works best."
       },
-      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Kokino_observatory.jpg"
+      "image": "/gem_images/gem_112.jpg"
     },
     {
       "id": "gem_113",
@@ -355,7 +355,7 @@
         ],
         "notes": "Most visitors go by car; buses get you close, taxis finish the job."
       },
-      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Uvac_meanders.jpg"
+      "image": "/gem_images/gem_113.jpg"
     },
     {
       "id": "gem_114",
@@ -382,7 +382,7 @@
         ],
         "notes": "From Kuršumlija, taxis or local rides to the site entrance."
       },
-      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Djavolja_varos_Serbia.jpg"
+      "image": "/gem_images/gem_114.jpg"
     },
     {
       "id": "gem_115",
@@ -409,7 +409,7 @@
         ],
         "notes": "Buses go to Smolyan area; last stretch often by taxi."
       },
-      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Trigrad_Gorge_Bulgaria.jpg"
+      "image": "/gem_images/gem_115.jpg"
     },
     {
       "id": "gem_116",
@@ -435,7 +435,7 @@
         ],
         "notes": "No reliable public transport; best with shared ride."
       },
-      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Belintash_sanctuary.jpg"
+      "image": "/gem_images/gem_116.jpg"
     },
     {
       "id": "gem_117",
@@ -462,7 +462,7 @@
         ],
         "notes": "Regional buses run, but check times (they’re not frequent)."
       },
-      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Rimetea_village_Romania.jpg"
+      "image": "/gem_images/gem_117.jpg"
     },
     {
       "id": "gem_118",
@@ -488,7 +488,7 @@
         ],
         "notes": "Apuseni public transport is limited; plan last-mile taxi."
       },
-      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Scarisoara_Ice_Cave.jpg"
+      "image": "/gem_images/gem_118.jpg"
     },
     {
       "id": "gem_asia_001",
@@ -515,7 +515,7 @@
         ],
         "notes": "Ask for 'Song-Kul' at the bazaar/terminal."
       },
-      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Song-Kul_2015_02.jpg"
+      "image": "/gem_images/gem_asia_001.jpg"
     },
     {
       "id": "gem_asia_002",
@@ -541,7 +541,7 @@
         ],
         "notes": "Departures are frequent from the bazaar."
       },
-      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Walnut_forest_Arslanbob.jpg"
+      "image": "/gem_images/gem_asia_002.jpg"
     },
     {
       "id": "gem_asia_003",
@@ -565,7 +565,7 @@
         "departures": [],
         "notes": "Permits/checkpoints can apply. Ask locally first."
       },
-      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Yamchun_fortress_and_Wakhan_valley_%2831701709151%29.jpg"
+      "image": "/gem_images/gem_asia_003.jpg"
     },
     {
       "id": "gem_asia_004",
@@ -589,7 +589,7 @@
         "departures": [],
         "notes": "Bring cash + layers. Nights are cold even in summer."
       },
-      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Karakul_lake_in_Pamir.jpg"
+      "image": "/gem_images/gem_asia_004.jpg"
     },
     {
       "id": "gem_asia_005",
@@ -615,7 +615,7 @@
         ],
         "notes": "Local guide recommended if solo."
       },
-      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Kulikalon_Lake_and_Fann_Mountains%2C_Tajikistan.jpg"
+      "image": "/gem_images/gem_asia_005.jpg"
     },
     {
       "id": "gem_asia_006",
@@ -642,7 +642,7 @@
         ],
         "notes": "Arrive early for seats."
       },
-      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Nong_Khiaw.JPG"
+      "image": "/gem_images/gem_asia_006.jpg"
     },
     {
       "id": "gem_asia_007",
@@ -669,7 +669,7 @@
         ],
         "notes": "Ask for 'Tad Lo' at the south terminal."
       },
-      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Tad_Hang_waterfalls%2C_Tad_Lo_village%2C_Bolaven_Plateau%2C_Laos.jpg"
+      "image": "/gem_images/gem_asia_007.jpg"
     },
     {
       "id": "gem_asia_008",
@@ -693,7 +693,7 @@
         "departures": [],
         "notes": "Agree price with the boatman before boarding."
       },
-      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Ratargul_Swamp_Forest%2C_Sylhet..jpg"
+      "image": "/gem_images/gem_asia_008.jpg"
     },
     {
       "id": "gem_asia_009",
@@ -717,7 +717,7 @@
         "departures": [],
         "notes": "Permits can be required depending on route/area."
       },
-      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Boga_Lake_11.jpg"
+      "image": "/gem_images/gem_asia_009.jpg"
     },
     {
       "id": "gem_asia_010",
@@ -743,7 +743,7 @@
         ],
         "notes": "Schedules can change. Confirm the day before."
       },
-      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Atauro_Island_Timor_Leste.jpg"
+      "image": "/gem_images/gem_asia_010.jpg"
     },
     {
       "id": "gem_asia_011",
@@ -767,7 +767,7 @@
         "departures": [],
         "notes": "Best with scooter/driver; roads can be rough."
       },
-      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Air_Terjun_Lapopu%2C_Sumba_Barat.jpg"
+      "image": "/gem_images/gem_asia_011.jpg"
     },
     {
       "id": "gem_asia_012",
@@ -793,7 +793,7 @@
         ],
         "notes": "Arunachal requires an Inner Line Permit (ILP)."
       },
-      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Ziro_valley_view.jpg"
+      "image": "/gem_images/gem_asia_012.jpg"
     },
     {
       "id": "gem_afr_001",
@@ -819,7 +819,7 @@
         ],
         "notes": "Go early to avoid bigger groups."
       },
-      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Stilt_houses_in_Ganvi%C3%A9_%2833680913086%29.jpg"
+      "image": "/gem_images/gem_afr_001.jpg"
     },
     {
       "id": "gem_afr_002",
@@ -843,7 +843,7 @@
         "departures": [],
         "notes": "Ask for a village guide."
       },
-      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Chutes_de_Tanougou.JPG"
+      "image": "/gem_images/gem_afr_002.jpg"
     },
     {
       "id": "gem_afr_003",
@@ -867,7 +867,7 @@
         "departures": [],
         "notes": "Best with a local fixer/guide."
       },
-      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Koutammakou_Togo.jpg"
+      "image": "/gem_images/gem_afr_003.jpg"
     },
     {
       "id": "gem_afr_004",
@@ -891,7 +891,7 @@
         "departures": [],
         "notes": "Start early for cooler temps."
       },
-      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Mount_Agou_Togo.jpg"
+      "image": "/gem_images/gem_afr_004.jpg"
     },
     {
       "id": "gem_afr_005",
@@ -915,7 +915,7 @@
         "departures": [],
         "notes": "Use local boats for lesser-known islands."
       },
-      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Lake_Bunyonyi_Uganda.jpg"
+      "image": "/gem_images/gem_afr_005.jpg"
     },
     {
       "id": "gem_afr_006",
@@ -939,7 +939,7 @@
         "departures": [],
         "notes": "Don’t do only the main waterfall."
       },
-      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Sipi_Falls_Uganda.jpg"
+      "image": "/gem_images/gem_afr_006.jpg"
     },
     {
       "id": "gem_afr_007",
@@ -963,7 +963,7 @@
         "departures": [],
         "notes": "Ferry timetables change often."
       },
-      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Beach_on_Likoma_Island%2C_Malawi.JPG"
+      "image": "/gem_images/gem_afr_007.jpg"
     },
     {
       "id": "gem_afr_008",
@@ -987,7 +987,7 @@
         "departures": [],
         "notes": "Steep road: use an experienced driver."
       },
-      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Livingstoniamountainsmalawi.jpg"
+      "image": "/gem_images/gem_afr_008.jpg"
     },
     {
       "id": "gem_afr_009",
@@ -1011,7 +1011,7 @@
         "departures": [],
         "notes": "Boat logistics vary. Ask at the port."
       },
-      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Ibo_Island_Mozambique_%2835192061342%29.jpg"
+      "image": "/gem_images/gem_afr_009.jpg"
     },
     {
       "id": "gem_afr_010",
@@ -1037,7 +1037,7 @@
         ],
         "notes": "Local guesthouses keep costs low."
       },
-      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Mozambique_Island_Bridge_%2814181780200%29.jpg"
+      "image": "/gem_images/gem_afr_010.jpg"
     },
     {
       "id": "gem_afr_011",
@@ -1061,7 +1061,7 @@
         "departures": [],
         "notes": "Weather changes fast; guide recommended."
       },
-      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Lagoa_Am%C3%A9lia.jpg"
+      "image": "/gem_images/gem_afr_011.jpg"
     },
     {
       "id": "gem_afr_012",
@@ -1085,7 +1085,7 @@
         "departures": [],
         "notes": "Avoid peak weeks for fewer crowds."
       },
-      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Ville_de_OUSSOUYE.jpg"
+      "image": "/gem_images/gem_afr_012.jpg"
     }
   ],
   "quests": [

@@ -1,0 +1,30 @@
+#!/bin/bash
+# Asia gems
+curl -sL -o gem_asia_001.jpg "https://upload.wikimedia.org/wikipedia/commons/thumb/0/01/Song-Kul_2015_02.jpg/1280px-Song-Kul_2015_02.jpg"
+curl -sL -o gem_asia_002.jpg "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4e/Arslanbob_walnut_forest.jpg/1280px-Arslanbob_walnut_forest.jpg"
+curl -sL -o gem_asia_003.jpg "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e9/Yamchun_fortress_and_Wakhan_valley_%2831701709151%29.jpg/1280px-Yamchun_fortress_and_Wakhan_valley_%2831701709151%29.jpg"
+curl -sL -o gem_asia_004.jpg "https://upload.wikimedia.org/wikipedia/commons/thumb/5/56/Karakul_lake_in_Pamir.jpg/1280px-Karakul_lake_in_Pamir.jpg"
+curl -sL -o gem_asia_005.jpg "https://upload.wikimedia.org/wikipedia/commons/thumb/6/67/Kulikalon_Lake_and_Fann_Mountains%2C_Tajikistan.jpg/1280px-Kulikalon_Lake_and_Fann_Mountains%2C_Tajikistan.jpg"
+curl -sL -o gem_asia_006.jpg "https://upload.wikimedia.org/wikipedia/commons/thumb/2/22/Nong_Khiaw.JPG/1280px-Nong_Khiaw.JPG"
+curl -sL -o gem_asia_007.jpg "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cb/Tad_Hang_waterfalls%2C_Tad_Lo_village%2C_Bolaven_Plateau%2C_Laos.jpg/1280px-Tad_Hang_waterfalls%2C_Tad_Lo_village%2C_Bolaven_Plateau%2C_Laos.jpg"
+curl -sL -o gem_asia_008.jpg "https://upload.wikimedia.org/wikipedia/commons/thumb/0/02/Ratargul_Swamp_Forest%2C_Sylhet..jpg/1280px-Ratargul_Swamp_Forest%2C_Sylhet..jpg"
+curl -sL -o gem_asia_009.jpg "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7d/Boga_Lake_11.jpg/1280px-Boga_Lake_11.jpg"
+curl -sL -o gem_asia_010.jpg "https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Atauro_Island_East_Timor.jpg/1280px-Atauro_Island_East_Timor.jpg"
+curl -sL -o gem_asia_011.jpg "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a9/Air_Terjun_Lapopu%2C_Sumba_Barat.jpg/1280px-Air_Terjun_Lapopu%2C_Sumba_Barat.jpg"
+curl -sL -o gem_asia_012.jpg "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c6/Ziro_valley_view.jpg/1280px-Ziro_valley_view.jpg"
+
+# Africa gems
+curl -sL -o gem_afr_001.jpg "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c1/Stilt_houses_in_Ganvi%C3%A9_%2833680913086%29.jpg/1280px-Stilt_houses_in_Ganvi%C3%A9_%2833680913086%29.jpg"
+curl -sL -o gem_afr_002.jpg "https://upload.wikimedia.org/wikipedia/commons/thumb/7/78/Chutes_de_Tanougou.JPG/1280px-Chutes_de_Tanougou.JPG"
+curl -sL -o gem_afr_003.jpg "https://upload.wikimedia.org/wikipedia/commons/thumb/3/36/Koutammakou_landscape.jpg/1280px-Koutammakou_landscape.jpg"
+curl -sL -o gem_afr_004.jpg "https://upload.wikimedia.org/wikipedia/commons/thumb/f/ff/Mont_Agou_Togo.jpg/1280px-Mont_Agou_Togo.jpg"
+curl -sL -o gem_afr_005.jpg "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5d/Lake_Bunyonyi.jpg/1280px-Lake_Bunyonyi.jpg"
+curl -sL -o gem_afr_006.jpg "https://upload.wikimedia.org/wikipedia/commons/thumb/6/62/Sipi_Falls%2C_Uganda.jpg/1280px-Sipi_Falls%2C_Uganda.jpg"
+curl -sL -o gem_afr_007.jpg "https://upload.wikimedia.org/wikipedia/commons/thumb/9/91/Beach_on_Likoma_Island%2C_Malawi.JPG/1280px-Beach_on_Likoma_Island%2C_Malawi.JPG"
+curl -sL -o gem_afr_008.jpg "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9f/Livingstoniamountainsmalawi.jpg/1280px-Livingstoniamountainsmalawi.jpg"
+curl -sL -o gem_afr_009.jpg "https://upload.wikimedia.org/wikipedia/commons/thumb/6/60/Ibo_Island_Mozambique_%2835192061342%29.jpg/1280px-Ibo_Island_Mozambique_%2835192061342%29.jpg"
+curl -sL -o gem_afr_010.jpg "https://upload.wikimedia.org/wikipedia/commons/thumb/3/36/Mozambique_Island_Bridge_%2814181780200%29.jpg/1280px-Mozambique_Island_Bridge_%2814181780200%29.jpg"
+curl -sL -o gem_afr_011.jpg "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ac/Lagoa_Am%C3%A9lia.jpg/1280px-Lagoa_Am%C3%A9lia.jpg"
+curl -sL -o gem_afr_012.jpg "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e2/Ville_de_OUSSOUYE.jpg/1280px-Ville_de_OUSSOUYE.jpg"
+
+echo "Asia and Africa gems done"
