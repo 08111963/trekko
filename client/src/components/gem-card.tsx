@@ -17,16 +17,16 @@ const typeColors: Record<string, string> = {
   Urban: "bg-gray-500/90 text-white",
 };
 
-const placeholderImages: Record<string, string> = {
-  Beach: "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=400&h=300&fit=crop",
-  Nature: "https://images.unsplash.com/photo-1441974231531-c6227db76b6e?w=400&h=300&fit=crop",
-  Cultural: "https://images.unsplash.com/photo-1539650116574-8efeb43e2750?w=400&h=300&fit=crop",
-  Adventure: "https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?w=400&h=300&fit=crop",
-  Urban: "https://images.unsplash.com/photo-1480714378408-67cf0d13bc1b?w=400&h=300&fit=crop",
+const fallbackImages: Record<string, string> = {
+  Beach: "/stock_images/cala_goloritze_beach_0974b53f.jpg",
+  Nature: "/stock_images/plitvice_lakes_croat_4d97cd27.jpg",
+  Cultural: "/stock_images/meteora_monasteries__c84fb52e.jpg",
+  Adventure: "/stock_images/trolltunga_norway_cl_b0ed19e8.jpg",
+  Urban: "/stock_images/sintra_pena_palace_p_b8408c84.jpg",
 };
 
 export function GemCard({ gem }: GemCardProps) {
-  const imageUrl = placeholderImages[gem.type] || placeholderImages.Nature;
+  const imageUrl = gem.image || fallbackImages[gem.type] || fallbackImages.Nature;
 
   return (
     <Link href={`/gem/${gem.id}`}>

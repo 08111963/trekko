@@ -9,6 +9,7 @@ export const gemSchema = z.object({
   type: z.string(),
   lat: z.number(),
   lng: z.number(),
+  image: z.string().optional(),
   hiddenScore: z.number().min(1).max(5),
   visitorsYear: z.number().default(0),
   bestSeason: z.string().optional(),
