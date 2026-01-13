@@ -3,7 +3,7 @@ import L from "leaflet";
 import { Card, CardContent } from "@/components/ui/card";
 import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
-import { X, MapPin, Calendar, DollarSign, Mountain, Navigation2 } from "lucide-react";
+import { X, Calendar, DollarSign, Mountain, Navigation2 } from "lucide-react";
 import { HiddenScore } from "@/components/hidden-score";
 import { Link } from "wouter";
 import type { Gem } from "@shared/schema";
