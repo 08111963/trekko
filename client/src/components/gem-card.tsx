@@ -26,7 +26,8 @@ const fallbackImages: Record<string, string> = {
 };
 
 export function GemCard({ gem }: GemCardProps) {
-  const imageUrl = gem.image || fallbackImages[gem.type] || fallbackImages.Nature;
+  const baseImageUrl = gem.image || fallbackImages[gem.type] || fallbackImages.Nature;
+  const imageUrl = `${baseImageUrl}?v=2`;
 
   return (
     <Link href={`/gem/${gem.id}`}>

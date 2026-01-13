@@ -75,7 +75,8 @@ export default function GemDetail() {
     );
   }
 
-  const imageUrl = gem.image || fallbackImages[gem.type] || fallbackImages.Nature;
+  const baseImageUrl = gem.image || fallbackImages[gem.type] || fallbackImages.Nature;
+  const imageUrl = `${baseImageUrl}?v=2`;
 
   return (
     <div className="min-h-screen bg-background">
