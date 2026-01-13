@@ -9,8 +9,10 @@ Viaggi is a travel discovery platform for finding and sharing hidden travel dest
 - Added travel-inspired color scheme (ocean blues, warm earth tones)
 - Created gem discovery cards with hidden score visualization
 - Built quest board with messaging functionality
-- Added offline pack download feature
+- Added offline pack download feature with IndexedDB storage (localForage)
 - Implemented theme toggle (light/dark mode)
+- Added photo upload with EXIF verification (GPS + timestamp check)
+- Offline-aware hooks for gems, rates, emergency contacts
 
 ## User Preferences
 
@@ -41,7 +43,7 @@ Preferred communication style: Simple, everyday language.
 - **Gems**: Hidden travel destinations with location, hidden score (1-5), transport info, and metadata
 - **Quests**: Travel requests from users seeking recommendations, with interests and budget
 - **Messages**: Communication threads attached to quests
-- **Photos**: Images attached to gems with EXIF metadata support
+- **Photos**: Images attached to gems with EXIF verification (GPS < 300m + plausible timestamp = verified)
 - **Rates**: Currency exchange rates for travel budgeting
 - **Emergency**: Country-specific emergency contact information
 
