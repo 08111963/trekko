@@ -17,17 +17,45 @@ const typeColors: Record<string, string> = {
   Urban: "bg-gray-500/90 text-white",
 };
 
-const fallbackImages: Record<string, string> = {
-  Beach: "/gem_images/turquoise_water_beac_ccdd52cf.jpg",
-  Nature: "/gem_images/waterfalls_green_for_73f0406d.jpg",
-  Cultural: "/gem_images/stone_monastery_moun_bc633d56.jpg",
-  Adventure: "/gem_images/cliff_edge_rock_norw_86b07a88.jpg",
-  Urban: "/gem_images/colorful_castle_port_c5806591.jpg",
+const fallbackImages: Record<string, string[]> = {
+  Beach: [
+    "/gem_images/tropical_beach_turqu_acddb802.jpg",
+    "/gem_images/tropical_beach_turqu_f4491a37.jpg",
+  ],
+  Nature: [
+    "/gem_images/lake_forest_nature_l_aadd6ddd.jpg",
+    "/gem_images/lake_forest_nature_l_6e148820.jpg",
+    "/gem_images/lake_forest_nature_l_d94108a8.jpg",
+  ],
+  Cultural: [
+    "/gem_images/ancient_temple_monas_4a199d14.jpg",
+    "/gem_images/ancient_temple_monas_9cba4267.jpg",
+    "/gem_images/ancient_temple_monas_ce897e80.jpg",
+  ],
+  Adventure: [
+    "/gem_images/mountain_hiking_adve_a36c5275.jpg",
+    "/gem_images/mountain_hiking_adve_549ee0f1.jpg",
+    "/gem_images/mountain_hiking_adve_bc423f60.jpg",
+  ],
+  Relax: [
+    "/gem_images/spa_wellness_relaxat_d352b287.jpg",
+    "/gem_images/spa_wellness_relaxat_b6895744.jpg",
+  ],
+  Urban: [
+    "/gem_images/ancient_temple_monas_4a199d14.jpg",
+  ],
 };
 
+function getImageForGem(gem: Gem): string {
+  if (gem.image) return gem.image;
+  const images = fallbackImages[gem.type] || fallbackImages.Nature;
+  const hash = gem.id.split('').reduce((acc, char) => acc + char.charCodeAt(0), 0);
+  return images[hash % images.length];
+}
+
 export function GemCard({ gem }: GemCardProps) {
-  const baseImageUrl = gem.image || fallbackImages[gem.type] || fallbackImages.Nature;
-  const imageUrl = `${baseImageUrl}?v=2`;
+  const baseImageUrl = getImageForGem(gem);
+  const imageUrl = `${baseImageUrl}?v=3`;
 
   return (
     <Link href={`/gem/${gem.id}`}>
