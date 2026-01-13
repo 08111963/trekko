@@ -23,8 +23,10 @@ import {
   AlertDialogTrigger,
 } from "@/components/ui/alert-dialog";
 import { useToast } from "@/hooks/use-toast";
+import { useOfflineRates, useOfflineEmergency } from "@/hooks/use-offline-query";
+import { useOffline } from "@/lib/offline-provider";
 import { offlineStorage, type DownloadedRegion } from "@/lib/offline-storage";
-import type { Region, RegionPack, Rates } from "@shared/schema";
+import type { Region, RegionPack } from "@shared/schema";
 
 function formatBytes(bytes: number): string {
   if (bytes < 1024) return bytes + " B";
@@ -37,34 +39,19 @@ export default function Offline() {
   const [deletingRegion, setDeletingRegion] = useState<string | null>(null);
   const [downloadedRegions, setDownloadedRegions] = useState<DownloadedRegion[]>([]);
   const [totalSize, setTotalSize] = useState(0);
-  const [isOnline, setIsOnline] = useState(navigator.onLine);
   const { toast } = useToast();
+  const { isOnline, refreshDownloadedRegions } = useOffline();
 
   const { data: regions, isLoading: regionsLoading } = useQuery<Region[]>({
     queryKey: ["/api/regions"],
+    enabled: isOnline,
   });
 
-  const { data: rates } = useQuery<Rates>({
-    queryKey: ["/api/rates"],
-  });
-
-  const { data: emergency } = useQuery<Record<string, { police?: string; medical?: string; fire?: string; embassy?: string; notes?: string }>>({
-    queryKey: ["/api/emergency"],
-  });
+  const { data: rates } = useOfflineRates();
+  const { data: emergency } = useOfflineEmergency();
 
   useEffect(() => {
     loadDownloadedRegions();
-
-    const handleOnline = () => setIsOnline(true);
-    const handleOffline = () => setIsOnline(false);
-
-    window.addEventListener("online", handleOnline);
-    window.addEventListener("offline", handleOffline);
-
-    return () => {
-      window.removeEventListener("online", handleOnline);
-      window.removeEventListener("offline", handleOffline);
-    };
   }, []);
 
   const loadDownloadedRegions = async () => {
@@ -72,6 +59,7 @@ export default function Offline() {
     setDownloadedRegions(regions);
     const size = await offlineStorage.getTotalSize();
     setTotalSize(size);
+    await refreshDownloadedRegions();
   };
 
   const isRegionDownloaded = (regionName: string): boolean => {

@@ -1,12 +1,14 @@
 import { useRoute, Link } from "wouter";
 import { useQuery } from "@tanstack/react-query";
-import { ArrowLeft, MapPin, Calendar, Mountain, Wallet, Bus, Users, Camera } from "lucide-react";
+import { ArrowLeft, MapPin, Calendar, Mountain, Wallet, Bus, Users, Camera, WifiOff } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { Badge } from "@/components/ui/badge";
 import { Skeleton } from "@/components/ui/skeleton";
 import { HiddenScore } from "@/components/hidden-score";
-import type { Gem, Photo } from "@shared/schema";
+import { useOfflineGemById } from "@/hooks/use-offline-query";
+import { useOffline } from "@/lib/offline-provider";
+import type { Photo } from "@shared/schema";
 
 const placeholderImages: Record<string, string> = {
   Beach: "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=800&h=600&fit=crop",
@@ -27,17 +29,14 @@ const typeColors: Record<string, string> = {
 export default function GemDetail() {
   const [match, params] = useRoute("/gem/:id");
   const gemId = params?.id;
+  const { isOnline } = useOffline();
 
-  const { data: gems, isLoading } = useQuery<Gem[]>({
-    queryKey: ["/api/gems"],
-  });
+  const { gem, isLoading, isOfflineData } = useOfflineGemById(gemId);
 
   const { data: photos } = useQuery<Photo[]>({
     queryKey: ["/api/gems", gemId, "photos"],
-    enabled: !!gemId,
+    enabled: !!gemId && isOnline,
   });
-
-  const gem = gems?.find((g) => g.id === gemId);
 
   if (isLoading) {
     return (
@@ -94,11 +93,19 @@ export default function GemDetail() {
             className="h-full w-full object-cover"
           />
           <div className="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-transparent" />
-          <Badge
-            className={`absolute top-4 left-4 ${typeColors[gem.type] || typeColors.Nature}`}
-          >
-            {gem.type}
-          </Badge>
+          <div className="absolute top-4 left-4 flex gap-2">
+            <Badge
+              className={typeColors[gem.type] || typeColors.Nature}
+            >
+              {gem.type}
+            </Badge>
+            {isOfflineData && (
+              <Badge variant="secondary" className="gap-1 text-amber-600 dark:text-amber-400">
+                <WifiOff className="h-3 w-3" />
+                Offline
+              </Badge>
+            )}
+          </div>
           <div className="absolute bottom-4 left-4 right-4">
             <h1 className="text-3xl md:text-4xl font-bold text-white mb-2">{gem.name}</h1>
             <div className="flex items-center gap-2 text-white/90">

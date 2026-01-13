@@ -5,16 +5,18 @@ import { Button } from "@/components/ui/button";
 import { Card, CardContent } from "@/components/ui/card";
 import { Skeleton } from "@/components/ui/skeleton";
 import { GemCard } from "@/components/gem-card";
+import { useOfflineGems } from "@/hooks/use-offline-query";
+import { useOffline } from "@/lib/offline-provider";
 import heroImage from "@assets/generated_images/dramatic_hidden_gem_coast.png";
-import type { Gem, Region } from "@shared/schema";
+import type { Region } from "@shared/schema";
 
 export default function Home() {
-  const { data: gems, isLoading: gemsLoading } = useQuery<Gem[]>({
-    queryKey: ["/api/gems"],
-  });
+  const { data: gems, isLoading: gemsLoading } = useOfflineGems();
+  const { isOnline } = useOffline();
 
   const { data: regions, isLoading: regionsLoading } = useQuery<Region[]>({
     queryKey: ["/api/regions"],
+    enabled: isOnline,
   });
 
   const featuredGems = gems?.slice(0, 3) || [];

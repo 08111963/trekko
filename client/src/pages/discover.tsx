@@ -1,7 +1,7 @@
 import { useState, useMemo, useCallback } from "react";
 import { useQuery } from "@tanstack/react-query";
 import { useSearch } from "wouter";
-import { Search, Filter, X, SlidersHorizontal, List, Map, Navigation, Loader2 } from "lucide-react";
+import { Search, Filter, X, SlidersHorizontal, List, Map, Navigation, Loader2, WifiOff } from "lucide-react";
 import { Input } from "@/components/ui/input";
 import { Button } from "@/components/ui/button";
 import { Card, CardContent } from "@/components/ui/card";
@@ -25,7 +25,9 @@ import { Slider } from "@/components/ui/slider";
 import { GemCard } from "@/components/gem-card";
 import { GemMap } from "@/components/gem-map";
 import { HiddenScore } from "@/components/hidden-score";
-import type { Gem, Region } from "@shared/schema";
+import { useOfflineGems } from "@/hooks/use-offline-query";
+import { useOffline } from "@/lib/offline-provider";
+import type { Region } from "@shared/schema";
 
 const GEM_TYPES = ["Beach", "Nature", "Cultural", "Adventure", "Urban"];
 const DISTANCE_OPTIONS = [25, 50, 100, 250, 500];
@@ -58,12 +60,12 @@ export default function Discover() {
   const [locationLoading, setLocationLoading] = useState(false);
   const [locationError, setLocationError] = useState<string | null>(null);
 
-  const { data: gems, isLoading: gemsLoading } = useQuery<Gem[]>({
-    queryKey: ["/api/gems"],
-  });
+  const { data: gems, isLoading: gemsLoading, isOfflineData } = useOfflineGems();
+  const { isOnline } = useOffline();
 
   const { data: regions } = useQuery<Region[]>({
     queryKey: ["/api/regions"],
+    enabled: isOnline,
   });
 
   const requestLocation = useCallback(() => {
@@ -273,6 +275,12 @@ export default function Discover() {
               </p>
             </div>
             <div className="flex items-center gap-2">
+              {isOfflineData && (
+                <Badge variant="secondary" className="gap-1 text-amber-600 dark:text-amber-400">
+                  <WifiOff className="h-3 w-3" />
+                  Offline Data
+                </Badge>
+              )}
               <Button
                 variant={viewMode === "list" ? "default" : "outline"}
                 size="sm"
