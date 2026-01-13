@@ -24,8 +24,7 @@
           "09:00"
         ],
         "notes": "Road is seasonal; ask locally in Babin Do or book a shared 4x4."
-      },
-      "image": "/gem_images/lukomir_village_bosn_84e3583b.jpg"
+      }
     },
     {
       "id": "gem_102",
@@ -51,8 +50,7 @@
           "11:00"
         ],
         "notes": "Best reached by shared 4x4 in summer; bring layers (it gets cold)."
-      },
-      "image": "/gem_images/prokosko_lake_bosnia_d7006971.jpg"
+      }
     },
     {
       "id": "gem_103",
@@ -80,8 +78,7 @@
           "15:30"
         ],
         "notes": "Take a marshrutka toward Orhei, then local taxi to Butuceni/Trebujeni."
-      },
-      "image": "/gem_images/orheiul_vechi_moldov_caf9ece3.jpg"
+      }
     },
     {
       "id": "gem_104",
@@ -107,8 +104,7 @@
           "12:00"
         ],
         "notes": "Bus to Rezina, then taxi to Țipova. Wear grippy shoes."
-      },
-      "image": "/gem_images/tipova_cave_monaster_ce159c11.jpg"
+      }
     },
     {
       "id": "gem_105",
@@ -136,8 +132,7 @@
           "16:00"
         ],
         "notes": "Ask at Peja bus station for Rugova/Kuqishtë minibuses."
-      },
-      "image": "/gem_images/rugova_canyon_kosovo_3954d430.jpg"
+      }
     },
     {
       "id": "gem_106",
@@ -164,8 +159,7 @@
           "15:30"
         ],
         "notes": "Bus toward Malisheva, then short taxi or walk to the park entrance."
-      },
-      "image": "/gem_images/mirusha_waterfalls_k_9fd9ac0f.jpg"
+      }
     },
     {
       "id": "gem_107",
@@ -192,8 +186,7 @@
           "16:00"
         ],
         "notes": "Shared taxis leave when full; ask around the main square."
-      },
-      "image": "/gem_images/benje_thermal_baths__c451ba31.jpg"
+      }
     },
     {
       "id": "gem_108",
@@ -219,8 +212,7 @@
           "10:00"
         ],
         "notes": "Minibuses are irregular. For rafting, go with a licensed local operator."
-      },
-      "image": "/gem_images/osum_canyon_albania__eb02107f.jpg"
+      }
     },
     {
       "id": "gem_109",
@@ -246,8 +238,7 @@
           "07:00"
         ],
         "notes": "Classic route: Shkodër → Koman ferry → Fierza → Valbona. Book in season."
-      },
-      "image": "/gem_images/valbona_valley_alban_9333c1c5.jpg"
+      }
     },
     {
       "id": "gem_110",
@@ -273,8 +264,7 @@
           "13:30"
         ],
         "notes": "Base in Plav or Gusinje; trailheads often need short taxi rides."
-      },
-      "image": "/gem_images/prokletije_mountains_a327c4ce.jpg"
+      }
     },
     {
       "id": "gem_111",
@@ -301,8 +291,7 @@
           "16:00"
         ],
         "notes": "Buses run daily from Skopje; walkable once you arrive."
-      },
-      "image": "/gem_images/kratovo_north_macedo_b33e007d.jpg"
+      }
     },
     {
       "id": "gem_112",
@@ -327,8 +316,7 @@
           "Anytime"
         ],
         "notes": "Public transport is sparse; taxi or rental works best."
-      },
-      "image": "/gem_images/ancient_rock_formati_0f52517a.jpg"
+      }
     },
     {
       "id": "gem_113",
@@ -354,8 +342,7 @@
           "12:00"
         ],
         "notes": "Most visitors go by car; buses get you close, taxis finish the job."
-      },
-      "image": "/gem_images/uvac_meanders_serbia_0dd2f819.jpg"
+      }
     },
     {
       "id": "gem_114",
@@ -381,8 +368,7 @@
           "11:30"
         ],
         "notes": "From Kuršumlija, taxis or local rides to the site entrance."
-      },
-      "image": "/gem_images/devils_town_serbia_e_ad2793dc.jpg"
+      }
     },
     {
       "id": "gem_115",
@@ -408,8 +394,7 @@
           "13:00"
         ],
         "notes": "Buses go to Smolyan area; last stretch often by taxi."
-      },
-      "image": "/gem_images/trigrad_gorge_bulgar_29ce0c7e.jpg"
+      }
     },
     {
       "id": "gem_116",
@@ -434,8 +419,7 @@
           "Anytime"
         ],
         "notes": "No reliable public transport; best with shared ride."
-      },
-      "image": "/gem_images/belintash_bulgaria_r_f6783b47.jpg"
+      }
     },
     {
       "id": "gem_117",
@@ -461,8 +445,7 @@
           "14:00"
         ],
         "notes": "Regional buses run, but check times (they’re not frequent)."
-      },
-      "image": "/gem_images/rimetea_romania_whit_b72c9a8c.jpg"
+      }
     },
     {
       "id": "gem_118",
@@ -487,8 +470,7 @@
           "07:30"
         ],
         "notes": "Apuseni public transport is limited; plan last-mile taxi."
-      },
-      "image": "/gem_images/scarisoara_ice_cave__cbaaa458.jpg"
+      }
     },
     {
       "id": "gem_asia_001",
@@ -515,7 +497,7 @@
         ],
         "notes": "Ask for 'Song-Kul' at the bazaar/terminal."
       },
-      "image": "/gem_images/song_kul_lake_kyrgyz_6e5e5a3f.jpg"
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Song-Kul_2015_02.jpg"
     },
     {
       "id": "gem_asia_002",
@@ -541,7 +523,7 @@
         ],
         "notes": "Departures are frequent from the bazaar."
       },
-      "image": "/gem_images/arslanbob_kyrgyzstan_1f1bc0c1.jpg"
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Walnut_forest_Arslanbob.jpg"
     },
     {
       "id": "gem_asia_003",
@@ -565,7 +547,7 @@
         "departures": [],
         "notes": "Permits/checkpoints can apply. Ask locally first."
       },
-      "image": "/gem_images/wakhan_valley_tajiki_57e29f56.jpg"
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Yamchun_fortress_and_Wakhan_valley_%2831701709151%29.jpg"
     },
     {
       "id": "gem_asia_004",
@@ -589,7 +571,7 @@
         "departures": [],
         "notes": "Bring cash + layers. Nights are cold even in summer."
       },
-      "image": "/gem_images/karakul_lake_tajikis_da437742.jpg"
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Karakul_lake_in_Pamir.jpg"
     },
     {
       "id": "gem_asia_005",
@@ -615,7 +597,7 @@
         ],
         "notes": "Local guide recommended if solo."
       },
-      "image": "/gem_images/fann_mountains_tajik_358374e0.jpg"
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Kulikalon_Lake_and_Fann_Mountains%2C_Tajikistan.jpg"
     },
     {
       "id": "gem_asia_006",
@@ -642,7 +624,7 @@
         ],
         "notes": "Arrive early for seats."
       },
-      "image": "/gem_images/nong_khiaw_laos_rive_dd5cf9b6.jpg"
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Nong_Khiaw.JPG"
     },
     {
       "id": "gem_asia_007",
@@ -669,7 +651,7 @@
         ],
         "notes": "Ask for 'Tad Lo' at the south terminal."
       },
-      "image": "/gem_images/tad_lo_waterfall_lao_d42825fa.jpg"
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Tad_Hang_waterfalls%2C_Tad_Lo_village%2C_Bolaven_Plateau%2C_Laos.jpg"
     },
     {
       "id": "gem_asia_008",
@@ -693,7 +675,7 @@
         "departures": [],
         "notes": "Agree price with the boatman before boarding."
       },
-      "image": "/gem_images/ratargul_swamp_fores_af703776.jpg"
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Ratargul_Swamp_Forest%2C_Sylhet..jpg"
     },
     {
       "id": "gem_asia_009",
@@ -717,7 +699,7 @@
         "departures": [],
         "notes": "Permits can be required depending on route/area."
       },
-      "image": "/gem_images/boga_lake_bangladesh_a2cdf072.jpg"
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Boga_Lake_11.jpg"
     },
     {
       "id": "gem_asia_010",
@@ -742,8 +724,7 @@
           "07:00"
         ],
         "notes": "Schedules can change. Confirm the day before."
-      },
-      "image": "/gem_images/atauro_island_timor__75641798.jpg"
+      }
     },
     {
       "id": "gem_asia_011",
@@ -767,7 +748,7 @@
         "departures": [],
         "notes": "Best with scooter/driver; roads can be rough."
       },
-      "image": "/gem_images/lapopu_waterfall_sum_0847f0e2.jpg"
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Air_Terjun_Lapopu%2C_Sumba_Barat.jpg"
     },
     {
       "id": "gem_asia_012",
@@ -793,7 +774,7 @@
         ],
         "notes": "Arunachal requires an Inner Line Permit (ILP)."
       },
-      "image": "/gem_images/ziro_valley_india_ap_c5111328.jpg"
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Ziro_valley_view.jpg"
     },
     {
       "id": "gem_afr_001",
@@ -818,7 +799,8 @@
           "morning"
         ],
         "notes": "Go early to avoid bigger groups."
-      }
+      },
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Stilt_houses_in_Ganvi%C3%A9_%2833680913086%29.jpg"
     },
     {
       "id": "gem_afr_002",
@@ -841,7 +823,8 @@
         "costLocal": "moto 1500–3000 XOF",
         "departures": [],
         "notes": "Ask for a village guide."
-      }
+      },
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Chutes_de_Tanougou.JPG"
     },
     {
       "id": "gem_afr_003",
@@ -956,7 +939,8 @@
         "costLocal": "ferry (seasonal)",
         "departures": [],
         "notes": "Ferry timetables change often."
-      }
+      },
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Beach_on_Likoma_Island%2C_Malawi.JPG"
     },
     {
       "id": "gem_afr_008",
@@ -979,7 +963,8 @@
         "costLocal": "minibus 2000–6000 MWK",
         "departures": [],
         "notes": "Steep road: use an experienced driver."
-      }
+      },
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Livingstoniamountainsmalawi.jpg"
     },
     {
       "id": "gem_afr_009",
@@ -1002,7 +987,8 @@
         "costLocal": "boat 500–1500 MZN",
         "departures": [],
         "notes": "Boat logistics vary. Ask at the port."
-      }
+      },
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Ibo_Island_Mozambique_%2835192061342%29.jpg"
     },
     {
       "id": "gem_afr_010",
@@ -1027,7 +1013,8 @@
           "morning"
         ],
         "notes": "Local guesthouses keep costs low."
-      }
+      },
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Mozambique_Island_Bridge_%2814181780200%29.jpg"
     },
     {
       "id": "gem_afr_011",
@@ -1050,7 +1037,8 @@
         "costLocal": "taxi 20–35 USD",
         "departures": [],
         "notes": "Weather changes fast; guide recommended."
-      }
+      },
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Lagoa_Am%C3%A9lia.jpg"
     },
     {
       "id": "gem_afr_012",
@@ -1073,7 +1061,8 @@
         "costLocal": "sept-place 1500–4000 XOF",
         "departures": [],
         "notes": "Avoid peak weeks for fewer crowds."
-      }
+      },
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Ville_de_OUSSOUYE.jpg"
     }
   ],
   "quests": [
@@ -1204,7 +1193,236 @@
       "createdAt": "2026-01-13T21:50:00Z"
     }
   ],
-  "photos": [],
+  "photos": [
+    {
+      "id": "ph_seed_gem_asia_001",
+      "gemId": "gem_asia_001",
+      "filename": "https://commons.wikimedia.org/wiki/Special:FilePath/Song-Kul_2015_02.jpg",
+      "exif": {
+        "source": "Wikimedia Commons",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:Song-Kul_2015_02.jpg",
+        "license": "CC BY 4.0",
+        "note": "Foto seed di riferimento (licenza libera). Non è 'Verified Visit' e non garantisce GPS/EXIF dell'utente."
+      },
+      "createdAt": "2026-01-13T00:00:00.000Z"
+    },
+    {
+      "id": "ph_seed_gem_asia_002",
+      "gemId": "gem_asia_002",
+      "filename": "https://commons.wikimedia.org/wiki/Special:FilePath/Walnut_forest_Arslanbob.jpg",
+      "exif": {
+        "source": "Wikimedia Commons",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:Walnut_forest_Arslanbob.jpg",
+        "license": "CC BY-SA 3.0",
+        "note": "Foto seed di riferimento (licenza libera). Non è 'Verified Visit' e non garantisce GPS/EXIF dell'utente."
+      },
+      "createdAt": "2026-01-13T00:00:00.000Z"
+    },
+    {
+      "id": "ph_seed_gem_asia_003",
+      "gemId": "gem_asia_003",
+      "filename": "https://commons.wikimedia.org/wiki/Special:FilePath/Yamchun_fortress_and_Wakhan_valley_%2831701709151%29.jpg",
+      "exif": {
+        "source": "Wikimedia Commons",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:Yamchun_fortress_and_Wakhan_valley_(31701709151).jpg",
+        "license": "CC BY-SA 2.0",
+        "note": "Foto seed di riferimento (licenza libera). Non è 'Verified Visit' e non garantisce GPS/EXIF dell'utente."
+      },
+      "createdAt": "2026-01-13T00:00:00.000Z"
+    },
+    {
+      "id": "ph_seed_gem_asia_004",
+      "gemId": "gem_asia_004",
+      "filename": "https://commons.wikimedia.org/wiki/Special:FilePath/Karakul_lake_in_Pamir.jpg",
+      "exif": {
+        "source": "Wikimedia Commons",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:Karakul_lake_in_Pamir.jpg",
+        "license": "CC BY-SA 4.0",
+        "note": "Foto seed di riferimento (licenza libera). Non è 'Verified Visit' e non garantisce GPS/EXIF dell'utente."
+      },
+      "createdAt": "2026-01-13T00:00:00.000Z"
+    },
+    {
+      "id": "ph_seed_gem_asia_005",
+      "gemId": "gem_asia_005",
+      "filename": "https://commons.wikimedia.org/wiki/Special:FilePath/Kulikalon_Lake_and_Fann_Mountains%2C_Tajikistan.jpg",
+      "exif": {
+        "source": "Wikimedia Commons",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:Kulikalon_Lake_and_Fann_Mountains,_Tajikistan.jpg",
+        "license": "CC BY-SA 4.0",
+        "note": "Foto seed di riferimento (licenza libera). Non è 'Verified Visit' e non garantisce GPS/EXIF dell'utente."
+      },
+      "createdAt": "2026-01-13T00:00:00.000Z"
+    },
+    {
+      "id": "ph_seed_gem_asia_006",
+      "gemId": "gem_asia_006",
+      "filename": "https://commons.wikimedia.org/wiki/Special:FilePath/Nong_Khiaw.JPG",
+      "exif": {
+        "source": "Wikimedia Commons",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:Nong_Khiaw.JPG",
+        "license": "CC BY-SA 4.0",
+        "note": "Foto seed di riferimento (licenza libera). Non è 'Verified Visit' e non garantisce GPS/EXIF dell'utente."
+      },
+      "createdAt": "2026-01-13T00:00:00.000Z"
+    },
+    {
+      "id": "ph_seed_gem_asia_007",
+      "gemId": "gem_asia_007",
+      "filename": "https://commons.wikimedia.org/wiki/Special:FilePath/Tad_Hang_waterfalls%2C_Tad_Lo_village%2C_Bolaven_Plateau%2C_Laos.jpg",
+      "exif": {
+        "source": "Wikimedia Commons",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:Tad_Hang_waterfalls,_Tad_Lo_village,_Bolaven_Plateau,_Laos.jpg",
+        "license": "CC BY-SA 4.0",
+        "note": "Foto seed di riferimento (licenza libera). Non è 'Verified Visit' e non garantisce GPS/EXIF dell'utente."
+      },
+      "createdAt": "2026-01-13T00:00:00.000Z"
+    },
+    {
+      "id": "ph_seed_gem_asia_008",
+      "gemId": "gem_asia_008",
+      "filename": "https://commons.wikimedia.org/wiki/Special:FilePath/Ratargul_Swamp_Forest%2C_Sylhet..jpg",
+      "exif": {
+        "source": "Wikimedia Commons",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:Ratargul_Swamp_Forest,_Sylhet..jpg",
+        "license": "CC BY-SA 4.0",
+        "note": "Foto seed di riferimento (licenza libera). Non è 'Verified Visit' e non garantisce GPS/EXIF dell'utente."
+      },
+      "createdAt": "2026-01-13T00:00:00.000Z"
+    },
+    {
+      "id": "ph_seed_gem_asia_009",
+      "gemId": "gem_asia_009",
+      "filename": "https://commons.wikimedia.org/wiki/Special:FilePath/Boga_Lake_11.jpg",
+      "exif": {
+        "source": "Wikimedia Commons",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:Boga_Lake_11.jpg",
+        "license": "GFDL 1.2+",
+        "note": "Foto seed di riferimento (licenza libera). Non è 'Verified Visit' e non garantisce GPS/EXIF dell'utente."
+      },
+      "createdAt": "2026-01-13T00:00:00.000Z"
+    },
+    {
+      "id": "ph_seed_gem_asia_011",
+      "gemId": "gem_asia_011",
+      "filename": "https://commons.wikimedia.org/wiki/Special:FilePath/Air_Terjun_Lapopu%2C_Sumba_Barat.jpg",
+      "exif": {
+        "source": "Wikimedia Commons",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:Air_Terjun_Lapopu,_Sumba_Barat.jpg",
+        "license": "CC BY-SA 4.0",
+        "note": "Foto seed di riferimento (licenza libera). Non è 'Verified Visit' e non garantisce GPS/EXIF dell'utente."
+      },
+      "createdAt": "2026-01-13T00:00:00.000Z"
+    },
+    {
+      "id": "ph_seed_gem_asia_012",
+      "gemId": "gem_asia_012",
+      "filename": "https://commons.wikimedia.org/wiki/Special:FilePath/Ziro_valley_view.jpg",
+      "exif": {
+        "source": "Wikimedia Commons",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:Ziro_valley_view.jpg",
+        "license": "CC BY-SA 4.0",
+        "note": "Foto seed di riferimento (licenza libera). Non è 'Verified Visit' e non garantisce GPS/EXIF dell'utente."
+      },
+      "createdAt": "2026-01-13T00:00:00.000Z"
+    },
+    {
+      "id": "ph_seed_gem_afr_001",
+      "gemId": "gem_afr_001",
+      "filename": "https://commons.wikimedia.org/wiki/Special:FilePath/Stilt_houses_in_Ganvi%C3%A9_%2833680913086%29.jpg",
+      "exif": {
+        "source": "Wikimedia Commons",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:Stilt_houses_in_Ganvié_(33680913086).jpg",
+        "license": "CC BY-SA 2.0",
+        "note": "Foto seed di riferimento (licenza libera). Non è 'Verified Visit' e non garantisce GPS/EXIF dell'utente."
+      },
+      "createdAt": "2026-01-13T00:00:00.000Z"
+    },
+    {
+      "id": "ph_seed_gem_afr_002",
+      "gemId": "gem_afr_002",
+      "filename": "https://commons.wikimedia.org/wiki/Special:FilePath/Chutes_de_Tanougou.JPG",
+      "exif": {
+        "source": "Wikimedia Commons",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:Chutes_de_Tanougou.JPG",
+        "license": "CC BY-SA 3.0",
+        "note": "Foto seed di riferimento (licenza libera). Non è 'Verified Visit' e non garantisce GPS/EXIF dell'utente."
+      },
+      "createdAt": "2026-01-13T00:00:00.000Z"
+    },
+    {
+      "id": "ph_seed_gem_afr_007",
+      "gemId": "gem_afr_007",
+      "filename": "https://commons.wikimedia.org/wiki/Special:FilePath/Beach_on_Likoma_Island%2C_Malawi.JPG",
+      "exif": {
+        "source": "Wikimedia Commons",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:Beach_on_Likoma_Island,_Malawi.JPG",
+        "license": "CC BY-SA 4.0",
+        "note": "Foto seed di riferimento (licenza libera). Non è 'Verified Visit' e non garantisce GPS/EXIF dell'utente."
+      },
+      "createdAt": "2026-01-13T00:00:00.000Z"
+    },
+    {
+      "id": "ph_seed_gem_afr_008",
+      "gemId": "gem_afr_008",
+      "filename": "https://commons.wikimedia.org/wiki/Special:FilePath/Livingstoniamountainsmalawi.jpg",
+      "exif": {
+        "source": "Wikimedia Commons",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:Livingstoniamountainsmalawi.jpg",
+        "license": "CC BY-SA 4.0",
+        "note": "Foto seed di riferimento (licenza libera). Non è 'Verified Visit' e non garantisce GPS/EXIF dell'utente."
+      },
+      "createdAt": "2026-01-13T00:00:00.000Z"
+    },
+    {
+      "id": "ph_seed_gem_afr_009",
+      "gemId": "gem_afr_009",
+      "filename": "https://commons.wikimedia.org/wiki/Special:FilePath/Ibo_Island_Mozambique_%2835192061342%29.jpg",
+      "exif": {
+        "source": "Wikimedia Commons",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:Ibo_Island_Mozambique_(35192061342).jpg",
+        "license": "CC BY-SA 2.0",
+        "note": "Foto seed di riferimento (licenza libera). Non è 'Verified Visit' e non garantisce GPS/EXIF dell'utente."
+      },
+      "createdAt": "2026-01-13T00:00:00.000Z"
+    },
+    {
+      "id": "ph_seed_gem_afr_010",
+      "gemId": "gem_afr_010",
+      "filename": "https://commons.wikimedia.org/wiki/Special:FilePath/Mozambique_Island_Bridge_%2814181780200%29.jpg",
+      "exif": {
+        "source": "Wikimedia Commons",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:Mozambique_Island_Bridge_(14181780200).jpg",
+        "license": "CC BY 2.0",
+        "note": "Foto seed di riferimento (licenza libera). Non è 'Verified Visit' e non garantisce GPS/EXIF dell'utente."
+      },
+      "createdAt": "2026-01-13T00:00:00.000Z"
+    },
+    {
+      "id": "ph_seed_gem_afr_011",
+      "gemId": "gem_afr_011",
+      "filename": "https://commons.wikimedia.org/wiki/Special:FilePath/Lagoa_Am%C3%A9lia.jpg",
+      "exif": {
+        "source": "Wikimedia Commons",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:Lagoa_Amélia.jpg",
+        "license": "CC BY 3.0",
+        "note": "Foto seed di riferimento (licenza libera). Non è 'Verified Visit' e non garantisce GPS/EXIF dell'utente."
+      },
+      "createdAt": "2026-01-13T00:00:00.000Z"
+    },
+    {
+      "id": "ph_seed_gem_afr_012",
+      "gemId": "gem_afr_012",
+      "filename": "https://commons.wikimedia.org/wiki/Special:FilePath/Ville_de_OUSSOUYE.jpg",
+      "exif": {
+        "source": "Wikimedia Commons",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:Ville_de_OUSSOUYE.jpg",
+        "license": "CC BY-SA 4.0",
+        "note": "Foto seed di riferimento (licenza libera). Non è 'Verified Visit' e non garantisce GPS/EXIF dell'utente."
+      },
+      "createdAt": "2026-01-13T00:00:00.000Z"
+    }
+  ],
   "rates": {
     "base": "EUR",
     "updatedAt": "2026-01-13T00:00:00Z",

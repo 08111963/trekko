@@ -1,0 +1,82 @@
+# Viaggi - Hidden Gems Travel Discovery
+
+## Overview
+
+Viaggi is a travel discovery platform for finding and sharing hidden travel destinations around the world. Users can discover off-the-beaten-path locations ("gems"), connect with fellow travelers through a quest board system, and download offline travel packs for specific regions. The application follows a modern full-stack architecture with a React frontend and Express backend, using in-memory storage with seed data for the MVP.
+
+## Recent Changes (January 2026)
+- Implemented complete frontend with Home, Discover, Quests, Offline Kit pages
+- Added travel-inspired color scheme (ocean blues, warm earth tones)
+- Created gem discovery cards with hidden score visualization
+- Built quest board with messaging functionality
+- Added offline pack download feature
+- Implemented theme toggle (light/dark mode)
+
+## User Preferences
+
+Preferred communication style: Simple, everyday language.
+
+## System Architecture
+
+### Frontend Architecture
+- **Framework**: React 18 with TypeScript
+- **Routing**: Wouter (lightweight alternative to React Router)
+- **State Management**: TanStack React Query for server state caching and synchronization
+- **Styling**: Tailwind CSS with shadcn/ui component library (New York style variant)
+- **Build Tool**: Vite with custom plugins for Replit integration
+- **Theme System**: Light/dark mode support via CSS variables and ThemeProvider context
+
+### Backend Architecture
+- **Framework**: Express.js with TypeScript
+- **API Pattern**: RESTful JSON API under `/api/*` routes
+- **Server Setup**: HTTP server created separately from Express app to support potential WebSocket integration
+- **Static Serving**: Production builds served from `dist/public`, development uses Vite middleware
+
+### Data Layer
+- **ORM**: Drizzle ORM with PostgreSQL dialect
+- **Schema Definition**: Zod schemas in `shared/schema.ts` for validation and type generation
+- **Storage Pattern**: Abstract `IStorage` interface with in-memory implementation (`MemStorage`), designed for easy swap to database-backed storage
+
+### Key Data Models
+- **Gems**: Hidden travel destinations with location, hidden score (1-5), transport info, and metadata
+- **Quests**: Travel requests from users seeking recommendations, with interests and budget
+- **Messages**: Communication threads attached to quests
+- **Photos**: Images attached to gems with EXIF metadata support
+- **Rates**: Currency exchange rates for travel budgeting
+- **Emergency**: Country-specific emergency contact information
+
+### Build System
+- **Development**: `tsx` for TypeScript execution with Vite dev server
+- **Production**: Custom build script using esbuild for server bundle, Vite for client
+- **Database Migrations**: Drizzle Kit with `db:push` command
+
+### Design System
+- **Typography**: Inter for UI text, Spectral (serif) for evocative quotes
+- **Component Patterns**: Image-first cards, hidden score badges, hover lift effects
+- **Layout**: Max-width 7xl container, responsive grid layouts, consistent spacing primitives
+
+## External Dependencies
+
+### Storage (MVP)
+- **In-Memory Storage**: MemStorage class with seed data from `data/seed.json`
+- **Seed Data**: Pre-populated gems, quests, messages, emergency contacts, phrases
+- Can be upgraded to PostgreSQL via Drizzle ORM if persistence is needed
+
+### Frontend Libraries
+- **@tanstack/react-query**: Server state management
+- **@radix-ui/***: Headless UI primitives (accordion, dialog, dropdown, etc.)
+- **react-hook-form** + **zod**: Form handling and validation
+- **embla-carousel-react**: Carousel functionality
+- **date-fns**: Date formatting utilities
+- **lucide-react**: Icon library
+
+### Build/Dev Tools
+- **Vite**: Frontend bundling with HMR
+- **esbuild**: Server bundling for production
+- **Tailwind CSS**: Utility-first styling
+- **TypeScript**: Type safety across the stack
+
+### Static Assets
+- Hero images and placeholder images stored in `attached_assets/`
+- Region-specific phrase data in `data/phrases.json`
+- Seed data for development in `data/seed.json`

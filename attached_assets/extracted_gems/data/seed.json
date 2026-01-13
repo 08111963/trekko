@@ -1,0 +1,1561 @@
+{
+  "gems": [
+    {
+      "id": "gem_101",
+      "name": "Lukomir (Bjelašnica)",
+      "country": "Bosnia and Herzegovina",
+      "region": "Bjelašnica Highlands",
+      "type": "Cultural",
+      "lat": 43.637316,
+      "lng": 18.183127,
+      "hiddenScore": 5,
+      "visitorsYear": 1200,
+      "bestSeason": "June-September",
+      "difficulty": "Moderate",
+      "budget": "Low",
+      "accessibility": "4x4 road / summer buses",
+      "contributor": "Seed Team",
+      "description": "Remote stone-roof village on Bjelašnica with traditional houses and views over the Rakitnica canyon. Still feels like time paused.",
+      "transport": {
+        "from": "Sarajevo",
+        "costLocal": "~€12-20 (shared 4x4)",
+        "departures": [
+          "07:00",
+          "09:00"
+        ],
+        "notes": "Road is seasonal; ask locally in Babin Do or book a shared 4x4."
+      }
+    },
+    {
+      "id": "gem_102",
+      "name": "Prokoško Lake",
+      "country": "Bosnia and Herzegovina",
+      "region": "Vranica Mountains",
+      "type": "Nature",
+      "lat": 43.957621,
+      "lng": 17.754826,
+      "hiddenScore": 4,
+      "visitorsYear": 9000,
+      "bestSeason": "June-September",
+      "difficulty": "Moderate",
+      "budget": "Low",
+      "accessibility": "Rough road + short hike",
+      "contributor": "Seed Team",
+      "description": "Alpine lake surrounded by wooden shepherd huts. Sunrise is the whole point.",
+      "transport": {
+        "from": "Fojnica",
+        "costLocal": "~€8-15 (shared ride)",
+        "departures": [
+          "08:00",
+          "11:00"
+        ],
+        "notes": "Best reached by shared 4x4 in summer; bring layers (it gets cold)."
+      }
+    },
+    {
+      "id": "gem_103",
+      "name": "Orheiul Vechi",
+      "country": "Moldova",
+      "region": "Orhei District",
+      "type": "Cultural",
+      "lat": 47.305556,
+      "lng": 28.975,
+      "hiddenScore": 4,
+      "visitorsYear": 15000,
+      "bestSeason": "April-October",
+      "difficulty": "Easy",
+      "budget": "Low",
+      "accessibility": "Good roads",
+      "contributor": "Seed Team",
+      "description": "Clifftop monastery complex carved into limestone, with river bends and steppe views. Moldova’s ‘how is this not famous’ place.",
+      "transport": {
+        "from": "Chișinău",
+        "costLocal": "~€2-4 (marshrutka)",
+        "departures": [
+          "07:30",
+          "09:30",
+          "12:30",
+          "15:30"
+        ],
+        "notes": "Take a marshrutka toward Orhei, then local taxi to Butuceni/Trebujeni."
+      }
+    },
+    {
+      "id": "gem_104",
+      "name": "Țipova Cave Monastery",
+      "country": "Moldova",
+      "region": "Rezina District",
+      "type": "Cultural",
+      "lat": 47.603111,
+      "lng": 28.984833,
+      "hiddenScore": 5,
+      "visitorsYear": 6000,
+      "bestSeason": "April-October",
+      "difficulty": "Moderate",
+      "budget": "Low",
+      "accessibility": "Stairs + cliff path",
+      "contributor": "Seed Team",
+      "description": "A cave monastery carved into the cliff above the Dniester, reachable via a dramatic stair path.",
+      "transport": {
+        "from": "Chișinău",
+        "costLocal": "~€6-10 (bus + taxi)",
+        "departures": [
+          "08:00",
+          "12:00"
+        ],
+        "notes": "Bus to Rezina, then taxi to Țipova. Wear grippy shoes."
+      }
+    },
+    {
+      "id": "gem_105",
+      "name": "Rugova Canyon",
+      "country": "Kosovo",
+      "region": "Peja",
+      "type": "Adventure",
+      "lat": 42.682259,
+      "lng": 20.084513,
+      "hiddenScore": 4,
+      "visitorsYear": 20000,
+      "bestSeason": "May-October",
+      "difficulty": "Easy",
+      "budget": "Low",
+      "accessibility": "Road access",
+      "contributor": "Seed Team",
+      "description": "Massive limestone gorge with short hikes, viewpoints and easy day trips from Peja.",
+      "transport": {
+        "from": "Peja",
+        "costLocal": "~€1-2 (local bus) or €10 taxi",
+        "departures": [
+          "08:00",
+          "10:00",
+          "13:00",
+          "16:00"
+        ],
+        "notes": "Ask at Peja bus station for Rugova/Kuqishtë minibuses."
+      }
+    },
+    {
+      "id": "gem_106",
+      "name": "Mirusha Waterfalls",
+      "country": "Kosovo",
+      "region": "Malisheva",
+      "type": "Nature",
+      "lat": 42.524,
+      "lng": 20.583,
+      "hiddenScore": 5,
+      "visitorsYear": 7000,
+      "bestSeason": "May-September",
+      "difficulty": "Moderate",
+      "budget": "Low",
+      "accessibility": "Short hikes + slippery rocks",
+      "contributor": "Seed Team",
+      "description": "A chain of waterfalls and small canyon lakes. Wild picnic vibes.",
+      "transport": {
+        "from": "Prizren",
+        "costLocal": "~€2-4 (bus + walk)",
+        "departures": [
+          "08:30",
+          "11:30",
+          "15:30"
+        ],
+        "notes": "Bus toward Malisheva, then short taxi or walk to the park entrance."
+      }
+    },
+    {
+      "id": "gem_107",
+      "name": "Bënjë Thermal Baths",
+      "country": "Albania",
+      "region": "Përmet",
+      "type": "Nature",
+      "lat": 40.2406,
+      "lng": 20.429,
+      "hiddenScore": 4,
+      "visitorsYear": 25000,
+      "bestSeason": "March-November",
+      "difficulty": "Easy",
+      "budget": "Low",
+      "accessibility": "Road + short walk",
+      "contributor": "Seed Team",
+      "description": "Natural hot springs by an Ottoman bridge, with canyon side pools. Cheap, weirdly relaxing.",
+      "transport": {
+        "from": "Përmet",
+        "costLocal": "~€3-5 (shared taxi)",
+        "departures": [
+          "09:00",
+          "12:00",
+          "16:00"
+        ],
+        "notes": "Shared taxis leave when full; ask around the main square."
+      }
+    },
+    {
+      "id": "gem_108",
+      "name": "Osum Canyon",
+      "country": "Albania",
+      "region": "Skrapar",
+      "type": "Adventure",
+      "lat": 40.47,
+      "lng": 20.255,
+      "hiddenScore": 5,
+      "visitorsYear": 9000,
+      "bestSeason": "May-October",
+      "difficulty": "Moderate",
+      "budget": "Low",
+      "accessibility": "Seasonal rafting + hikes",
+      "contributor": "Seed Team",
+      "description": "Deep canyon with rafting in spring/early summer and hikes to viewpoints the rest of the year.",
+      "transport": {
+        "from": "Berat",
+        "costLocal": "~€4-8 (minibus) + €25-35 rafting (optional)",
+        "departures": [
+          "07:00",
+          "10:00"
+        ],
+        "notes": "Minibuses are irregular. For rafting, go with a licensed local operator."
+      }
+    },
+    {
+      "id": "gem_109",
+      "name": "Valbona Valley National Park",
+      "country": "Albania",
+      "region": "Albanian Alps",
+      "type": "Nature",
+      "lat": 42.452,
+      "lng": 19.886,
+      "hiddenScore": 4,
+      "visitorsYear": 30000,
+      "bestSeason": "June-September",
+      "difficulty": "Moderate",
+      "budget": "Low",
+      "accessibility": "Ferry + bus or long drive",
+      "contributor": "Seed Team",
+      "description": "Big-mountain scenery without Swiss pricing. Base for hikes and the Valbona-Theth trail.",
+      "transport": {
+        "from": "Shkodër",
+        "costLocal": "~€15-25 (bus + ferry combo)",
+        "departures": [
+          "06:00",
+          "07:00"
+        ],
+        "notes": "Classic route: Shkodër → Koman ferry → Fierza → Valbona. Book in season."
+      }
+    },
+    {
+      "id": "gem_110",
+      "name": "Prokletije National Park",
+      "country": "Montenegro",
+      "region": "Plav–Gusinje",
+      "type": "Adventure",
+      "lat": 42.55,
+      "lng": 19.817,
+      "hiddenScore": 5,
+      "visitorsYear": 8000,
+      "bestSeason": "June-September",
+      "difficulty": "Hard",
+      "budget": "Low",
+      "accessibility": "Mountain roads + hiking",
+      "contributor": "Seed Team",
+      "description": "The Accursed Mountains: serious peaks, quiet trails, and villages that still feel local.",
+      "transport": {
+        "from": "Podgorica",
+        "costLocal": "~€8-12 (bus to Plav) + €5 local",
+        "departures": [
+          "07:30",
+          "13:30"
+        ],
+        "notes": "Base in Plav or Gusinje; trailheads often need short taxi rides."
+      }
+    },
+    {
+      "id": "gem_111",
+      "name": "Kratovo Stone Town",
+      "country": "North Macedonia",
+      "region": "Kratovo",
+      "type": "Cultural",
+      "lat": 42.08,
+      "lng": 22.16,
+      "hiddenScore": 5,
+      "visitorsYear": 7000,
+      "bestSeason": "April-October",
+      "difficulty": "Easy",
+      "budget": "Low",
+      "accessibility": "Good roads",
+      "contributor": "Seed Team",
+      "description": "Medieval town built in an extinct volcano crater, with stone bridges and towers.",
+      "transport": {
+        "from": "Skopje",
+        "costLocal": "~€4-6 (bus)",
+        "departures": [
+          "08:00",
+          "12:00",
+          "16:00"
+        ],
+        "notes": "Buses run daily from Skopje; walkable once you arrive."
+      }
+    },
+    {
+      "id": "gem_112",
+      "name": "Kokino Megalithic Observatory",
+      "country": "North Macedonia",
+      "region": "Staro Nagoričane",
+      "type": "Cultural",
+      "lat": 42.26304,
+      "lng": 21.953063,
+      "hiddenScore": 5,
+      "visitorsYear": 5000,
+      "bestSeason": "April-October",
+      "difficulty": "Easy",
+      "budget": "Low",
+      "accessibility": "Short uphill walk",
+      "contributor": "Seed Team",
+      "description": "Bronze Age site on a rocky ridge, used (likely) for sky observations. Sunset views are ridiculous.",
+      "transport": {
+        "from": "Kumanovo",
+        "costLocal": "~€5-10 (taxi)",
+        "departures": [
+          "Anytime"
+        ],
+        "notes": "Public transport is sparse; taxi or rental works best."
+      }
+    },
+    {
+      "id": "gem_113",
+      "name": "Uvac Meanders Viewpoint",
+      "country": "Serbia",
+      "region": "Uvac Special Nature Reserve",
+      "type": "Nature",
+      "lat": 43.426962,
+      "lng": 19.934295,
+      "hiddenScore": 4,
+      "visitorsYear": 25000,
+      "bestSeason": "May-October",
+      "difficulty": "Moderate",
+      "budget": "Low",
+      "accessibility": "Road + short hike",
+      "contributor": "Seed Team",
+      "description": "Iconic river meanders with cliffs and (sometimes) griffon vultures.",
+      "transport": {
+        "from": "Novi Pazar",
+        "costLocal": "~€6-10 (bus + taxi)",
+        "departures": [
+          "08:00",
+          "12:00"
+        ],
+        "notes": "Most visitors go by car; buses get you close, taxis finish the job."
+      }
+    },
+    {
+      "id": "gem_114",
+      "name": "Đavolja Varoš (Devil's Town)",
+      "country": "Serbia",
+      "region": "Toplica District",
+      "type": "Nature",
+      "lat": 42.98806,
+      "lng": 21.39361,
+      "hiddenScore": 5,
+      "visitorsYear": 9000,
+      "bestSeason": "April-October",
+      "difficulty": "Easy",
+      "budget": "Low",
+      "accessibility": "Easy trails",
+      "contributor": "Seed Team",
+      "description": "Eerie earth pyramids formed by erosion. Looks like a fantasy game map, but real.",
+      "transport": {
+        "from": "Niš",
+        "costLocal": "~€6-12 (bus to Kuršumlija) + €10 taxi",
+        "departures": [
+          "07:30",
+          "11:30"
+        ],
+        "notes": "From Kuršumlija, taxis or local rides to the site entrance."
+      }
+    },
+    {
+      "id": "gem_115",
+      "name": "Trigrad Gorge",
+      "country": "Bulgaria",
+      "region": "Rhodope Mountains",
+      "type": "Adventure",
+      "lat": 41.616664,
+      "lng": 24.374164,
+      "hiddenScore": 4,
+      "visitorsYear": 18000,
+      "bestSeason": "May-October",
+      "difficulty": "Moderate",
+      "budget": "Low",
+      "accessibility": "Hikes + caves nearby",
+      "contributor": "Seed Team",
+      "description": "Dramatic limestone gorge with trails, ladders and nearby caves. Rhodopes are criminally underrated.",
+      "transport": {
+        "from": "Plovdiv",
+        "costLocal": "~€6-10 (bus) + local taxi",
+        "departures": [
+          "07:00",
+          "13:00"
+        ],
+        "notes": "Buses go to Smolyan area; last stretch often by taxi."
+      }
+    },
+    {
+      "id": "gem_116",
+      "name": "Belintash Thracian Sanctuary",
+      "country": "Bulgaria",
+      "region": "Western Rhodopes",
+      "type": "Cultural",
+      "lat": 41.847119,
+      "lng": 24.966778,
+      "hiddenScore": 5,
+      "visitorsYear": 7000,
+      "bestSeason": "April-October",
+      "difficulty": "Moderate",
+      "budget": "Low",
+      "accessibility": "Short steep hike",
+      "contributor": "Seed Team",
+      "description": "Mysterious rock plateau with carved channels and ritual sites, plus big views.",
+      "transport": {
+        "from": "Asenovgrad",
+        "costLocal": "~€6-12 (shared taxi / car)",
+        "departures": [
+          "Anytime"
+        ],
+        "notes": "No reliable public transport; best with shared ride."
+      }
+    },
+    {
+      "id": "gem_117",
+      "name": "Rimetea (Torockó)",
+      "country": "Romania",
+      "region": "Transylvania",
+      "type": "Cultural",
+      "lat": 46.45,
+      "lng": 23.566667,
+      "hiddenScore": 4,
+      "visitorsYear": 22000,
+      "bestSeason": "May-October",
+      "difficulty": "Easy",
+      "budget": "Low",
+      "accessibility": "Good roads",
+      "contributor": "Seed Team",
+      "description": "White houses, Hungarian heritage, and hikes to Piatra Secuiului. Quiet base near Cluj.",
+      "transport": {
+        "from": "Cluj-Napoca",
+        "costLocal": "~€4-8 (bus)",
+        "departures": [
+          "08:00",
+          "14:00"
+        ],
+        "notes": "Regional buses run, but check times (they’re not frequent)."
+      }
+    },
+    {
+      "id": "gem_118",
+      "name": "Scărișoara Ice Cave",
+      "country": "Romania",
+      "region": "Apuseni Mountains",
+      "type": "Nature",
+      "lat": 46.489722,
+      "lng": 22.809722,
+      "hiddenScore": 5,
+      "visitorsYear": 12000,
+      "bestSeason": "June-September",
+      "difficulty": "Moderate",
+      "budget": "Low",
+      "accessibility": "Stairs into cave",
+      "contributor": "Seed Team",
+      "description": "Underground ice block that survives summer. Yes, it’s cold. No, your hoodie won’t be enough.",
+      "transport": {
+        "from": "Cluj-Napoca",
+        "costLocal": "~€10-20 (bus + taxi)",
+        "departures": [
+          "07:30"
+        ],
+        "notes": "Apuseni public transport is limited; plan last-mile taxi."
+      }
+    },
+    {
+      "id": "gem_asia_001",
+      "name": "Song-Kul Lake (yurt camp)",
+      "country": "Kyrgyzstan",
+      "region": "Naryn",
+      "type": "Nature",
+      "lat": 41.824,
+      "lng": 75.166,
+      "hiddenScore": 5,
+      "visitorsYear": 1200,
+      "bestSeason": "Jun–Sep",
+      "difficulty": "Moderate",
+      "budget": "Low",
+      "accessibility": "Hiking required",
+      "contributor": "Curated Seed (Asia/Africa low-cost & low-traffic)",
+      "description": "High-altitude lake with yurts, horses, and no resort vibes. Big-sky silence at 3,000m.",
+      "transport": {
+        "from": "Kochkor",
+        "costLocal": "shared taxi 600–1000 KGS",
+        "departures": [
+          "08:00",
+          "13:00"
+        ],
+        "notes": "Ask for 'Song-Kul' at the bazaar/terminal."
+      }
+    },
+    {
+      "id": "gem_asia_002",
+      "name": "Arslanbob (walnut forest)",
+      "country": "Kyrgyzstan",
+      "region": "Jalal-Abad",
+      "type": "Nature",
+      "lat": 41.341,
+      "lng": 72.944,
+      "hiddenScore": 4,
+      "visitorsYear": 9000,
+      "bestSeason": "May–Oct",
+      "difficulty": "Easy",
+      "budget": "Low",
+      "accessibility": "Short walk from road",
+      "contributor": "Curated Seed (Asia/Africa low-cost & low-traffic)",
+      "description": "Mountain village known for its walnut forest. Waterfalls, homestays, and cheap local food.",
+      "transport": {
+        "from": "Jalal-Abad",
+        "costLocal": "marshrutka 200–400 KGS",
+        "departures": [
+          "frequent"
+        ],
+        "notes": "Departures are frequent from the bazaar."
+      }
+    },
+    {
+      "id": "gem_asia_003",
+      "name": "Wakhan Valley (Yamchun Fort viewpoint)",
+      "country": "Tajikistan",
+      "region": "GBAO (Pamir)",
+      "type": "Adventure",
+      "lat": 37.019,
+      "lng": 71.456,
+      "hiddenScore": 5,
+      "visitorsYear": 600,
+      "bestSeason": "Jun–Sep",
+      "difficulty": "Challenging",
+      "budget": "Low",
+      "accessibility": "Expert hikers only",
+      "contributor": "Curated Seed (Asia/Africa low-cost & low-traffic)",
+      "description": "Remote Pamir valley: ridge-top fortress views, hot springs, tiny villages and epic emptiness.",
+      "transport": {
+        "from": "Khorog",
+        "costLocal": "shared jeep 200–400 TJS",
+        "departures": [],
+        "notes": "Permits/checkpoints can apply. Ask locally first."
+      }
+    },
+    {
+      "id": "gem_asia_004",
+      "name": "Karakul Lake (Pamir)",
+      "country": "Tajikistan",
+      "region": "GBAO (Pamir)",
+      "type": "Nature",
+      "lat": 39.016,
+      "lng": 73.517,
+      "hiddenScore": 5,
+      "visitorsYear": 800,
+      "bestSeason": "Jun–Sep",
+      "difficulty": "Challenging",
+      "budget": "Low",
+      "accessibility": "Expert hikers only",
+      "contributor": "Curated Seed (Asia/Africa low-cost & low-traffic)",
+      "description": "Glacial lake at ~3,900m. Minimal services, maximum 'end of the world' feeling.",
+      "transport": {
+        "from": "Murghab",
+        "costLocal": "shared jeep 150–300 TJS",
+        "departures": [],
+        "notes": "Bring cash + layers. Nights are cold even in summer."
+      }
+    },
+    {
+      "id": "gem_asia_005",
+      "name": "Fann Mountains (Kulikalon Lakes)",
+      "country": "Tajikistan",
+      "region": "Sughd",
+      "type": "Adventure",
+      "lat": 39.173,
+      "lng": 68.281,
+      "hiddenScore": 5,
+      "visitorsYear": 1500,
+      "bestSeason": "Jun–Sep",
+      "difficulty": "Challenging",
+      "budget": "Low",
+      "accessibility": "Hiking required",
+      "contributor": "Curated Seed (Asia/Africa low-cost & low-traffic)",
+      "description": "Turquoise alpine lakes and simple camps. A classic trek, still far from mass tourism.",
+      "transport": {
+        "from": "Panjakent",
+        "costLocal": "shared taxi 80–150 TJS",
+        "departures": [
+          "morning"
+        ],
+        "notes": "Local guide recommended if solo."
+      }
+    },
+    {
+      "id": "gem_asia_006",
+      "name": "Nong Khiaw (river village)",
+      "country": "Laos",
+      "region": "Luang Prabang Province",
+      "type": "Relax",
+      "lat": 20.56,
+      "lng": 102.608,
+      "hiddenScore": 4,
+      "visitorsYear": 18000,
+      "bestSeason": "Nov–Feb",
+      "difficulty": "Easy",
+      "budget": "Low",
+      "accessibility": "Partially accessible",
+      "contributor": "Curated Seed (Asia/Africa low-cost & low-traffic)",
+      "description": "River + limestone mountains + viewpoints. Great base for boat trips and village walks.",
+      "transport": {
+        "from": "Luang Prabang",
+        "costLocal": "minivan 60–90k LAK",
+        "departures": [
+          "09:00",
+          "12:00"
+        ],
+        "notes": "Arrive early for seats."
+      }
+    },
+    {
+      "id": "gem_asia_007",
+      "name": "Tad Lo (Bolaven Plateau)",
+      "country": "Laos",
+      "region": "Champasak",
+      "type": "Nature",
+      "lat": 15.312,
+      "lng": 106.276,
+      "hiddenScore": 4,
+      "visitorsYear": 9000,
+      "bestSeason": "Nov–Apr",
+      "difficulty": "Easy",
+      "budget": "Low",
+      "accessibility": "Short walk from road",
+      "contributor": "Curated Seed (Asia/Africa low-cost & low-traffic)",
+      "description": "Waterfalls on the coffee plateau. Cheap guesthouses and zero hype compared to Thailand.",
+      "transport": {
+        "from": "Pakse",
+        "costLocal": "bus 30–50k LAK",
+        "departures": [
+          "08:00",
+          "13:00"
+        ],
+        "notes": "Ask for 'Tad Lo' at the south terminal."
+      }
+    },
+    {
+      "id": "gem_asia_008",
+      "name": "Ratargul Swamp Forest",
+      "country": "Bangladesh",
+      "region": "Sylhet",
+      "type": "Nature",
+      "lat": 25.009,
+      "lng": 91.952,
+      "hiddenScore": 5,
+      "visitorsYear": 7000,
+      "bestSeason": "Jun–Oct",
+      "difficulty": "Moderate",
+      "budget": "Low",
+      "accessibility": "Partially accessible",
+      "contributor": "Curated Seed (Asia/Africa low-cost & low-traffic)",
+      "description": "A flooded forest you explore by boat between trees. Best after heavy rains.",
+      "transport": {
+        "from": "Sylhet",
+        "costLocal": "CNG/auto 800–1500 BDT",
+        "departures": [],
+        "notes": "Agree price with the boatman before boarding."
+      }
+    },
+    {
+      "id": "gem_asia_009",
+      "name": "Boga Lake (Bandarban hills)",
+      "country": "Bangladesh",
+      "region": "Chittagong Hill Tracts",
+      "type": "Adventure",
+      "lat": 21.999,
+      "lng": 92.473,
+      "hiddenScore": 5,
+      "visitorsYear": 2500,
+      "bestSeason": "Nov–Feb",
+      "difficulty": "Challenging",
+      "budget": "Low",
+      "accessibility": "Expert hikers only",
+      "contributor": "Curated Seed (Asia/Africa low-cost & low-traffic)",
+      "description": "Highland lake with tribal villages and tougher logistics. Big payoff if you like 'real travel'.",
+      "transport": {
+        "from": "Bandarban",
+        "costLocal": "jeep 1500–3000 BDT",
+        "departures": [],
+        "notes": "Permits can be required depending on route/area."
+      }
+    },
+    {
+      "id": "gem_asia_010",
+      "name": "Atauro Island (Beloi)",
+      "country": "Timor-Leste",
+      "region": "Dili District",
+      "type": "Beach",
+      "lat": -8.259,
+      "lng": 125.593,
+      "hiddenScore": 5,
+      "visitorsYear": 2000,
+      "bestSeason": "May–Oct",
+      "difficulty": "Easy",
+      "budget": "Low",
+      "accessibility": "Partially accessible",
+      "contributor": "Curated Seed (Asia/Africa low-cost & low-traffic)",
+      "description": "Tiny island with top snorkeling and a very low-key vibe. Still one of Asia’s least-visited countries overall.",
+      "transport": {
+        "from": "Dili port",
+        "costLocal": "ferry 10–15 USD",
+        "departures": [
+          "07:00"
+        ],
+        "notes": "Schedules can change. Confirm the day before."
+      }
+    },
+    {
+      "id": "gem_asia_011",
+      "name": "Lapopu Waterfall (Sumba interior)",
+      "country": "Indonesia",
+      "region": "East Nusa Tenggara (Sumba)",
+      "type": "Nature",
+      "lat": -9.741,
+      "lng": 119.703,
+      "hiddenScore": 4,
+      "visitorsYear": 6000,
+      "bestSeason": "May–Oct",
+      "difficulty": "Moderate",
+      "budget": "Low",
+      "accessibility": "Hiking required",
+      "contributor": "Curated Seed (Asia/Africa low-cost & low-traffic)",
+      "description": "Scenic waterfall in Sumba’s interior. Much quieter than Bali/Komodo routes.",
+      "transport": {
+        "from": "Waikabubak",
+        "costLocal": "motorbike 50–120k IDR",
+        "departures": [],
+        "notes": "Best with scooter/driver; roads can be rough."
+      }
+    },
+    {
+      "id": "gem_asia_012",
+      "name": "Ziro Valley",
+      "country": "India",
+      "region": "Arunachal Pradesh",
+      "type": "Cultural",
+      "lat": 27.544,
+      "lng": 93.828,
+      "hiddenScore": 5,
+      "visitorsYear": 4000,
+      "bestSeason": "Oct–Mar",
+      "difficulty": "Moderate",
+      "budget": "Low",
+      "accessibility": "Partially accessible",
+      "contributor": "Curated Seed (Asia/Africa low-cost & low-traffic)",
+      "description": "Green valley with Apatani villages and slow pace. Low international tourism; permits required.",
+      "transport": {
+        "from": "Itanagar",
+        "costLocal": "shared taxi 500–1200 INR",
+        "departures": [
+          "morning"
+        ],
+        "notes": "Arunachal requires an Inner Line Permit (ILP)."
+      }
+    },
+    {
+      "id": "gem_afr_001",
+      "name": "Ganvié (stilt village)",
+      "country": "Benin",
+      "region": "Atlantique",
+      "type": "Cultural",
+      "lat": 6.45,
+      "lng": 2.418,
+      "hiddenScore": 4,
+      "visitorsYear": 15000,
+      "bestSeason": "Nov–Mar",
+      "difficulty": "Easy",
+      "budget": "Low",
+      "accessibility": "Partially accessible",
+      "contributor": "Curated Seed (Asia/Africa low-cost & low-traffic)",
+      "description": "‘Venice of Africa’ on stilts. Strong cultural experience without the usual tourist circus.",
+      "transport": {
+        "from": "Cotonou",
+        "costLocal": "pirogue 3000–6000 XOF",
+        "departures": [
+          "morning"
+        ],
+        "notes": "Go early to avoid bigger groups."
+      }
+    },
+    {
+      "id": "gem_afr_002",
+      "name": "Tanougou Waterfalls (Pendjari gateway)",
+      "country": "Benin",
+      "region": "Atacora",
+      "type": "Nature",
+      "lat": 10.358,
+      "lng": 1.643,
+      "hiddenScore": 5,
+      "visitorsYear": 3000,
+      "bestSeason": "Nov–Feb",
+      "difficulty": "Moderate",
+      "budget": "Low",
+      "accessibility": "Hiking required",
+      "contributor": "Curated Seed (Asia/Africa low-cost & low-traffic)",
+      "description": "Waterfalls near Pendjari but outside the standard loop. Local, cool, and low traffic.",
+      "transport": {
+        "from": "Natitingou",
+        "costLocal": "moto 1500–3000 XOF",
+        "departures": [],
+        "notes": "Ask for a village guide."
+      }
+    },
+    {
+      "id": "gem_afr_003",
+      "name": "Koutammakou (Batammariba land)",
+      "country": "Togo",
+      "region": "Kara Region",
+      "type": "Cultural",
+      "lat": 10.861,
+      "lng": 0.554,
+      "hiddenScore": 5,
+      "visitorsYear": 5000,
+      "bestSeason": "Nov–Feb",
+      "difficulty": "Moderate",
+      "budget": "Low",
+      "accessibility": "Partially accessible",
+      "contributor": "Curated Seed (Asia/Africa low-cost & low-traffic)",
+      "description": "Fortified houses (takienta) and Batammariba culture. Huge value, low visitor numbers.",
+      "transport": {
+        "from": "Kara",
+        "costLocal": "taxi-brousse 2000–5000 XOF",
+        "departures": [],
+        "notes": "Best with a local fixer/guide."
+      }
+    },
+    {
+      "id": "gem_afr_004",
+      "name": "Mount Agou (villages + hikes)",
+      "country": "Togo",
+      "region": "Plateaux",
+      "type": "Adventure",
+      "lat": 7.278,
+      "lng": 0.78,
+      "hiddenScore": 4,
+      "visitorsYear": 8000,
+      "bestSeason": "Nov–Mar",
+      "difficulty": "Moderate",
+      "budget": "Low",
+      "accessibility": "Hiking required",
+      "contributor": "Curated Seed (Asia/Africa low-cost & low-traffic)",
+      "description": "Togo’s highest point. Fresh air, village trails, and simple budget logistics.",
+      "transport": {
+        "from": "Kpalimé",
+        "costLocal": "moto-taxi 2000–4000 XOF",
+        "departures": [],
+        "notes": "Start early for cooler temps."
+      }
+    },
+    {
+      "id": "gem_afr_005",
+      "name": "Lake Bunyonyi (quiet islands)",
+      "country": "Uganda",
+      "region": "Kigezi",
+      "type": "Relax",
+      "lat": -1.283,
+      "lng": 29.917,
+      "hiddenScore": 4,
+      "visitorsYear": 20000,
+      "bestSeason": "Jun–Aug, Dec–Feb",
+      "difficulty": "Easy",
+      "budget": "Low",
+      "accessibility": "Partially accessible",
+      "contributor": "Curated Seed (Asia/Africa low-cost & low-traffic)",
+      "description": "Lake full of small islands. Skip the famous lodges and it’s calm + cheap.",
+      "transport": {
+        "from": "Kabale",
+        "costLocal": "taxi 20–40k UGX",
+        "departures": [],
+        "notes": "Use local boats for lesser-known islands."
+      }
+    },
+    {
+      "id": "gem_afr_006",
+      "name": "Sipi Falls (side trails)",
+      "country": "Uganda",
+      "region": "Eastern Region",
+      "type": "Adventure",
+      "lat": 1.298,
+      "lng": 34.373,
+      "hiddenScore": 4,
+      "visitorsYear": 25000,
+      "bestSeason": "Dec–Feb, Jun–Aug",
+      "difficulty": "Moderate",
+      "budget": "Low",
+      "accessibility": "Hiking required",
+      "contributor": "Curated Seed (Asia/Africa low-cost & low-traffic)",
+      "description": "The area is known, but the side trails + villages make it feel far less touristy.",
+      "transport": {
+        "from": "Mbale",
+        "costLocal": "shared taxi 10–20k UGX",
+        "departures": [],
+        "notes": "Don’t do only the main waterfall."
+      }
+    },
+    {
+      "id": "gem_afr_007",
+      "name": "Likoma Island (village side)",
+      "country": "Malawi",
+      "region": "Northern Region",
+      "type": "Beach",
+      "lat": -12.058,
+      "lng": 34.735,
+      "hiddenScore": 5,
+      "visitorsYear": 6000,
+      "bestSeason": "May–Oct",
+      "difficulty": "Easy",
+      "budget": "Low",
+      "accessibility": "Partially accessible",
+      "contributor": "Curated Seed (Asia/Africa low-cost & low-traffic)",
+      "description": "Lake Malawi island life: villages, simple beaches, low crowds.",
+      "transport": {
+        "from": "Nkhata Bay",
+        "costLocal": "ferry (seasonal)",
+        "departures": [],
+        "notes": "Ferry timetables change often."
+      }
+    },
+    {
+      "id": "gem_afr_008",
+      "name": "Livingstonia Plateau (lake viewpoint)",
+      "country": "Malawi",
+      "region": "Northern Region",
+      "type": "Nature",
+      "lat": -10.602,
+      "lng": 34.106,
+      "hiddenScore": 5,
+      "visitorsYear": 4000,
+      "bestSeason": "May–Oct",
+      "difficulty": "Moderate",
+      "budget": "Low",
+      "accessibility": "Hiking required",
+      "contributor": "Curated Seed (Asia/Africa low-cost & low-traffic)",
+      "description": "Historic mission on a plateau with huge Lake Malawi views. Very light tourism.",
+      "transport": {
+        "from": "Chitimba",
+        "costLocal": "minibus 2000–6000 MWK",
+        "departures": [],
+        "notes": "Steep road: use an experienced driver."
+      }
+    },
+    {
+      "id": "gem_afr_009",
+      "name": "Ibo Island (Quirimbas)",
+      "country": "Mozambique",
+      "region": "Cabo Delgado (Quirimbas)",
+      "type": "Cultural",
+      "lat": -12.35,
+      "lng": 40.583,
+      "hiddenScore": 5,
+      "visitorsYear": 3500,
+      "bestSeason": "May–Oct",
+      "difficulty": "Moderate",
+      "budget": "Low",
+      "accessibility": "Partially accessible",
+      "contributor": "Curated Seed (Asia/Africa low-cost & low-traffic)",
+      "description": "Historic island with forts and slow pace. Not the typical resort beach.",
+      "transport": {
+        "from": "Pemba",
+        "costLocal": "boat 500–1500 MZN",
+        "departures": [],
+        "notes": "Boat logistics vary. Ask at the port."
+      }
+    },
+    {
+      "id": "gem_afr_010",
+      "name": "Ilha de Moçambique (local quarters)",
+      "country": "Mozambique",
+      "region": "Nampula",
+      "type": "Cultural",
+      "lat": -15.039,
+      "lng": 40.732,
+      "hiddenScore": 4,
+      "visitorsYear": 25000,
+      "bestSeason": "May–Oct",
+      "difficulty": "Easy",
+      "budget": "Low",
+      "accessibility": "Partially accessible",
+      "contributor": "Curated Seed (Asia/Africa low-cost & low-traffic)",
+      "description": "Historic island. Step away from the postcard spots to find real daily life and low prices.",
+      "transport": {
+        "from": "Nampula",
+        "costLocal": "bus 200–500 MZN",
+        "departures": [
+          "morning"
+        ],
+        "notes": "Local guesthouses keep costs low."
+      }
+    },
+    {
+      "id": "gem_afr_011",
+      "name": "São Tomé interior (Lagoa Amélia trail)",
+      "country": "São Tomé and Príncipe",
+      "region": "São Tomé",
+      "type": "Adventure",
+      "lat": 0.297,
+      "lng": 6.596,
+      "hiddenScore": 5,
+      "visitorsYear": 4500,
+      "bestSeason": "Jun–Sep",
+      "difficulty": "Moderate",
+      "budget": "Medium",
+      "accessibility": "Hiking required",
+      "contributor": "Curated Seed (Asia/Africa low-cost & low-traffic)",
+      "description": "Rainforest trail to a crater-lake area. Low tourism compared to other islands.",
+      "transport": {
+        "from": "São Tomé city",
+        "costLocal": "taxi 20–35 USD",
+        "departures": [],
+        "notes": "Weather changes fast; guide recommended."
+      }
+    },
+    {
+      "id": "gem_afr_012",
+      "name": "Casamance (Oussouye + villages)",
+      "country": "Senegal",
+      "region": "Casamance",
+      "type": "Cultural",
+      "lat": 12.486,
+      "lng": -16.545,
+      "hiddenScore": 4,
+      "visitorsYear": 18000,
+      "bestSeason": "Nov–Mar",
+      "difficulty": "Easy",
+      "budget": "Low",
+      "accessibility": "Partially accessible",
+      "contributor": "Curated Seed (Asia/Africa low-cost & low-traffic)",
+      "description": "‘Slow Africa’: villages, rice fields, music, and lower crowds than Dakar coast.",
+      "transport": {
+        "from": "Ziguinchor",
+        "costLocal": "sept-place 1500–4000 XOF",
+        "departures": [],
+        "notes": "Avoid peak weeks for fewer crowds."
+      }
+    }
+  ],
+  "quests": [
+    {
+      "id": "quest_001",
+      "title": "Seeking hiking partners for Trolltunga",
+      "country": "Norway",
+      "region": "Vestland",
+      "date": "2026-07-15",
+      "budgetPerPerson": 150,
+      "interests": [
+        "Hiking",
+        "Photography",
+        "Nature"
+      ],
+      "languages": [
+        "English",
+        "Norwegian"
+      ],
+      "locationName": "Odda",
+      "lat": 60.0694,
+      "lng": 6.5492,
+      "createdBy": "AdventureSeeker",
+      "createdAt": "2026-01-10T10:30:00Z"
+    },
+    {
+      "id": "quest_002",
+      "title": "Mediterranean beach hopping group",
+      "country": "Italy",
+      "region": "Sardinia",
+      "date": "2026-08-01",
+      "budgetPerPerson": 80,
+      "interests": [
+        "Beach",
+        "Swimming",
+        "Relaxation"
+      ],
+      "languages": [
+        "English",
+        "Italian",
+        "Spanish"
+      ],
+      "locationName": "Cala Goloritzé",
+      "lat": 40.1089,
+      "lng": 9.6661,
+      "createdBy": "BeachLover",
+      "createdAt": "2026-01-08T14:00:00Z"
+    },
+    {
+      "id": "asia_quest_001",
+      "title": "Atauro: condividiamo barca + snorkeling (1 giorno)",
+      "country": "Timor-Leste",
+      "region": "Dili District",
+      "date": "2026-02-10",
+      "budgetPerPerson": 25,
+      "interests": [
+        "Beach",
+        "Snorkeling",
+        "Photography"
+      ],
+      "languages": [
+        "English",
+        "Portuguese"
+      ],
+      "locationName": "Dili Port",
+      "lat": -8.556,
+      "lng": 125.579,
+      "createdBy": "BudgetDiver",
+      "createdAt": "2026-01-13T21:30:00Z"
+    },
+    {
+      "id": "asia_quest_002",
+      "title": "Koutammakou: cerco 2-3 persone per taxi-brousse + guida locale",
+      "country": "Togo",
+      "region": "Kara Region",
+      "date": "2026-03-05",
+      "budgetPerPerson": 40,
+      "interests": [
+        "Culture",
+        "Architecture",
+        "Local food"
+      ],
+      "languages": [
+        "French",
+        "English"
+      ],
+      "locationName": "Kara",
+      "lat": 9.551,
+      "lng": 1.186,
+      "createdBy": "CultureSeeker",
+      "createdAt": "2026-01-13T21:30:00Z"
+    }
+  ],
+  "messages": [
+    {
+      "id": "msg_001",
+      "questId": "quest_001",
+      "sender": "MountainExplorer",
+      "text": "I'm interested! I've done this hike before and can help guide.",
+      "createdAt": "2026-01-10T12:00:00Z"
+    },
+    {
+      "id": "msg_002",
+      "questId": "quest_001",
+      "sender": "AdventureSeeker",
+      "text": "That's perfect! What's the best time to start?",
+      "createdAt": "2026-01-10T12:30:00Z"
+    },
+    {
+      "id": "asia_msg_001",
+      "questId": "asia_quest_001",
+      "sender": "SeaTurtle",
+      "text": "Io ci sto! Se troviamo 3-4 persone la barca costa molto meno.",
+      "createdAt": "2026-01-13T21:40:00Z"
+    },
+    {
+      "id": "asia_msg_002",
+      "questId": "asia_quest_001",
+      "sender": "BudgetDiver",
+      "text": "Perfetto. Io arrivo al porto alle 06:30 per confermare orari e prezzo.",
+      "createdAt": "2026-01-13T21:45:00Z"
+    },
+    {
+      "id": "asia_msg_003",
+      "questId": "asia_quest_002",
+      "sender": "NomadFR",
+      "text": "Interessato! Posso aiutare con il francese e contrattare i trasporti.",
+      "createdAt": "2026-01-13T21:50:00Z"
+    }
+  ],
+  "photos": [
+    {
+      "id": "ph_seed_gem_asia_001",
+      "gemId": "gem_asia_001",
+      "filename": "https://commons.wikimedia.org/wiki/Special:FilePath/Song-Kul_2015_02.jpg",
+      "exif": {
+        "source": "Wikimedia Commons",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:Song-Kul_2015_02.jpg",
+        "license": "CC BY 4.0",
+        "note": "Foto seed di riferimento (licenza libera). Non è 'Verified Visit' e non garantisce GPS/EXIF dell'utente."
+      },
+      "createdAt": "2026-01-13T00:00:00.000Z"
+    },
+    {
+      "id": "ph_seed_gem_asia_002",
+      "gemId": "gem_asia_002",
+      "filename": "https://commons.wikimedia.org/wiki/Special:FilePath/Walnut_forest_Arslanbob.jpg",
+      "exif": {
+        "source": "Wikimedia Commons",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:Walnut_forest_Arslanbob.jpg",
+        "license": "CC BY-SA 3.0",
+        "note": "Foto seed di riferimento (licenza libera). Non è 'Verified Visit' e non garantisce GPS/EXIF dell'utente."
+      },
+      "createdAt": "2026-01-13T00:00:00.000Z"
+    },
+    {
+      "id": "ph_seed_gem_asia_003",
+      "gemId": "gem_asia_003",
+      "filename": "https://commons.wikimedia.org/wiki/Special:FilePath/Yamchun_fortress_and_Wakhan_valley_%2831701709151%29.jpg",
+      "exif": {
+        "source": "Wikimedia Commons",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:Yamchun_fortress_and_Wakhan_valley_(31701709151).jpg",
+        "license": "CC BY-SA 2.0",
+        "note": "Foto seed di riferimento (licenza libera). Non è 'Verified Visit' e non garantisce GPS/EXIF dell'utente."
+      },
+      "createdAt": "2026-01-13T00:00:00.000Z"
+    },
+    {
+      "id": "ph_seed_gem_asia_004",
+      "gemId": "gem_asia_004",
+      "filename": "https://commons.wikimedia.org/wiki/Special:FilePath/Karakul_lake_in_Pamir.jpg",
+      "exif": {
+        "source": "Wikimedia Commons",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:Karakul_lake_in_Pamir.jpg",
+        "license": "CC BY-SA 4.0",
+        "note": "Foto seed di riferimento (licenza libera). Non è 'Verified Visit' e non garantisce GPS/EXIF dell'utente."
+      },
+      "createdAt": "2026-01-13T00:00:00.000Z"
+    },
+    {
+      "id": "ph_seed_gem_asia_005",
+      "gemId": "gem_asia_005",
+      "filename": "https://commons.wikimedia.org/wiki/Special:FilePath/Kulikalon_Lake_and_Fann_Mountains%2C_Tajikistan.jpg",
+      "exif": {
+        "source": "Wikimedia Commons",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:Kulikalon_Lake_and_Fann_Mountains,_Tajikistan.jpg",
+        "license": "CC BY-SA 4.0",
+        "note": "Foto seed di riferimento (licenza libera). Non è 'Verified Visit' e non garantisce GPS/EXIF dell'utente."
+      },
+      "createdAt": "2026-01-13T00:00:00.000Z"
+    },
+    {
+      "id": "ph_seed_gem_asia_006",
+      "gemId": "gem_asia_006",
+      "filename": "https://commons.wikimedia.org/wiki/Special:FilePath/Nong_Khiaw.JPG",
+      "exif": {
+        "source": "Wikimedia Commons",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:Nong_Khiaw.JPG",
+        "license": "CC BY-SA 4.0",
+        "note": "Foto seed di riferimento (licenza libera). Non è 'Verified Visit' e non garantisce GPS/EXIF dell'utente."
+      },
+      "createdAt": "2026-01-13T00:00:00.000Z"
+    },
+    {
+      "id": "ph_seed_gem_asia_007",
+      "gemId": "gem_asia_007",
+      "filename": "https://commons.wikimedia.org/wiki/Special:FilePath/Tad_Hang_waterfalls%2C_Tad_Lo_village%2C_Bolaven_Plateau%2C_Laos.jpg",
+      "exif": {
+        "source": "Wikimedia Commons",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:Tad_Hang_waterfalls,_Tad_Lo_village,_Bolaven_Plateau,_Laos.jpg",
+        "license": "CC BY-SA 4.0",
+        "note": "Foto seed di riferimento (licenza libera). Non è 'Verified Visit' e non garantisce GPS/EXIF dell'utente."
+      },
+      "createdAt": "2026-01-13T00:00:00.000Z"
+    },
+    {
+      "id": "ph_seed_gem_asia_008",
+      "gemId": "gem_asia_008",
+      "filename": "https://commons.wikimedia.org/wiki/Special:FilePath/Ratargul_Swamp_Forest%2C_Sylhet..jpg",
+      "exif": {
+        "source": "Wikimedia Commons",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:Ratargul_Swamp_Forest,_Sylhet..jpg",
+        "license": "CC BY-SA 4.0",
+        "note": "Foto seed di riferimento (licenza libera). Non è 'Verified Visit' e non garantisce GPS/EXIF dell'utente."
+      },
+      "createdAt": "2026-01-13T00:00:00.000Z"
+    },
+    {
+      "id": "ph_seed_gem_asia_009",
+      "gemId": "gem_asia_009",
+      "filename": "https://commons.wikimedia.org/wiki/Special:FilePath/Boga_Lake_11.jpg",
+      "exif": {
+        "source": "Wikimedia Commons",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:Boga_Lake_11.jpg",
+        "license": "GFDL 1.2+",
+        "note": "Foto seed di riferimento (licenza libera). Non è 'Verified Visit' e non garantisce GPS/EXIF dell'utente."
+      },
+      "createdAt": "2026-01-13T00:00:00.000Z"
+    },
+    {
+      "id": "ph_seed_gem_asia_011",
+      "gemId": "gem_asia_011",
+      "filename": "https://commons.wikimedia.org/wiki/Special:FilePath/Air_Terjun_Lapopu%2C_Sumba_Barat.jpg",
+      "exif": {
+        "source": "Wikimedia Commons",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:Air_Terjun_Lapopu,_Sumba_Barat.jpg",
+        "license": "CC BY-SA 4.0",
+        "note": "Foto seed di riferimento (licenza libera). Non è 'Verified Visit' e non garantisce GPS/EXIF dell'utente."
+      },
+      "createdAt": "2026-01-13T00:00:00.000Z"
+    },
+    {
+      "id": "ph_seed_gem_asia_012",
+      "gemId": "gem_asia_012",
+      "filename": "https://commons.wikimedia.org/wiki/Special:FilePath/Ziro_valley_view.jpg",
+      "exif": {
+        "source": "Wikimedia Commons",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:Ziro_valley_view.jpg",
+        "license": "CC BY-SA 4.0",
+        "note": "Foto seed di riferimento (licenza libera). Non è 'Verified Visit' e non garantisce GPS/EXIF dell'utente."
+      },
+      "createdAt": "2026-01-13T00:00:00.000Z"
+    },
+    {
+      "id": "ph_seed_gem_afr_001",
+      "gemId": "gem_afr_001",
+      "filename": "https://commons.wikimedia.org/wiki/Special:FilePath/Stilt_houses_in_Ganvi%C3%A9_%2833680913086%29.jpg",
+      "exif": {
+        "source": "Wikimedia Commons",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:Stilt_houses_in_Ganvié_(33680913086).jpg",
+        "license": "CC BY-SA 2.0",
+        "note": "Foto seed di riferimento (licenza libera). Non è 'Verified Visit' e non garantisce GPS/EXIF dell'utente."
+      },
+      "createdAt": "2026-01-13T00:00:00.000Z"
+    },
+    {
+      "id": "ph_seed_gem_afr_002",
+      "gemId": "gem_afr_002",
+      "filename": "https://commons.wikimedia.org/wiki/Special:FilePath/Chutes_de_Tanougou.JPG",
+      "exif": {
+        "source": "Wikimedia Commons",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:Chutes_de_Tanougou.JPG",
+        "license": "CC BY-SA 3.0",
+        "note": "Foto seed di riferimento (licenza libera). Non è 'Verified Visit' e non garantisce GPS/EXIF dell'utente."
+      },
+      "createdAt": "2026-01-13T00:00:00.000Z"
+    },
+    {
+      "id": "ph_seed_gem_afr_007",
+      "gemId": "gem_afr_007",
+      "filename": "https://commons.wikimedia.org/wiki/Special:FilePath/Beach_on_Likoma_Island%2C_Malawi.JPG",
+      "exif": {
+        "source": "Wikimedia Commons",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:Beach_on_Likoma_Island,_Malawi.JPG",
+        "license": "CC BY-SA 4.0",
+        "note": "Foto seed di riferimento (licenza libera). Non è 'Verified Visit' e non garantisce GPS/EXIF dell'utente."
+      },
+      "createdAt": "2026-01-13T00:00:00.000Z"
+    },
+    {
+      "id": "ph_seed_gem_afr_008",
+      "gemId": "gem_afr_008",
+      "filename": "https://commons.wikimedia.org/wiki/Special:FilePath/Livingstoniamountainsmalawi.jpg",
+      "exif": {
+        "source": "Wikimedia Commons",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:Livingstoniamountainsmalawi.jpg",
+        "license": "CC BY-SA 4.0",
+        "note": "Foto seed di riferimento (licenza libera). Non è 'Verified Visit' e non garantisce GPS/EXIF dell'utente."
+      },
+      "createdAt": "2026-01-13T00:00:00.000Z"
+    },
+    {
+      "id": "ph_seed_gem_afr_009",
+      "gemId": "gem_afr_009",
+      "filename": "https://commons.wikimedia.org/wiki/Special:FilePath/Ibo_Island_Mozambique_%2835192061342%29.jpg",
+      "exif": {
+        "source": "Wikimedia Commons",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:Ibo_Island_Mozambique_(35192061342).jpg",
+        "license": "CC BY-SA 2.0",
+        "note": "Foto seed di riferimento (licenza libera). Non è 'Verified Visit' e non garantisce GPS/EXIF dell'utente."
+      },
+      "createdAt": "2026-01-13T00:00:00.000Z"
+    },
+    {
+      "id": "ph_seed_gem_afr_010",
+      "gemId": "gem_afr_010",
+      "filename": "https://commons.wikimedia.org/wiki/Special:FilePath/Mozambique_Island_Bridge_%2814181780200%29.jpg",
+      "exif": {
+        "source": "Wikimedia Commons",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:Mozambique_Island_Bridge_(14181780200).jpg",
+        "license": "CC BY 2.0",
+        "note": "Foto seed di riferimento (licenza libera). Non è 'Verified Visit' e non garantisce GPS/EXIF dell'utente."
+      },
+      "createdAt": "2026-01-13T00:00:00.000Z"
+    },
+    {
+      "id": "ph_seed_gem_afr_011",
+      "gemId": "gem_afr_011",
+      "filename": "https://commons.wikimedia.org/wiki/Special:FilePath/Lagoa_Am%C3%A9lia.jpg",
+      "exif": {
+        "source": "Wikimedia Commons",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:Lagoa_Amélia.jpg",
+        "license": "CC BY 3.0",
+        "note": "Foto seed di riferimento (licenza libera). Non è 'Verified Visit' e non garantisce GPS/EXIF dell'utente."
+      },
+      "createdAt": "2026-01-13T00:00:00.000Z"
+    },
+    {
+      "id": "ph_seed_gem_afr_012",
+      "gemId": "gem_afr_012",
+      "filename": "https://commons.wikimedia.org/wiki/Special:FilePath/Ville_de_OUSSOUYE.jpg",
+      "exif": {
+        "source": "Wikimedia Commons",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:Ville_de_OUSSOUYE.jpg",
+        "license": "CC BY-SA 4.0",
+        "note": "Foto seed di riferimento (licenza libera). Non è 'Verified Visit' e non garantisce GPS/EXIF dell'utente."
+      },
+      "createdAt": "2026-01-13T00:00:00.000Z"
+    }
+  ],
+  "rates": {
+    "base": "EUR",
+    "updatedAt": "2026-01-13T00:00:00Z",
+    "map": {
+      "EUR": 1,
+      "USD": 1.08,
+      "GBP": 0.86,
+      "NOK": 11.45,
+      "DKK": 7.46,
+      "HRK": 7.53
+    }
+  },
+  "emergency": {
+    "Italy": {
+      "police": "112",
+      "medical": "118",
+      "fire": "115",
+      "embassy": "+39 06 4674 2389",
+      "notes": "EU emergency number 112 works everywhere"
+    },
+    "Croatia": {
+      "police": "192",
+      "medical": "194",
+      "fire": "193",
+      "embassy": "+385 1 661 2200",
+      "notes": "112 is the universal EU emergency number"
+    },
+    "Greece": {
+      "police": "100",
+      "medical": "166",
+      "fire": "199",
+      "embassy": "+30 210 721 2951",
+      "notes": "Tourist police available at 171"
+    },
+    "Norway": {
+      "police": "112",
+      "medical": "113",
+      "fire": "110",
+      "embassy": "+47 22 44 85 50",
+      "notes": "Mountain rescue: 02222"
+    },
+    "Portugal": {
+      "police": "112",
+      "medical": "112",
+      "fire": "112",
+      "embassy": "+351 21 727 3300",
+      "notes": "All emergencies use 112"
+    },
+    "Denmark": {
+      "police": "112",
+      "medical": "112",
+      "fire": "112",
+      "embassy": "+45 33 41 71 00",
+      "notes": "Faroe Islands: same numbers apply"
+    },
+    "Kyrgyzstan": {
+      "police": "",
+      "medical": "",
+      "fire": "",
+      "embassy": "",
+      "notes": "Numeri variabili: verifica sul posto/nel tuo alloggio o su fonti ufficiali prima di partire."
+    },
+    "Tajikistan": {
+      "police": "",
+      "medical": "",
+      "fire": "",
+      "embassy": "",
+      "notes": "Numeri variabili: verifica sul posto/nel tuo alloggio o su fonti ufficiali prima di partire."
+    },
+    "Laos": {
+      "police": "",
+      "medical": "",
+      "fire": "",
+      "embassy": "",
+      "notes": "Numeri variabili: verifica sul posto/nel tuo alloggio o su fonti ufficiali prima di partire."
+    },
+    "Bangladesh": {
+      "police": "",
+      "medical": "",
+      "fire": "",
+      "embassy": "",
+      "notes": "Numeri variabili: verifica sul posto/nel tuo alloggio o su fonti ufficiali prima di partire."
+    },
+    "Timor-Leste": {
+      "police": "",
+      "medical": "",
+      "fire": "",
+      "embassy": "",
+      "notes": "Numeri variabili: verifica sul posto/nel tuo alloggio o su fonti ufficiali prima di partire."
+    },
+    "Indonesia": {
+      "police": "",
+      "medical": "",
+      "fire": "",
+      "embassy": "",
+      "notes": "Numeri variabili: verifica sul posto/nel tuo alloggio o su fonti ufficiali prima di partire."
+    },
+    "India": {
+      "police": "",
+      "medical": "",
+      "fire": "",
+      "embassy": "",
+      "notes": "Numeri variabili: verifica sul posto/nel tuo alloggio o su fonti ufficiali prima di partire."
+    },
+    "Benin": {
+      "police": "",
+      "medical": "",
+      "fire": "",
+      "embassy": "",
+      "notes": "Numeri variabili: verifica sul posto/nel tuo alloggio o su fonti ufficiali prima di partire."
+    },
+    "Togo": {
+      "police": "",
+      "medical": "",
+      "fire": "",
+      "embassy": "",
+      "notes": "Numeri variabili: verifica sul posto/nel tuo alloggio o su fonti ufficiali prima di partire."
+    },
+    "Uganda": {
+      "police": "",
+      "medical": "",
+      "fire": "",
+      "embassy": "",
+      "notes": "Numeri variabili: verifica sul posto/nel tuo alloggio o su fonti ufficiali prima di partire."
+    },
+    "Malawi": {
+      "police": "",
+      "medical": "",
+      "fire": "",
+      "embassy": "",
+      "notes": "Numeri variabili: verifica sul posto/nel tuo alloggio o su fonti ufficiali prima di partire."
+    },
+    "Mozambique": {
+      "police": "",
+      "medical": "",
+      "fire": "",
+      "embassy": "",
+      "notes": "Numeri variabili: verifica sul posto/nel tuo alloggio o su fonti ufficiali prima di partire."
+    },
+    "São Tomé and Príncipe": {
+      "police": "",
+      "medical": "",
+      "fire": "",
+      "embassy": "",
+      "notes": "Numeri variabili: verifica sul posto/nel tuo alloggio o su fonti ufficiali prima di partire."
+    },
+    "Senegal": {
+      "police": "",
+      "medical": "",
+      "fire": "",
+      "embassy": "",
+      "notes": "Numeri variabili: verifica sul posto/nel tuo alloggio o su fonti ufficiali prima di partire."
+    }
+  }
+}
