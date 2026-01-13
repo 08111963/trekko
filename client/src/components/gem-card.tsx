@@ -55,7 +55,7 @@ function getImageForGem(gem: Gem): string {
 
 export function GemCard({ gem }: GemCardProps) {
   const baseImageUrl = getImageForGem(gem);
-  const imageUrl = baseImageUrl.startsWith('http') ? baseImageUrl : `${baseImageUrl}?v=8`;
+  const imageUrl = baseImageUrl.startsWith('http') ? baseImageUrl : `${baseImageUrl}?v=9`;
 
   return (
     <Link href={`/gem/${gem.id}`}>
