@@ -1,11 +1,12 @@
 import { useRoute, Link } from "wouter";
 import { useQuery } from "@tanstack/react-query";
-import { ArrowLeft, MapPin, Calendar, Mountain, Wallet, Bus, Users, Camera, WifiOff } from "lucide-react";
+import { ArrowLeft, MapPin, Calendar, Mountain, Wallet, Bus, Users, Camera, WifiOff, CheckCircle, AlertCircle } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { Badge } from "@/components/ui/badge";
 import { Skeleton } from "@/components/ui/skeleton";
 import { HiddenScore } from "@/components/hidden-score";
+import { PhotoUpload } from "@/components/photo-upload";
 import { useOfflineGemById } from "@/hooks/use-offline-query";
 import { useOffline } from "@/lib/offline-provider";
 import type { Photo } from "@shared/schema";
@@ -210,25 +211,52 @@ export default function GemDetail() {
           </Card>
         </div>
 
-        {photos && photos.length > 0 && (
-          <div className="mb-8">
-            <h2 className="text-xl font-semibold mb-4 flex items-center gap-2">
-              <Camera className="h-5 w-5" />
-              Community Photos
-            </h2>
-            <div className="grid grid-cols-2 md:grid-cols-3 gap-4">
+        <div className="mb-8">
+          <h2 className="text-xl font-semibold mb-4 flex items-center gap-2">
+            <Camera className="h-5 w-5" />
+            Community Photos
+          </h2>
+          
+          {photos && photos.length > 0 && (
+            <div className="grid grid-cols-2 md:grid-cols-3 gap-4 mb-6">
               {photos.map((photo) => (
-                <div key={photo.id} className="aspect-square rounded-lg overflow-hidden">
+                <div key={photo.id} className="relative aspect-square rounded-lg overflow-hidden group">
                   <img
-                    src={photo.filename}
+                    src={photo.url || photo.filename}
                     alt="Community photo"
                     className="h-full w-full object-cover"
                   />
+                  <div className="absolute top-2 right-2">
+                    {photo.verified ? (
+                      <Badge className="gap-1 bg-green-500/90 text-white">
+                        <CheckCircle className="h-3 w-3" />
+                        Verified
+                      </Badge>
+                    ) : (
+                      <Badge variant="secondary" className="gap-1">
+                        <AlertCircle className="h-3 w-3" />
+                        Unverified
+                      </Badge>
+                    )}
+                  </div>
+                  {photo.verificationReason && (
+                    <div className="absolute bottom-0 left-0 right-0 bg-black/70 text-white text-xs p-2 opacity-0 group-hover:opacity-100 transition-opacity">
+                      {photo.verificationReason}
+                    </div>
+                  )}
                 </div>
               ))}
             </div>
-          </div>
-        )}
+          )}
+
+          {isOnline && (
+            <PhotoUpload 
+              gemId={gem.id} 
+              gemLat={gem.lat} 
+              gemLng={gem.lng}
+            />
+          )}
+        </div>
 
         <div className="flex gap-4">
           <Link href={`/quests?region=${encodeURIComponent(gem.region)}`}>

@@ -6,6 +6,18 @@ import { z } from "zod";
 import fs from "fs";
 import path from "path";
 
+function calculateDistance(lat1: number, lng1: number, lat2: number, lng2: number): number {
+  const R = 6371000;
+  const dLat = (lat2 - lat1) * Math.PI / 180;
+  const dLng = (lng2 - lng1) * Math.PI / 180;
+  const a =
+    Math.sin(dLat / 2) * Math.sin(dLat / 2) +
+    Math.cos(lat1 * Math.PI / 180) * Math.cos(lat2 * Math.PI / 180) *
+    Math.sin(dLng / 2) * Math.sin(dLng / 2);
+  const c = 2 * Math.atan2(Math.sqrt(a), Math.sqrt(1 - a));
+  return R * c;
+}
+
 export async function registerRoutes(
   httpServer: Server,
   app: Express
@@ -68,6 +80,66 @@ export async function registerRoutes(
       res.json(photos);
     } catch (error) {
       res.status(500).json({ error: "Failed to fetch photos" });
+    }
+  });
+
+  app.post("/api/gems/:id/photos", async (req, res) => {
+    try {
+      const gemId = req.params.id;
+      const gem = await storage.getGemById(gemId);
+      if (!gem) {
+        return res.status(404).json({ error: "Gem not found" });
+      }
+
+      const { filename, url, photoLat, photoLng, takenAt, exif } = req.body;
+
+      if (!filename) {
+        return res.status(400).json({ error: "Filename required" });
+      }
+
+      let verified = false;
+      let verificationReason = "No GPS data in photo";
+
+      if (photoLat != null && photoLng != null) {
+        const distance = calculateDistance(gem.lat, gem.lng, photoLat, photoLng);
+        const MAX_DISTANCE_METERS = 300;
+
+        if (distance > MAX_DISTANCE_METERS) {
+          verificationReason = `Photo taken ${Math.round(distance)}m from location (max ${MAX_DISTANCE_METERS}m)`;
+        } else if (!takenAt) {
+          verificationReason = `GPS OK (${Math.round(distance)}m) but no timestamp - cannot verify`;
+        } else {
+          const photoDate = new Date(takenAt);
+          const now = new Date();
+          const minDate = new Date("2015-01-01");
+
+          if (photoDate > now) {
+            verificationReason = "Photo timestamp is in the future";
+          } else if (photoDate < minDate) {
+            verificationReason = "Photo timestamp is too old (before 2015)";
+          } else {
+            verified = true;
+            verificationReason = `Verified: ${Math.round(distance)}m from gem, taken ${photoDate.toLocaleDateString()}`;
+          }
+        }
+      }
+
+      const photo = await storage.createPhoto({
+        gemId,
+        filename,
+        url,
+        verified,
+        verificationReason,
+        photoLat: photoLat ?? null,
+        photoLng: photoLng ?? null,
+        takenAt: takenAt ?? null,
+        exif: exif ?? null,
+      });
+
+      res.json(photo);
+    } catch (error) {
+      console.error("Photo upload error:", error);
+      res.status(500).json({ error: "Failed to upload photo" });
     }
   });
 
