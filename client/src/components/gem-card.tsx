@@ -18,11 +18,11 @@ const typeColors: Record<string, string> = {
 };
 
 const fallbackImages: Record<string, string> = {
-  Beach: "/stock_images/cala_goloritze_sardi_55d56514.jpg",
-  Nature: "/stock_images/plitvice_lakes_natio_3c7471d8.jpg",
-  Cultural: "/stock_images/meteora_greece_ortho_08f1735a.jpg",
-  Adventure: "/stock_images/trolltunga_rock_form_a1f1855c.jpg",
-  Urban: "/stock_images/pena_palace_sintra_p_b3f8cf17.jpg",
+  Beach: "/gem_images/sardinia_beach_with_rock_arch.png",
+  Nature: "/gem_images/plitvice_lakes_turquoise_waterfalls.png",
+  Cultural: "/gem_images/meteora_cliff-top_monasteries_greece.png",
+  Adventure: "/gem_images/trolltunga_rock_formation_norway.png",
+  Urban: "/gem_images/colorful_pena_palace_sintra.png",
 };
 
 export function GemCard({ gem }: GemCardProps) {
