@@ -1,7 +1,7 @@
-import { useState, useMemo } from "react";
+import { useState, useMemo, useCallback } from "react";
 import { useQuery } from "@tanstack/react-query";
 import { useSearch } from "wouter";
-import { Search, Filter, X, SlidersHorizontal } from "lucide-react";
+import { Search, Filter, X, SlidersHorizontal, List, Map, Navigation, Loader2 } from "lucide-react";
 import { Input } from "@/components/ui/input";
 import { Button } from "@/components/ui/button";
 import { Card, CardContent } from "@/components/ui/card";
@@ -23,10 +23,23 @@ import {
 } from "@/components/ui/sheet";
 import { Slider } from "@/components/ui/slider";
 import { GemCard } from "@/components/gem-card";
+import { GemMap } from "@/components/gem-map";
 import { HiddenScore } from "@/components/hidden-score";
 import type { Gem, Region } from "@shared/schema";
 
 const GEM_TYPES = ["Beach", "Nature", "Cultural", "Adventure", "Urban"];
+const DISTANCE_OPTIONS = [25, 50, 100, 250, 500];
+
+function calculateDistance(lat1: number, lng1: number, lat2: number, lng2: number): number {
+  const R = 6371;
+  const dLat = (lat2 - lat1) * Math.PI / 180;
+  const dLng = (lng2 - lng1) * Math.PI / 180;
+  const a = Math.sin(dLat / 2) * Math.sin(dLat / 2) +
+    Math.cos(lat1 * Math.PI / 180) * Math.cos(lat2 * Math.PI / 180) *
+    Math.sin(dLng / 2) * Math.sin(dLng / 2);
+  const c = 2 * Math.atan2(Math.sqrt(a), Math.sqrt(1 - a));
+  return R * c;
+}
 
 export default function Discover() {
   const searchString = useSearch();
@@ -38,6 +51,12 @@ export default function Discover() {
   const [selectedType, setSelectedType] = useState("");
   const [hiddenScoreRange, setHiddenScoreRange] = useState<[number, number]>([1, 5]);
   const [mobileFiltersOpen, setMobileFiltersOpen] = useState(false);
+  const [viewMode, setViewMode] = useState<"list" | "map">("list");
+  const [nearbyMode, setNearbyMode] = useState(false);
+  const [nearbyRadius, setNearbyRadius] = useState(100);
+  const [userLocation, setUserLocation] = useState<{ lat: number; lng: number } | null>(null);
+  const [locationLoading, setLocationLoading] = useState(false);
+  const [locationError, setLocationError] = useState<string | null>(null);
 
   const { data: gems, isLoading: gemsLoading } = useQuery<Gem[]>({
     queryKey: ["/api/gems"],
@@ -46,6 +65,50 @@ export default function Discover() {
   const { data: regions } = useQuery<Region[]>({
     queryKey: ["/api/regions"],
   });
+
+  const requestLocation = useCallback(() => {
+    if (!navigator.geolocation) {
+      setLocationError("Geolocation is not supported by your browser");
+      return;
+    }
+
+    setLocationLoading(true);
+    setLocationError(null);
+
+    navigator.geolocation.getCurrentPosition(
+      (position) => {
+        setUserLocation({
+          lat: position.coords.latitude,
+          lng: position.coords.longitude,
+        });
+        setLocationLoading(false);
+        setNearbyMode(true);
+        setViewMode("map");
+      },
+      (error) => {
+        setLocationLoading(false);
+        switch (error.code) {
+          case error.PERMISSION_DENIED:
+            setLocationError("Location access denied. Please enable location in your browser settings.");
+            break;
+          case error.POSITION_UNAVAILABLE:
+            setLocationError("Location information unavailable.");
+            break;
+          case error.TIMEOUT:
+            setLocationError("Location request timed out.");
+            break;
+          default:
+            setLocationError("An unknown error occurred.");
+        }
+      },
+      { enableHighAccuracy: true, timeout: 10000, maximumAge: 300000 }
+    );
+  }, []);
+
+  const disableNearbyMode = useCallback(() => {
+    setNearbyMode(false);
+    setUserLocation(null);
+  }, []);
 
   const filteredGems = useMemo(() => {
     if (!gems) return [];
@@ -61,17 +124,24 @@ export default function Discover() {
       const matchesScore = gem.hiddenScore >= hiddenScoreRange[0] && 
         gem.hiddenScore <= hiddenScoreRange[1];
 
-      return matchesSearch && matchesRegion && matchesType && matchesScore;
-    });
-  }, [gems, search, selectedRegion, selectedType, hiddenScoreRange]);
+      let matchesNearby = true;
+      if (nearbyMode && userLocation) {
+        const distance = calculateDistance(userLocation.lat, userLocation.lng, gem.lat, gem.lng);
+        matchesNearby = distance <= nearbyRadius;
+      }
 
-  const hasActiveFilters = (selectedRegion && selectedRegion !== "all") || (selectedType && selectedType !== "all") || hiddenScoreRange[0] > 1 || hiddenScoreRange[1] < 5;
+      return matchesSearch && matchesRegion && matchesType && matchesScore && matchesNearby;
+    });
+  }, [gems, search, selectedRegion, selectedType, hiddenScoreRange, nearbyMode, userLocation, nearbyRadius]);
+
+  const hasActiveFilters = (selectedRegion && selectedRegion !== "all") || (selectedType && selectedType !== "all") || hiddenScoreRange[0] > 1 || hiddenScoreRange[1] < 5 || nearbyMode;
 
   const clearFilters = () => {
     setSearch("");
     setSelectedRegion("");
     setSelectedType("");
     setHiddenScoreRange([1, 5]);
+    disableNearbyMode();
   };
 
   const FilterContent = () => (
@@ -131,6 +201,52 @@ export default function Discover() {
         </div>
       </div>
 
+      <div className="border-t pt-6">
+        <label className="text-sm font-medium mb-3 block">Near Me</label>
+        {nearbyMode ? (
+          <div className="space-y-3">
+            <div className="flex items-center gap-2 text-sm text-green-600 dark:text-green-400">
+              <Navigation className="h-4 w-4" />
+              <span>Location enabled</span>
+            </div>
+            <div>
+              <label className="text-xs text-muted-foreground mb-2 block">Distance: {nearbyRadius} km</label>
+              <Select value={String(nearbyRadius)} onValueChange={(v) => setNearbyRadius(Number(v))}>
+                <SelectTrigger data-testid="select-distance">
+                  <SelectValue />
+                </SelectTrigger>
+                <SelectContent>
+                  {DISTANCE_OPTIONS.map((d) => (
+                    <SelectItem key={d} value={String(d)}>{d} km</SelectItem>
+                  ))}
+                </SelectContent>
+              </Select>
+            </div>
+            <Button variant="outline" size="sm" onClick={disableNearbyMode} className="w-full">
+              Disable Near Me
+            </Button>
+          </div>
+        ) : (
+          <Button
+            variant="outline"
+            onClick={requestLocation}
+            disabled={locationLoading}
+            className="w-full gap-2"
+            data-testid="button-nearby"
+          >
+            {locationLoading ? (
+              <Loader2 className="h-4 w-4 animate-spin" />
+            ) : (
+              <Navigation className="h-4 w-4" />
+            )}
+            {locationLoading ? "Finding location..." : "Find gems near me"}
+          </Button>
+        )}
+        {locationError && (
+          <p className="text-xs text-destructive mt-2">{locationError}</p>
+        )}
+      </div>
+
       {hasActiveFilters && (
         <Button 
           variant="outline" 
@@ -149,10 +265,36 @@ export default function Discover() {
     <div className="min-h-screen bg-background">
       <div className="border-b bg-card/50">
         <div className="mx-auto max-w-7xl px-4 md:px-6 py-8">
-          <h1 className="text-3xl md:text-4xl font-bold mb-2">Discover Hidden Gems</h1>
-          <p className="text-muted-foreground">
-            Explore extraordinary destinations waiting to be discovered
-          </p>
+          <div className="flex flex-col md:flex-row md:items-center md:justify-between gap-4">
+            <div>
+              <h1 className="text-3xl md:text-4xl font-bold mb-2">Discover Hidden Gems</h1>
+              <p className="text-muted-foreground">
+                Explore extraordinary destinations waiting to be discovered
+              </p>
+            </div>
+            <div className="flex items-center gap-2">
+              <Button
+                variant={viewMode === "list" ? "default" : "outline"}
+                size="sm"
+                onClick={() => setViewMode("list")}
+                className="gap-2"
+                data-testid="button-view-list"
+              >
+                <List className="h-4 w-4" />
+                List
+              </Button>
+              <Button
+                variant={viewMode === "map" ? "default" : "outline"}
+                size="sm"
+                onClick={() => setViewMode("map")}
+                className="gap-2"
+                data-testid="button-view-map"
+              >
+                <Map className="h-4 w-4" />
+                Map
+              </Button>
+            </div>
+          </div>
         </div>
       </div>
 
@@ -190,7 +332,7 @@ export default function Discover() {
                     Filters
                     {hasActiveFilters && (
                       <Badge variant="secondary" className="ml-1 px-1.5">
-                        {[selectedRegion, selectedType, hiddenScoreRange[0] > 1 || hiddenScoreRange[1] < 5].filter(Boolean).length}
+                        {[selectedRegion && selectedRegion !== "all", selectedType && selectedType !== "all", hiddenScoreRange[0] > 1 || hiddenScoreRange[1] < 5, nearbyMode].filter(Boolean).length}
                       </Badge>
                     )}
                   </Button>
@@ -208,7 +350,7 @@ export default function Discover() {
 
             {hasActiveFilters && (
               <div className="flex flex-wrap gap-2 mb-6">
-                {selectedRegion && (
+                {selectedRegion && selectedRegion !== "all" && (
                   <Badge variant="secondary" className="gap-1">
                     {selectedRegion}
                     <X
@@ -217,7 +359,7 @@ export default function Discover() {
                     />
                   </Badge>
                 )}
-                {selectedType && (
+                {selectedType && selectedType !== "all" && (
                   <Badge variant="secondary" className="gap-1">
                     {selectedType}
                     <X
@@ -235,6 +377,15 @@ export default function Discover() {
                     />
                   </Badge>
                 )}
+                {nearbyMode && (
+                  <Badge variant="secondary" className="gap-1">
+                    Within {nearbyRadius} km
+                    <X
+                      className="h-3 w-3 cursor-pointer"
+                      onClick={disableNearbyMode}
+                    />
+                  </Badge>
+                )}
               </div>
             )}
 
@@ -243,37 +394,49 @@ export default function Discover() {
             </div>
 
             {gemsLoading ? (
-              <div className="grid sm:grid-cols-2 xl:grid-cols-3 gap-6">
-                {Array.from({ length: 6 }).map((_, i) => (
-                  <Card key={i} className="overflow-hidden">
-                    <Skeleton className="aspect-[4/3]" />
-                    <CardContent className="p-4 space-y-3">
-                      <Skeleton className="h-6 w-3/4" />
-                      <Skeleton className="h-4 w-full" />
-                      <Skeleton className="h-4 w-2/3" />
-                    </CardContent>
-                  </Card>
-                ))}
-              </div>
-            ) : filteredGems.length === 0 ? (
-              <Card className="p-12 text-center">
-                <div className="mx-auto w-16 h-16 rounded-full bg-muted flex items-center justify-center mb-4">
-                  <Search className="h-8 w-8 text-muted-foreground" />
+              viewMode === "list" ? (
+                <div className="grid sm:grid-cols-2 xl:grid-cols-3 gap-6">
+                  {Array.from({ length: 6 }).map((_, i) => (
+                    <Card key={i} className="overflow-hidden">
+                      <Skeleton className="aspect-[4/3]" />
+                      <CardContent className="p-4 space-y-3">
+                        <Skeleton className="h-6 w-3/4" />
+                        <Skeleton className="h-4 w-full" />
+                        <Skeleton className="h-4 w-2/3" />
+                      </CardContent>
+                    </Card>
+                  ))}
                 </div>
-                <h3 className="text-xl font-semibold mb-2">No gems found</h3>
-                <p className="text-muted-foreground mb-4">
-                  Try adjusting your filters or search terms
-                </p>
-                <Button variant="outline" onClick={clearFilters}>
-                  Clear Filters
-                </Button>
-              </Card>
+              ) : (
+                <Skeleton className="w-full h-[600px] rounded-lg" />
+              )
+            ) : viewMode === "list" ? (
+              filteredGems.length === 0 ? (
+                <Card className="p-12 text-center">
+                  <div className="mx-auto w-16 h-16 rounded-full bg-muted flex items-center justify-center mb-4">
+                    <Search className="h-8 w-8 text-muted-foreground" />
+                  </div>
+                  <h3 className="text-xl font-semibold mb-2">No gems found</h3>
+                  <p className="text-muted-foreground mb-4">
+                    Try adjusting your filters or search terms
+                  </p>
+                  <Button variant="outline" onClick={clearFilters}>
+                    Clear Filters
+                  </Button>
+                </Card>
+              ) : (
+                <div className="grid sm:grid-cols-2 xl:grid-cols-3 gap-6">
+                  {filteredGems.map((gem) => (
+                    <GemCard key={gem.id} gem={gem} />
+                  ))}
+                </div>
+              )
             ) : (
-              <div className="grid sm:grid-cols-2 xl:grid-cols-3 gap-6">
-                {filteredGems.map((gem) => (
-                  <GemCard key={gem.id} gem={gem} />
-                ))}
-              </div>
+              <GemMap 
+                gems={filteredGems} 
+                userLocation={userLocation}
+                nearbyRadius={nearbyMode ? nearbyRadius : undefined}
+              />
             )}
           </main>
         </div>
