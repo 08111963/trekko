@@ -29,11 +29,17 @@ export const insertGemSchema = gemSchema.omit({ id: true });
 export type Gem = z.infer<typeof gemSchema>;
 export type InsertGem = z.infer<typeof insertGemSchema>;
 
-// Photo
+// Photo with EXIF verification
 export const photoSchema = z.object({
   id: z.string(),
   gemId: z.string(),
   filename: z.string(),
+  url: z.string().optional(),
+  verified: z.boolean().default(false),
+  verificationReason: z.string().optional(),
+  photoLat: z.number().nullable().optional(),
+  photoLng: z.number().nullable().optional(),
+  takenAt: z.string().nullable().optional(),
   exif: z.any().nullable(),
   createdAt: z.string()
 });
