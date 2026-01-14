@@ -12,7 +12,7 @@ export function Footer() {
                 <div className="flex h-9 w-9 items-center justify-center rounded-md bg-primary">
                   <Map className="h-5 w-5 text-primary-foreground" />
                 </div>
-                <span className="text-xl font-bold tracking-tight">Viaggi</span>
+                <span className="text-xl font-bold tracking-tight">Trekko</span>
               </div>
             </Link>
             <p className="text-muted-foreground max-w-sm">
@@ -61,7 +61,7 @@ export function Footer() {
 
         <div className="mt-12 pt-8 border-t border-border/50 flex flex-col sm:flex-row justify-between items-center gap-4">
           <p className="text-sm text-muted-foreground">
-            2026 Viaggi. All rights reserved.
+            2026 Trekko. All rights reserved.
           </p>
           <p className="text-sm text-muted-foreground flex items-center gap-1">
             Made with <Heart className="h-3.5 w-3.5 text-destructive fill-destructive" /> for travelers

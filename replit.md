@@ -1,8 +1,8 @@
-# Viaggi - Hidden Gems Travel Discovery
+# Trekko - Hidden Gems Travel Discovery
 
 ## Overview
 
-Viaggi is a travel discovery platform for finding and sharing hidden travel destinations around the world. Users can discover off-the-beaten-path locations ("gems"), connect with fellow travelers through a quest board system, and download offline travel packs for specific regions. The application follows a modern full-stack architecture with a React frontend and Express backend, using in-memory storage with seed data for the MVP.
+Trekko is a travel discovery platform for finding and sharing hidden travel destinations around the world. Users can discover off-the-beaten-path locations ("gems"), connect with fellow travelers through a quest board system, and download offline travel packs for specific regions. The application follows a modern full-stack architecture with a React frontend and Express backend, using in-memory storage with seed data for the MVP.
 
 ## Recent Changes (January 2026)
 - Implemented complete frontend with Home, Discover, Quests, Offline Kit pages
