@@ -13,6 +13,11 @@ Viaggi is a travel discovery platform for finding and sharing hidden travel dest
 - Implemented theme toggle (light/dark mode)
 - Added photo upload with EXIF verification (GPS + timestamp check)
 - Offline-aware hooks for gems, rates, emergency contacts
+- Replaced all 42 gem images with real location-specific photos (Wikimedia Commons + stock)
+- Added "Verificata" badge for verified photos (shows for seed data, requires EXIF verification for uploads)
+- Implemented photo upload with client-side compression (max 1920x1080, 85% JPEG, 5MB limit)
+- Added Leaflet marker clustering with custom cluster icons and collapsible legend
+- Created distribution script (scripts/create-dist.sh) excluding .git, node_modules, etc.
 
 ## User Preferences
 
