@@ -1,5 +1,5 @@
 import { Link } from "wouter";
-import { MapPin, Calendar, Mountain, Wallet } from "lucide-react";
+import { MapPin, Calendar, Mountain, Wallet, CheckCircle2 } from "lucide-react";
 import { Card, CardContent } from "@/components/ui/card";
 import { Badge } from "@/components/ui/badge";
 import { HiddenScore } from "@/components/hidden-score";
@@ -7,6 +7,7 @@ import type { Gem } from "@shared/schema";
 
 interface GemCardProps {
   gem: Gem;
+  isVerified?: boolean;
 }
 
 const typeColors: Record<string, string> = {
@@ -17,45 +18,20 @@ const typeColors: Record<string, string> = {
   Urban: "bg-gray-500/90 text-white",
 };
 
-const fallbackImages: Record<string, string[]> = {
-  Beach: [
-    "/gem_images/tropical_beach_turqu_acddb802.jpg",
-    "/gem_images/tropical_beach_turqu_f4491a37.jpg",
-  ],
-  Nature: [
-    "/gem_images/lake_forest_nature_l_aadd6ddd.jpg",
-    "/gem_images/lake_forest_nature_l_6e148820.jpg",
-    "/gem_images/lake_forest_nature_l_d94108a8.jpg",
-  ],
-  Cultural: [
-    "/gem_images/ancient_temple_monas_4a199d14.jpg",
-    "/gem_images/ancient_temple_monas_9cba4267.jpg",
-    "/gem_images/ancient_temple_monas_ce897e80.jpg",
-  ],
-  Adventure: [
-    "/gem_images/mountain_hiking_adve_a36c5275.jpg",
-    "/gem_images/mountain_hiking_adve_549ee0f1.jpg",
-    "/gem_images/mountain_hiking_adve_bc423f60.jpg",
-  ],
-  Relax: [
-    "/gem_images/spa_wellness_relaxat_d352b287.jpg",
-    "/gem_images/spa_wellness_relaxat_b6895744.jpg",
-  ],
-  Urban: [
-    "/gem_images/ancient_temple_monas_4a199d14.jpg",
-  ],
-};
+const DEFAULT_IMAGE = "/gem_images/gem_101.jpg";
 
 function getImageForGem(gem: Gem): string {
   if (gem.image) return gem.image;
-  const images = fallbackImages[gem.type] || fallbackImages.Nature;
-  const hash = gem.id.split('').reduce((acc, char) => acc + char.charCodeAt(0), 0);
-  return images[hash % images.length];
+  // Fallback to gem ID-based image
+  return `/gem_images/${gem.id}.jpg`;
 }
 
-export function GemCard({ gem }: GemCardProps) {
+export function GemCard({ gem, isVerified }: GemCardProps) {
+  // Default to true for seed data photos (Wikimedia Commons verified)
+  // User-uploaded photos will pass explicit verification status
+  const showVerified = isVerified !== undefined ? isVerified : !!gem.image;
   const baseImageUrl = getImageForGem(gem);
-  const imageUrl = baseImageUrl.startsWith('http') ? baseImageUrl : `${baseImageUrl}?v=9`;
+  const imageUrl = baseImageUrl.startsWith('http') ? baseImageUrl : `${baseImageUrl}?v=10`;
 
   return (
     <Link href={`/gem/${gem.id}`}>
@@ -71,12 +47,23 @@ export function GemCard({ gem }: GemCardProps) {
           />
           <div className="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-transparent" />
           
-          <Badge
-            className={`absolute top-3 left-3 ${typeColors[gem.type] || typeColors.Nature}`}
-            data-testid={`badge-type-${gem.id}`}
-          >
-            {gem.type}
-          </Badge>
+          <div className="absolute top-3 left-3 flex items-center gap-2">
+            <Badge
+              className={typeColors[gem.type] || typeColors.Nature}
+              data-testid={`badge-type-${gem.id}`}
+            >
+              {gem.type}
+            </Badge>
+            {showVerified && (
+              <Badge 
+                className="bg-emerald-500/90 text-white flex items-center gap-1"
+                data-testid={`badge-verified-${gem.id}`}
+              >
+                <CheckCircle2 className="h-3 w-3" />
+                <span className="text-xs">Verificata</span>
+              </Badge>
+            )}
+          </div>
           
           <div className="absolute top-3 right-3">
             <div className="rounded-md bg-black/60 px-2 py-1 backdrop-blur-sm">

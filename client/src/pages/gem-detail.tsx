@@ -1,6 +1,6 @@
 import { useRoute, Link } from "wouter";
 import { useQuery } from "@tanstack/react-query";
-import { ArrowLeft, MapPin, Calendar, Mountain, Wallet, Bus, Users, Camera, WifiOff, CheckCircle, AlertCircle } from "lucide-react";
+import { ArrowLeft, MapPin, Calendar, Mountain, Wallet, Bus, Users, Camera, WifiOff, CheckCircle, AlertCircle, CheckCircle2 } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { Badge } from "@/components/ui/badge";
@@ -11,40 +11,9 @@ import { useOfflineGemById } from "@/hooks/use-offline-query";
 import { useOffline } from "@/lib/offline-provider";
 import type { Photo } from "@shared/schema";
 
-const fallbackImages: Record<string, string[]> = {
-  Beach: [
-    "/gem_images/tropical_beach_turqu_acddb802.jpg",
-    "/gem_images/tropical_beach_turqu_f4491a37.jpg",
-  ],
-  Nature: [
-    "/gem_images/lake_forest_nature_l_aadd6ddd.jpg",
-    "/gem_images/lake_forest_nature_l_6e148820.jpg",
-    "/gem_images/lake_forest_nature_l_d94108a8.jpg",
-  ],
-  Cultural: [
-    "/gem_images/ancient_temple_monas_4a199d14.jpg",
-    "/gem_images/ancient_temple_monas_9cba4267.jpg",
-    "/gem_images/ancient_temple_monas_ce897e80.jpg",
-  ],
-  Adventure: [
-    "/gem_images/mountain_hiking_adve_a36c5275.jpg",
-    "/gem_images/mountain_hiking_adve_549ee0f1.jpg",
-    "/gem_images/mountain_hiking_adve_bc423f60.jpg",
-  ],
-  Relax: [
-    "/gem_images/spa_wellness_relaxat_d352b287.jpg",
-    "/gem_images/spa_wellness_relaxat_b6895744.jpg",
-  ],
-  Urban: [
-    "/gem_images/ancient_temple_monas_4a199d14.jpg",
-  ],
-};
-
 function getImageForGem(gem: { id: string; type: string; image?: string | null }): string {
   if (gem.image) return gem.image;
-  const images = fallbackImages[gem.type] || fallbackImages.Nature;
-  const hash = gem.id.split('').reduce((acc, char) => acc + char.charCodeAt(0), 0);
-  return images[hash % images.length];
+  return `/gem_images/${gem.id}.jpg`;
 }
 
 const typeColors: Record<string, string> = {
@@ -104,7 +73,7 @@ export default function GemDetail() {
   }
 
   const baseImageUrl = getImageForGem(gem);
-  const imageUrl = baseImageUrl.startsWith('http') ? baseImageUrl : `${baseImageUrl}?v=9`;
+  const imageUrl = baseImageUrl.startsWith('http') ? baseImageUrl : `${baseImageUrl}?v=10`;
 
   return (
     <div className="min-h-screen bg-background">
@@ -128,6 +97,13 @@ export default function GemDetail() {
               className={typeColors[gem.type] || typeColors.Nature}
             >
               {gem.type}
+            </Badge>
+            <Badge 
+              className="bg-emerald-500/90 text-white flex items-center gap-1"
+              data-testid="badge-verified"
+            >
+              <CheckCircle2 className="h-3 w-3" />
+              <span className="text-xs">Verificata</span>
             </Badge>
             {isOfflineData && (
               <Badge variant="secondary" className="gap-1 text-amber-600 dark:text-amber-400">

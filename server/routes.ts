@@ -91,10 +91,33 @@ export async function registerRoutes(
         return res.status(404).json({ error: "Gem not found" });
       }
 
-      const { filename, url, photoLat, photoLng, takenAt, exif } = req.body;
+      const { filename, imageData, photoLat, photoLng, takenAt, exif } = req.body;
 
       if (!filename) {
         return res.status(400).json({ error: "Filename required" });
+      }
+
+      // Save image to disk if imageData is provided (base64 data URL)
+      let savedUrl = imageData;
+      if (imageData && imageData.startsWith("data:image")) {
+        const uploadsDir = path.join(process.cwd(), "client", "public", "uploads");
+        if (!fs.existsSync(uploadsDir)) {
+          fs.mkdirSync(uploadsDir, { recursive: true });
+        }
+
+        const base64Data = imageData.replace(/^data:image\/\w+;base64,/, "");
+        const buffer = Buffer.from(base64Data, "base64");
+        
+        // Validate file size (max 5MB - matches client limit)
+        const MAX_SIZE = 5 * 1024 * 1024;
+        if (buffer.length > MAX_SIZE) {
+          return res.status(400).json({ error: `Image too large (${(buffer.length / 1024 / 1024).toFixed(1)}MB). Max 5MB.` });
+        }
+
+        const savedFilename = `${gemId}_${Date.now()}.jpg`;
+        const filePath = path.join(uploadsDir, savedFilename);
+        fs.writeFileSync(filePath, buffer);
+        savedUrl = `/uploads/${savedFilename}`;
       }
 
       let verified = false;
@@ -124,10 +147,15 @@ export async function registerRoutes(
         }
       }
 
+      // Use the actual saved filename for consistency
+      const actualFilename = savedUrl.startsWith('/uploads/') 
+        ? savedUrl.replace('/uploads/', '') 
+        : filename;
+
       const photo = await storage.createPhoto({
         gemId,
-        filename,
-        url,
+        filename: actualFilename,
+        url: savedUrl,
         verified,
         verificationReason,
         photoLat: photoLat ?? null,
@@ -214,7 +242,7 @@ export async function registerRoutes(
       }
 
       const gems = await storage.getGemsByRegion(region);
-      const countries = [...new Set(gems.map(g => g.country))];
+      const countries = Array.from(new Set(gems.map(g => g.country)));
       const emergency: Record<string, any> = {};
       
       for (const c of countries) {

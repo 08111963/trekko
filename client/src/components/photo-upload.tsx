@@ -19,10 +19,62 @@ interface ExifData {
   takenAt: string | null;
 }
 
+const MAX_FILE_SIZE = 5 * 1024 * 1024; // 5MB
+const MAX_WIDTH = 1920;
+const MAX_HEIGHT = 1080;
+const JPEG_QUALITY = 0.85;
+
+async function compressImage(file: File): Promise<{ blob: Blob; dataUrl: string }> {
+  return new Promise((resolve, reject) => {
+    const img = new Image();
+    const canvas = document.createElement("canvas");
+    const ctx = canvas.getContext("2d");
+
+    img.onload = () => {
+      let width = img.width;
+      let height = img.height;
+
+      // Scale down if larger than max dimensions
+      if (width > MAX_WIDTH || height > MAX_HEIGHT) {
+        const ratio = Math.min(MAX_WIDTH / width, MAX_HEIGHT / height);
+        width = Math.round(width * ratio);
+        height = Math.round(height * ratio);
+      }
+
+      canvas.width = width;
+      canvas.height = height;
+
+      if (ctx) {
+        ctx.drawImage(img, 0, 0, width, height);
+        canvas.toBlob(
+          (blob) => {
+            if (blob) {
+              const dataUrl = canvas.toDataURL("image/jpeg", JPEG_QUALITY);
+              resolve({ blob, dataUrl });
+            } else {
+              reject(new Error("Failed to compress image"));
+            }
+          },
+          "image/jpeg",
+          JPEG_QUALITY
+        );
+      } else {
+        reject(new Error("Canvas context not available"));
+      }
+    };
+
+    img.onerror = () => reject(new Error("Failed to load image"));
+    img.src = URL.createObjectURL(file);
+  });
+}
+
 export function PhotoUpload({ gemId, gemLat, gemLng, onUploadComplete }: PhotoUploadProps) {
   const [isUploading, setIsUploading] = useState(false);
   const [preview, setPreview] = useState<string | null>(null);
+  const [compressedBlob, setCompressedBlob] = useState<Blob | null>(null);
   const [exifData, setExifData] = useState<ExifData | null>(null);
+  const [originalSize, setOriginalSize] = useState<number>(0);
+  const [compressedSize, setCompressedSize] = useState<number>(0);
   const fileInputRef = useRef<HTMLInputElement>(null);
   const { toast } = useToast();
 
@@ -50,6 +102,12 @@ export function PhotoUpload({ gemId, gemLat, gemLng, onUploadComplete }: PhotoUp
     }
   };
 
+  const formatSize = (bytes: number): string => {
+    if (bytes < 1024) return `${bytes} B`;
+    if (bytes < 1024 * 1024) return `${(bytes / 1024).toFixed(1)} KB`;
+    return `${(bytes / (1024 * 1024)).toFixed(1)} MB`;
+  };
+
   const handleFileSelect = async (event: React.ChangeEvent<HTMLInputElement>) => {
     const file = event.target.files?.[0];
     if (!file) return;
@@ -63,28 +121,48 @@ export function PhotoUpload({ gemId, gemLat, gemLng, onUploadComplete }: PhotoUp
       return;
     }
 
-    const reader = new FileReader();
-    reader.onload = (e) => {
-      setPreview(e.target?.result as string);
-    };
-    reader.readAsDataURL(file);
+    if (file.size > MAX_FILE_SIZE) {
+      toast({
+        title: "File too large",
+        description: `Maximum file size is ${formatSize(MAX_FILE_SIZE)}. Your file is ${formatSize(file.size)}.`,
+        variant: "destructive",
+      });
+      return;
+    }
 
+    setOriginalSize(file.size);
+
+    // Extract EXIF before compression (compression may strip EXIF)
     const exif = await extractExif(file);
     setExifData(exif);
+
+    try {
+      const { blob, dataUrl } = await compressImage(file);
+      setCompressedBlob(blob);
+      setCompressedSize(blob.size);
+      setPreview(dataUrl);
+    } catch (error) {
+      // Fallback to original if compression fails
+      const reader = new FileReader();
+      reader.onload = (e) => {
+        setPreview(e.target?.result as string);
+      };
+      reader.readAsDataURL(file);
+      setCompressedSize(file.size);
+    }
   };
 
   const handleUpload = async () => {
-    if (!preview || !fileInputRef.current?.files?.[0]) return;
+    if (!preview) return;
 
     setIsUploading(true);
 
     try {
-      const file = fileInputRef.current.files[0];
-      const filename = `${gemId}_${Date.now()}_${file.name}`;
+      const filename = `${gemId}_${Date.now()}.jpg`;
 
       const response = await apiRequest("POST", `/api/gems/${gemId}/photos`, {
         filename,
-        url: preview,
+        imageData: preview,
         photoLat: exifData?.latitude,
         photoLng: exifData?.longitude,
         takenAt: exifData?.takenAt,
@@ -96,21 +174,17 @@ export function PhotoUpload({ gemId, gemLat, gemLng, onUploadComplete }: PhotoUp
       const uploadedPhoto = await response.json();
 
       toast({
-        title: uploadedPhoto.verified ? "Photo verified" : "Photo uploaded",
+        title: uploadedPhoto.verified ? "Foto verificata" : "Foto caricata",
         description: uploadedPhoto.verificationReason || "Photo added to this gem",
       });
 
       queryClient.invalidateQueries({ queryKey: ["/api/gems", gemId, "photos"] });
-      setPreview(null);
-      setExifData(null);
-      if (fileInputRef.current) {
-        fileInputRef.current.value = "";
-      }
+      clearPreview();
       onUploadComplete?.();
     } catch (error) {
       toast({
-        title: "Upload failed",
-        description: "Could not upload photo. Please try again.",
+        title: "Caricamento fallito",
+        description: "Impossibile caricare la foto. Riprova.",
         variant: "destructive",
       });
     } finally {
@@ -120,7 +194,10 @@ export function PhotoUpload({ gemId, gemLat, gemLng, onUploadComplete }: PhotoUp
 
   const clearPreview = () => {
     setPreview(null);
+    setCompressedBlob(null);
     setExifData(null);
+    setOriginalSize(0);
+    setCompressedSize(0);
     if (fileInputRef.current) {
       fileInputRef.current.value = "";
     }
@@ -186,7 +263,14 @@ export function PhotoUpload({ gemId, gemLat, gemLng, onUploadComplete }: PhotoUp
 
             {exifData?.takenAt && (
               <p className="text-xs text-muted-foreground">
-                Taken: {new Date(exifData.takenAt).toLocaleDateString()}
+                Scattata: {new Date(exifData.takenAt).toLocaleDateString()}
+              </p>
+            )}
+
+            {originalSize > 0 && compressedSize > 0 && compressedSize < originalSize && (
+              <p className="text-xs text-muted-foreground">
+                Compressa: {formatSize(originalSize)} → {formatSize(compressedSize)} 
+                ({Math.round((1 - compressedSize / originalSize) * 100)}% risparmiato)
               </p>
             )}
 
