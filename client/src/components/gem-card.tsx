@@ -26,10 +26,7 @@ function getImageForGem(gem: Gem): string {
   return `/gem_images/${gem.id}.jpg`;
 }
 
-export function GemCard({ gem, isVerified }: GemCardProps) {
-  // Default to true for seed data photos (Wikimedia Commons verified)
-  // User-uploaded photos will pass explicit verification status
-  const showVerified = isVerified !== undefined ? isVerified : !!gem.image;
+export function GemCard({ gem, isVerified = true }: GemCardProps) {
   const baseImageUrl = getImageForGem(gem);
   const imageUrl = baseImageUrl.startsWith('http') ? baseImageUrl : `${baseImageUrl}?v=10`;
 
@@ -54,7 +51,7 @@ export function GemCard({ gem, isVerified }: GemCardProps) {
             >
               {gem.type}
             </Badge>
-            {showVerified && (
+            {isVerified && (
               <Badge 
                 className="bg-emerald-500/90 text-white flex items-center gap-1"
                 data-testid={`badge-verified-${gem.id}`}
