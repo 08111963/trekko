@@ -1,6 +1,132 @@
+import { pgTable, text, integer, real, boolean, timestamp, jsonb, varchar, serial } from "drizzle-orm/pg-core";
+import { createInsertSchema } from "drizzle-zod";
 import { z } from "zod";
 
-// Gem (Hidden Travel Destination)
+// Transport info type for gems
+export const transportSchema = z.object({
+  from: z.string(),
+  costLocal: z.string(),
+  departures: z.array(z.string()),
+  notes: z.string()
+});
+export type Transport = z.infer<typeof transportSchema>;
+
+// ============ DRIZZLE TABLES ============
+
+// Gems table
+export const gems = pgTable("gems", {
+  id: varchar("id", { length: 50 }).primaryKey(),
+  name: text("name").notNull(),
+  country: text("country").notNull(),
+  region: text("region").notNull(),
+  type: text("type").notNull(),
+  lat: real("lat").notNull(),
+  lng: real("lng").notNull(),
+  image: text("image"),
+  hiddenScore: integer("hidden_score").notNull().default(3),
+  visitorsYear: integer("visitors_year").default(0),
+  bestSeason: text("best_season"),
+  difficulty: text("difficulty"),
+  budget: text("budget"),
+  accessibility: text("accessibility"),
+  contributor: text("contributor").default("Anon"),
+  description: text("description"),
+  transport: jsonb("transport").$type<Transport>(),
+});
+
+// Photos table
+export const photos = pgTable("photos", {
+  id: varchar("id", { length: 50 }).primaryKey(),
+  gemId: varchar("gem_id", { length: 50 }).notNull().references(() => gems.id),
+  filename: text("filename").notNull(),
+  url: text("url"),
+  verified: boolean("verified").default(false),
+  verificationReason: text("verification_reason"),
+  photoLat: real("photo_lat"),
+  photoLng: real("photo_lng"),
+  takenAt: text("taken_at"),
+  exif: jsonb("exif"),
+  createdAt: timestamp("created_at").defaultNow().notNull(),
+});
+
+// Quests table
+export const quests = pgTable("quests", {
+  id: varchar("id", { length: 50 }).primaryKey(),
+  title: text("title").notNull(),
+  country: text("country").notNull(),
+  region: text("region").notNull(),
+  date: text("date"),
+  budgetPerPerson: integer("budget_per_person").default(0),
+  interests: text("interests").array().default([]),
+  languages: text("languages").array().default([]),
+  locationName: text("location_name"),
+  lat: real("lat"),
+  lng: real("lng"),
+  createdBy: text("created_by").default("Anon"),
+  createdAt: timestamp("created_at").defaultNow().notNull(),
+});
+
+// Messages table
+export const messages = pgTable("messages", {
+  id: varchar("id", { length: 50 }).primaryKey(),
+  questId: varchar("quest_id", { length: 50 }).notNull().references(() => quests.id),
+  sender: text("sender").notNull(),
+  text: text("text").notNull(),
+  createdAt: timestamp("created_at").defaultNow().notNull(),
+});
+
+// Rates table (singleton for currency rates)
+export const rates = pgTable("rates", {
+  id: serial("id").primaryKey(),
+  base: text("base").notNull().default("EUR"),
+  updatedAt: timestamp("updated_at").defaultNow(),
+  map: jsonb("map").$type<Record<string, number>>().notNull().default({}),
+});
+
+// Emergency contacts table
+export const emergency = pgTable("emergency", {
+  id: serial("id").primaryKey(),
+  country: text("country").notNull().unique(),
+  police: text("police"),
+  medical: text("medical"),
+  fire: text("fire"),
+  embassy: text("embassy"),
+  notes: text("notes"),
+});
+
+// ============ INSERT SCHEMAS ============
+
+export const insertGemSchema = createInsertSchema(gems).omit({ id: true });
+export const insertPhotoSchema = createInsertSchema(photos).omit({ id: true, createdAt: true });
+export const insertQuestSchema = createInsertSchema(quests).omit({ id: true, createdAt: true });
+export const insertMessageSchema = createInsertSchema(messages).omit({ id: true, createdAt: true });
+
+// ============ TYPES ============
+
+export type Gem = typeof gems.$inferSelect;
+export type InsertGem = z.infer<typeof insertGemSchema>;
+
+export type Photo = typeof photos.$inferSelect;
+export type InsertPhoto = z.infer<typeof insertPhotoSchema>;
+
+export type Quest = typeof quests.$inferSelect;
+export type InsertQuest = z.infer<typeof insertQuestSchema>;
+
+export type Message = typeof messages.$inferSelect;
+export type InsertMessage = z.infer<typeof insertMessageSchema>;
+
+export type RatesRecord = typeof rates.$inferSelect;
+
+export type EmergencyContact = {
+  police?: string;
+  medical?: string;
+  fire?: string;
+  embassy?: string;
+  notes?: string;
+};
+
+// ============ ZOD SCHEMAS FOR VALIDATION ============
+
 export const gemSchema = z.object({
   id: z.string(),
   name: z.string(),
@@ -9,81 +135,58 @@ export const gemSchema = z.object({
   type: z.string(),
   lat: z.number(),
   lng: z.number(),
-  image: z.string().optional(),
+  image: z.string().nullable().optional(),
   hiddenScore: z.number().min(1).max(5),
-  visitorsYear: z.number().default(0),
-  bestSeason: z.string().optional(),
-  difficulty: z.string().optional(),
-  budget: z.string().optional(),
-  accessibility: z.string().optional(),
-  contributor: z.string().default("Anon"),
-  description: z.string().optional(),
-  transport: z.object({
-    from: z.string(),
-    costLocal: z.string(),
-    departures: z.array(z.string()),
-    notes: z.string()
-  }).optional()
+  visitorsYear: z.number().nullable().default(0),
+  bestSeason: z.string().nullable().optional(),
+  difficulty: z.string().nullable().optional(),
+  budget: z.string().nullable().optional(),
+  accessibility: z.string().nullable().optional(),
+  contributor: z.string().nullable().default("Anon"),
+  description: z.string().nullable().optional(),
+  transport: transportSchema.nullable().optional()
 });
 
-export const insertGemSchema = gemSchema.omit({ id: true });
-export type Gem = z.infer<typeof gemSchema>;
-export type InsertGem = z.infer<typeof insertGemSchema>;
-
-// Photo with EXIF verification
 export const photoSchema = z.object({
   id: z.string(),
   gemId: z.string(),
   filename: z.string(),
-  url: z.string().optional(),
-  verified: z.boolean().default(false),
-  verificationReason: z.string().optional(),
+  url: z.string().nullable().optional(),
+  verified: z.boolean().nullable().default(false),
+  verificationReason: z.string().nullable().optional(),
   photoLat: z.number().nullable().optional(),
   photoLng: z.number().nullable().optional(),
   takenAt: z.string().nullable().optional(),
   exif: z.any().nullable(),
-  createdAt: z.string()
+  createdAt: z.union([z.string(), z.date()]).transform(v => v instanceof Date ? v.toISOString() : v)
 });
 
-export const insertPhotoSchema = photoSchema.omit({ id: true, createdAt: true });
-export type Photo = z.infer<typeof photoSchema>;
-export type InsertPhoto = z.infer<typeof insertPhotoSchema>;
-
-// Quest (Travel Request)
 export const questSchema = z.object({
   id: z.string(),
   title: z.string(),
   country: z.string(),
   region: z.string(),
   date: z.string().nullable().optional(),
-  budgetPerPerson: z.number().default(0),
-  interests: z.array(z.string()).default([]),
-  languages: z.array(z.string()).default([]),
-  locationName: z.string().optional(),
+  budgetPerPerson: z.number().nullable().default(0),
+  interests: z.array(z.string()).nullable().default([]),
+  languages: z.array(z.string()).nullable().default([]),
+  locationName: z.string().nullable().optional(),
   lat: z.number().nullable().optional(),
   lng: z.number().nullable().optional(),
-  createdBy: z.string().default("Anon"),
-  createdAt: z.string()
+  createdBy: z.string().nullable().default("Anon"),
+  createdAt: z.union([z.string(), z.date()]).transform(v => v instanceof Date ? v.toISOString() : v)
 });
 
-export const insertQuestSchema = questSchema.omit({ id: true, createdAt: true });
-export type Quest = z.infer<typeof questSchema>;
-export type InsertQuest = z.infer<typeof insertQuestSchema>;
-
-// Message
 export const messageSchema = z.object({
   id: z.string(),
   questId: z.string(),
   sender: z.string(),
   text: z.string(),
-  createdAt: z.string()
+  createdAt: z.union([z.string(), z.date()]).transform(v => v instanceof Date ? v.toISOString() : v)
 });
 
-export const insertMessageSchema = messageSchema.omit({ id: true, createdAt: true });
-export type Message = z.infer<typeof messageSchema>;
-export type InsertMessage = z.infer<typeof insertMessageSchema>;
+// ============ RATES TYPE FOR API ============
 
-// Currency Rates
 export const ratesSchema = z.object({
   base: z.string(),
   updatedAt: z.string().nullable(),
@@ -91,7 +194,8 @@ export const ratesSchema = z.object({
 });
 export type Rates = z.infer<typeof ratesSchema>;
 
-// Emergency Contact
+// ============ REGION PACK (OFFLINE) ============
+
 export const emergencyContactSchema = z.object({
   police: z.string().optional(),
   medical: z.string().optional(),
@@ -99,9 +203,7 @@ export const emergencyContactSchema = z.object({
   embassy: z.string().optional(),
   notes: z.string().optional()
 });
-export type EmergencyContact = z.infer<typeof emergencyContactSchema>;
 
-// Region Pack (Offline)
 export const regionPackSchema = z.object({
   version: z.number(),
   region: z.string(),
