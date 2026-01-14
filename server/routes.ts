@@ -54,9 +54,9 @@ export async function registerRoutes(
   
   await storage.seedFromFile();
   
-  registerObjectStorageRoutes(app);
-  
   app.use("/api/", generalLimiter);
+  
+  registerObjectStorageRoutes(app);
   
   // ===== REGIONS =====
   app.get("/api/regions", async (req, res) => {

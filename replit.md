@@ -2,9 +2,12 @@
 
 ## Overview
 
-Trekko is a travel discovery platform for finding and sharing hidden travel destinations around the world. Users can discover off-the-beaten-path locations ("gems"), connect with fellow travelers through a quest board system, and download offline travel packs for specific regions. The application follows a modern full-stack architecture with a React frontend and Express backend, using in-memory storage with seed data for the MVP.
+Trekko is a travel discovery platform for finding and sharing hidden travel destinations around the world. Users can discover off-the-beaten-path locations ("gems"), connect with fellow travelers through a quest board system, and download offline travel packs for specific regions. The application follows a modern full-stack architecture with a React frontend and Express backend, using PostgreSQL for persistent data storage.
 
 ## Recent Changes (January 2026)
+- **Database Migration**: Migrated from MemStorage to PostgreSQL with Drizzle ORM for persistent data
+- **Object Storage**: Added Replit Object Storage integration for file uploads (routes at /api/uploads/*)
+- **Rate Limiting**: Implemented three-tier rate limiting (general: 100/15min, create: 10/min, upload: 5/min)
 - Implemented complete frontend with Home, Discover, Quests, Offline Kit pages
 - Added travel-inspired color scheme (ocean blues, warm earth tones)
 - Created gem discovery cards with hidden score visualization
@@ -42,7 +45,8 @@ Preferred communication style: Simple, everyday language.
 ### Data Layer
 - **ORM**: Drizzle ORM with PostgreSQL dialect
 - **Schema Definition**: Zod schemas in `shared/schema.ts` for validation and type generation
-- **Storage Pattern**: Abstract `IStorage` interface with in-memory implementation (`MemStorage`), designed for easy swap to database-backed storage
+- **Storage Pattern**: Abstract `IStorage` interface with `DatabaseStorage` implementation backed by PostgreSQL
+- **File Storage**: Replit Object Storage for uploaded photos and assets
 
 ### Key Data Models
 - **Gems**: Hidden travel destinations with location, hidden score (1-5), transport info, and metadata
@@ -64,10 +68,10 @@ Preferred communication style: Simple, everyday language.
 
 ## External Dependencies
 
-### Storage (MVP)
-- **In-Memory Storage**: MemStorage class with seed data from `data/seed.json`
-- **Seed Data**: Pre-populated gems, quests, messages, emergency contacts, phrases
-- Can be upgraded to PostgreSQL via Drizzle ORM if persistence is needed
+### Storage
+- **PostgreSQL Database**: Primary data storage with Drizzle ORM, seeded automatically from `data/seed.json`
+- **Object Storage**: Replit Object Storage for file uploads (photos, assets)
+- **Rate Limiting**: Three-tier system to prevent API abuse (express-rate-limit)
 
 ### Frontend Libraries
 - **@tanstack/react-query**: Server state management
