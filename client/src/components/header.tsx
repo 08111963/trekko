@@ -1,5 +1,5 @@
 import { Link, useLocation } from "wouter";
-import { Compass, Map, Users, Download, Plus, Menu, X } from "lucide-react";
+import { Compass, Map, Users, Download, Plus, Menu, X, BookOpen } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { ThemeToggle } from "@/components/theme-toggle";
 import { useState } from "react";
@@ -8,6 +8,7 @@ const navItems = [
   { href: "/discover", label: "Discover", icon: Compass },
   { href: "/quests", label: "Quest Board", icon: Users },
   { href: "/offline", label: "Offline Kit", icon: Download },
+  { href: "/guide", label: "Guide", icon: BookOpen },
 ];
 
 export function Header() {

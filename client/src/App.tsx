@@ -11,6 +11,7 @@ import Home from "@/pages/home";
 import Discover from "@/pages/discover";
 import Quests from "@/pages/quests";
 import Offline from "@/pages/offline";
+import Guide from "@/pages/guide";
 import GemDetail from "@/pages/gem-detail";
 import QuestDetail from "@/pages/quest-detail";
 import AddGem from "@/pages/add-gem";
@@ -23,6 +24,7 @@ function Router() {
       <Route path="/discover" component={Discover} />
       <Route path="/quests" component={Quests} />
       <Route path="/offline" component={Offline} />
+      <Route path="/guide" component={Guide} />
       <Route path="/gem/:id" component={GemDetail} />
       <Route path="/quest/:id" component={QuestDetail} />
       <Route path="/add-gem" component={AddGem} />
