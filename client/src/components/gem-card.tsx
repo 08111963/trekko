@@ -1,5 +1,5 @@
 import { Link } from "wouter";
-import { MapPin, Calendar, Mountain, Wallet, CheckCircle2 } from "lucide-react";
+import { MapPin, Calendar, Mountain, Wallet, CheckCircle2, Download } from "lucide-react";
 import { Card, CardContent } from "@/components/ui/card";
 import { Badge } from "@/components/ui/badge";
 import { HiddenScore } from "@/components/hidden-score";
@@ -8,6 +8,7 @@ import type { Gem } from "@shared/schema";
 interface GemCardProps {
   gem: Gem;
   isVerified?: boolean;
+  isSavedOffline?: boolean;
 }
 
 const typeColors: Record<string, string> = {
@@ -26,7 +27,7 @@ function getImageForGem(gem: Gem): string {
   return `/gem_images/${gem.id}.jpg`;
 }
 
-export function GemCard({ gem, isVerified = true }: GemCardProps) {
+export function GemCard({ gem, isVerified = true, isSavedOffline = false }: GemCardProps) {
   const baseImageUrl = getImageForGem(gem);
   const imageUrl = baseImageUrl.startsWith('http') ? baseImageUrl : `${baseImageUrl}?v=13`;
 
@@ -58,6 +59,15 @@ export function GemCard({ gem, isVerified = true }: GemCardProps) {
               >
                 <CheckCircle2 className="h-3 w-3" />
                 <span className="text-xs">Verificata</span>
+              </Badge>
+            )}
+            {isSavedOffline && (
+              <Badge 
+                className="bg-amber-500/90 text-white flex items-center gap-1"
+                data-testid={`badge-offline-${gem.id}`}
+              >
+                <Download className="h-3 w-3" />
+                <span className="text-xs">Saved</span>
               </Badge>
             )}
           </div>

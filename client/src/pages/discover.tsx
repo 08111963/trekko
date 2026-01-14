@@ -61,7 +61,12 @@ export default function Discover() {
   const [locationError, setLocationError] = useState<string | null>(null);
 
   const { data: gems, isLoading: gemsLoading, isOfflineData } = useOfflineGems();
-  const { isOnline } = useOffline();
+  const { isOnline, downloadedRegions } = useOffline();
+  
+  const savedRegions = useMemo(() => 
+    new Set(downloadedRegions.map(r => r.regionName)), 
+    [downloadedRegions]
+  );
 
   const { data: regions } = useQuery<Region[]>({
     queryKey: ["/api/regions"],
@@ -307,6 +312,35 @@ export default function Discover() {
       </div>
 
       <div className="mx-auto max-w-7xl px-4 md:px-6 py-8">
+        {!isOnline && downloadedRegions.length > 0 && (
+          <Card className="mb-6 border-amber-500/50 bg-amber-50 dark:bg-amber-950/20">
+            <CardContent className="p-4 flex items-start gap-3">
+              <WifiOff className="h-5 w-5 text-amber-600 dark:text-amber-400 flex-shrink-0 mt-0.5" />
+              <div>
+                <p className="font-medium text-amber-800 dark:text-amber-200">You're offline</p>
+                <p className="text-sm text-amber-700 dark:text-amber-300">
+                  Gems with the <span className="font-medium">"Saved"</span> badge are guaranteed to work offline. 
+                  Other gems may show from browser cache but are not guaranteed.
+                </p>
+              </div>
+            </CardContent>
+          </Card>
+        )}
+        
+        {!isOnline && downloadedRegions.length === 0 && (
+          <Card className="mb-6 border-destructive/50 bg-destructive/10">
+            <CardContent className="p-4 flex items-start gap-3">
+              <WifiOff className="h-5 w-5 text-destructive flex-shrink-0 mt-0.5" />
+              <div>
+                <p className="font-medium text-destructive">You're offline with no saved data</p>
+                <p className="text-sm text-muted-foreground">
+                  Go to Offline Kit when online to download regions for reliable offline access.
+                </p>
+              </div>
+            </CardContent>
+          </Card>
+        )}
+
         <div className="flex flex-col lg:flex-row gap-8">
           <aside className="hidden lg:block w-64 flex-shrink-0">
             <Card className="sticky top-24">
@@ -435,7 +469,11 @@ export default function Discover() {
               ) : (
                 <div className="grid sm:grid-cols-2 xl:grid-cols-3 gap-6">
                   {filteredGems.map((gem) => (
-                    <GemCard key={gem.id} gem={gem} />
+                    <GemCard 
+                      key={gem.id} 
+                      gem={gem} 
+                      isSavedOffline={savedRegions.has(gem.region)}
+                    />
                   ))}
                 </div>
               )

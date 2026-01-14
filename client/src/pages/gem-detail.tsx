@@ -1,6 +1,6 @@
 import { useRoute, Link } from "wouter";
 import { useQuery } from "@tanstack/react-query";
-import { ArrowLeft, MapPin, Calendar, Mountain, Wallet, Bus, Users, Camera, WifiOff, CheckCircle, AlertCircle, CheckCircle2 } from "lucide-react";
+import { ArrowLeft, MapPin, Calendar, Mountain, Wallet, Bus, Users, Camera, WifiOff, CheckCircle, AlertCircle, CheckCircle2, Download } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { Badge } from "@/components/ui/badge";
@@ -27,9 +27,11 @@ const typeColors: Record<string, string> = {
 export default function GemDetail() {
   const [match, params] = useRoute("/gem/:id");
   const gemId = params?.id;
-  const { isOnline } = useOffline();
+  const { isOnline, downloadedRegions } = useOffline();
 
   const { gem, isLoading, isOfflineData } = useOfflineGemById(gemId);
+  
+  const isSavedOffline = gem ? downloadedRegions.some(r => r.regionName === gem.region) : false;
 
   const { data: photos } = useQuery<Photo[]>({
     queryKey: ["/api/gems", gemId, "photos"],
@@ -109,6 +111,12 @@ export default function GemDetail() {
               <Badge variant="secondary" className="gap-1 text-amber-600 dark:text-amber-400">
                 <WifiOff className="h-3 w-3" />
                 Offline
+              </Badge>
+            )}
+            {isSavedOffline && (
+              <Badge className="bg-amber-500/90 text-white flex items-center gap-1">
+                <Download className="h-3 w-3" />
+                <span className="text-xs">Saved</span>
               </Badge>
             )}
           </div>
