@@ -5,6 +5,35 @@ import { insertGemSchema, insertQuestSchema, insertMessageSchema } from "@shared
 import { z } from "zod";
 import fs from "fs";
 import path from "path";
+import rateLimit from "express-rate-limit";
+import { registerObjectStorageRoutes } from "./replit_integrations/object_storage";
+
+const generalLimiter = rateLimit({
+  windowMs: 15 * 60 * 1000,
+  max: 100,
+  message: { error: "Too many requests, please try again later" },
+  standardHeaders: true,
+  legacyHeaders: false,
+  validate: { xForwardedForHeader: false },
+});
+
+const createLimiter = rateLimit({
+  windowMs: 60 * 1000,
+  max: 10,
+  message: { error: "Too many creation requests, please slow down" },
+  standardHeaders: true,
+  legacyHeaders: false,
+  validate: { xForwardedForHeader: false },
+});
+
+const uploadLimiter = rateLimit({
+  windowMs: 60 * 1000,
+  max: 5,
+  message: { error: "Too many uploads, please wait before uploading more" },
+  standardHeaders: true,
+  legacyHeaders: false,
+  validate: { xForwardedForHeader: false },
+});
 
 function calculateDistance(lat1: number, lng1: number, lat2: number, lng2: number): number {
   const R = 6371000;
@@ -22,6 +51,12 @@ export async function registerRoutes(
   httpServer: Server,
   app: Express
 ): Promise<Server> {
+  
+  await storage.seedFromFile();
+  
+  registerObjectStorageRoutes(app);
+  
+  app.use("/api/", generalLimiter);
   
   // ===== REGIONS =====
   app.get("/api/regions", async (req, res) => {
@@ -60,7 +95,7 @@ export async function registerRoutes(
     }
   });
 
-  app.post("/api/gems", async (req, res) => {
+  app.post("/api/gems", createLimiter, async (req, res) => {
     try {
       const result = insertGemSchema.safeParse(req.body);
       if (!result.success) {
@@ -83,7 +118,7 @@ export async function registerRoutes(
     }
   });
 
-  app.post("/api/gems/:id/photos", async (req, res) => {
+  app.post("/api/gems/:id/photos", uploadLimiter, async (req, res) => {
     try {
       const gemId = req.params.id;
       const gem = await storage.getGemById(gemId);
@@ -190,7 +225,7 @@ export async function registerRoutes(
     }
   });
 
-  app.post("/api/quests", async (req, res) => {
+  app.post("/api/quests", createLimiter, async (req, res) => {
     try {
       const result = insertQuestSchema.safeParse(req.body);
       if (!result.success) {
@@ -213,7 +248,7 @@ export async function registerRoutes(
     }
   });
 
-  app.post("/api/quests/:id/messages", async (req, res) => {
+  app.post("/api/quests/:id/messages", createLimiter, async (req, res) => {
     try {
       const questId = req.params.id;
       const quest = await storage.getQuestById(questId);

@@ -171,9 +171,23 @@ export class DatabaseStorage implements IStorage {
   async createGem(insertGem: InsertGem): Promise<Gem> {
     const id = `gem_${randomUUID().slice(0, 10)}`;
     const [gem] = await db.insert(gems).values({
-      ...insertGem,
       id,
+      name: insertGem.name,
+      country: insertGem.country,
+      region: insertGem.region,
+      type: insertGem.type,
+      lat: insertGem.lat,
+      lng: insertGem.lng,
+      image: insertGem.image || null,
+      hiddenScore: insertGem.hiddenScore || 3,
       visitorsYear: 0,
+      bestSeason: insertGem.bestSeason || null,
+      difficulty: insertGem.difficulty || null,
+      budget: insertGem.budget || null,
+      accessibility: insertGem.accessibility || null,
+      contributor: insertGem.contributor || "Anon",
+      description: insertGem.description || null,
+      transport: insertGem.transport as any || null,
     }).returning();
     return gem;
   }
