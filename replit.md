@@ -7,7 +7,6 @@ Trekko is a travel discovery platform for finding and sharing hidden travel dest
 ## Recent Changes (January 2026)
 - **Database Migration**: Migrated from MemStorage to PostgreSQL with Drizzle ORM for persistent data
 - **Object Storage**: Added Replit Object Storage integration for file uploads (routes at /api/uploads/*)
-- **Rate Limiting**: Implemented three-tier rate limiting (general: 100/15min, create: 10/min, upload: 5/min)
 - Implemented complete frontend with Home, Discover, Quests, Offline Kit pages
 - Added travel-inspired color scheme (ocean blues, warm earth tones)
 - Created gem discovery cards with hidden score visualization
@@ -71,7 +70,6 @@ Preferred communication style: Simple, everyday language.
 ### Storage
 - **PostgreSQL Database**: Primary data storage with Drizzle ORM, seeded automatically from `data/seed.json`
 - **Object Storage**: Replit Object Storage for file uploads (photos, assets)
-- **Rate Limiting**: Three-tier system to prevent API abuse (express-rate-limit)
 
 ### Frontend Libraries
 - **@tanstack/react-query**: Server state management
